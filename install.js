@@ -28,7 +28,7 @@ if (!dest) {
 }
 fs.mkdirSync(dest, { recursive: true });
 
-const files = fs.readdirSync(built).filter((f) => f.endsWith('.wasm') && !f.includes('probe'));
+const files = fs.readdirSync(built).filter((f) => f.endsWith('.wasm'));
 for (const name of files) {
   fs.copyFileSync(path.join(built, name), path.join(dest, name));
   console.log(`installed ${name}`);
