@@ -73,6 +73,11 @@ EFFECT_ALIASES = {
     'CC Force Motion Blur': ('Temporal Motion Blur', {}),
     # CC vignette's amount runs to +-500 where EffectCraft's stops at +-100.
     'CC Vignette': ('Vignette', {'amount': 0.2}),
+    # Looks carries the whole tool chain inside its own payload, so the only
+    # parameter that crosses is Strength. The Look popup is picked by name from
+    # the preset's filename during conversion (see `pick_look`).
+    'Magic Bullet Looks': ('Looks', {}),
+    'MB Looks': ('Looks', {}),
 }
 
 # Parameter names that mean the same thing under different spellings. A name is

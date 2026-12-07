@@ -47,7 +47,10 @@ const effects = {
   'sapphire-filmdamage': 'src/sapphire-filmdamage.ts',
   'sapphire-rays': 'src/sapphire-rays.ts',
   'sapphire-warpchroma': 'src/sapphire-warpchroma.ts',
-  'sapphire-distortchroma': 'src/sapphire-distortchroma.ts'
+  'sapphire-distortchroma': 'src/sapphire-distortchroma.ts',
+  'looks': 'src/looks.ts',
+  'rsmb': 'src/rsmb.ts',
+  'twixtor': 'src/twixtor.ts'
 };
 
 const wanted = process.argv.slice(2);
