@@ -193,6 +193,7 @@
   "Liquify": "ec.distort.liquify",
   "Looks": "org.effectcraft.reimpl.looks",
   "Luma Key": "ec.key.luma",
+  "Lumetri Color": "org.effectcraft.reimpl.lumetri-color",
   "Luminance Image Wipe": "ec.transition.ccimagewipe",
   "Magic Bullet Looks": "org.effectcraft.reimpl.looks",
   "Magnify": "ec.distort.magnify",

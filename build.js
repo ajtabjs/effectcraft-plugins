@@ -45,6 +45,7 @@ const effects = {
   'crates-godrays': 'src/crates-godrays.ts',
   'colorista-v': 'src/colorista-v.ts',
   'tracery': 'src/tracery.ts',
+  'lumetri-color': 'src/lumetri-color.ts',
   'separate-xyz-position': 'src/separate-xyz-position.ts',
   'probe-params': 'src/probe-params.ts',
   'crop-edges': 'src/crop-edges.ts',
