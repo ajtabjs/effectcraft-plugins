@@ -1,0 +1,44 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "color",
+          "name": "Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Color",
+            "v": [
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.control.color",
+        "kind": "Effect"
+      },
+      "match": "ec.control.color",
+      "name": "Color Control",
+      "uid": 920
+    }
+  ],
+  "name": "tpl_Color_Control",
+  "properties": [],
+  "textAnimators": []
+}

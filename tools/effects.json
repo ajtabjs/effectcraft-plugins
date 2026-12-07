@@ -327,5 +327,14 @@
  "Wave Warp": "ec.distort.wavewarp",
  "Wave World": "ec.sim.waveworld",
  "Woven Threads": "ec.generate.ccthreads",
- "Write-on": "ec.generate.writeon"
+ "Write-on": "ec.generate.writeon",
+ "Fast Blur": "ec.blur.gaussian",
+ "Box Blur": "ec.blur.fastbox",
+ "Ramp": "ec.generate.gradientramp",
+ "CC Light Sweep": "ec.generate.cclightsweep",
+ "CC Light Burst 2.5": "ec.generate.cclightburst",
+ "CC Lens": "ec.distort.cclens",
+ "CC Wide Time": "ec.time.ccwidetime",
+ "CC Jaws": "ec.transition.ccjaws",
+ "BCC Film Glow OBS": "org.effectcraft.reimpl.bcc-film-glow"
 }

@@ -1,0 +1,43 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "point",
+          "name": "3D Point",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point3"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Vec3",
+            "v": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.control.point3d",
+        "kind": "Effect"
+      },
+      "match": "ec.control.point3d",
+      "name": "3D Point Control",
+      "uid": 920
+    }
+  ],
+  "name": "tpl_Point3D_Control",
+  "properties": [],
+  "textAnimators": []
+}

@@ -1,0 +1,91 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "forwardSteps",
+          "name": "Forward Steps",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 45.0,
+            "min": 0.0,
+            "slider_max": 15.0,
+            "slider_min": 0.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 3.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "backwardSteps",
+          "name": "Backward Steps",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 45.0,
+            "min": 0.0,
+            "slider_max": 15.0,
+            "slider_min": 0.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 3.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "nativeMotionBlur",
+          "name": "Native Motion Blur",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Off",
+              "On"
+            ]
+          },
+          "uid": 923,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.time.ccwidetime",
+        "kind": "Effect"
+      },
+      "match": "ec.time.ccwidetime",
+      "name": "Temporal Blend",
+      "uid": 920
+    }
+  ],
+  "name": "CC_Wide_Time",
+  "properties": [],
+  "textAnimators": []
+}

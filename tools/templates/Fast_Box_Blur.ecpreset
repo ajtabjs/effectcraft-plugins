@@ -1,0 +1,111 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "radius",
+          "name": "Blur Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 3000.0,
+            "min": 0.0,
+            "slider_max": 50.0,
+            "slider_min": 0.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "iterations",
+          "name": "Iterations",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 50.0,
+            "min": 1.0,
+            "slider_max": 5.0,
+            "slider_min": 1.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 3.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "dimensions",
+          "name": "Blur Dimensions",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Horizontal and Vertical",
+              "Horizontal",
+              "Vertical"
+            ]
+          },
+          "uid": 923,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "repeatEdge",
+          "name": "Repeat Edge Pixels",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 924,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.blur.fastbox",
+        "kind": "Effect"
+      },
+      "match": "ec.blur.fastbox",
+      "name": "Fast Box Blur",
+      "uid": 920
+    }
+  ],
+  "name": "Fast_Box_Blur",
+  "properties": [],
+  "textAnimators": []
+}

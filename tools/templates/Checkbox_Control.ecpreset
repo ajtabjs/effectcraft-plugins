@@ -1,0 +1,39 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "checkbox",
+          "name": "Checkbox",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.control.checkbox",
+        "kind": "Effect"
+      },
+      "match": "ec.control.checkbox",
+      "name": "Checkbox Control",
+      "uid": 920
+    }
+  ],
+  "name": "tpl_Checkbox_Control",
+  "properties": [],
+  "textAnimators": []
+}
