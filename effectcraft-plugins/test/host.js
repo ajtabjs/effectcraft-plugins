@@ -1,0 +1,17 @@
+const fs = require('fs');
+const path = process.argv[2];
+const mod = new WebAssembly.Module(fs.readFileSync(path));
+const inst = new WebAssembly.Instance(mod, {});
+const ex = inst.exports;
+const mem = new DataView(ex.memory.buffer);
+const n = ex.ec_alloc(4 * 4 * 4 + 1 * 8);
+const params = n, pixels = n + 8;
+mem.setFloat64(params, 1.5, true);
+const vals = [0.2, 0.4, 0.6, 1.0, 0.5, 0.25, 0.125, 1.0, 0.9, 0.8, 0.7, 1.0, 0.1, 0.2, 0.3, 1.0];
+for (let i = 0; i < 16; i++) mem.setFloat32(pixels + i * 4, vals[i], true);
+const r = ex.ec_render(pixels, 2, 2, params, 1, 0, 1);
+console.log('render', r, 'api', ex.ec_api_version());
+console.log('manifest', Buffer.from(ex.memory.buffer, ex.ec_manifest_ptr(), ex.ec_manifest_len()).toString());
+const out = [];
+for (let i = 0; i < 16; i++) out.push(mem.getFloat32(pixels + i * 4, true).toFixed(3));
+console.log(out.join(' '));
