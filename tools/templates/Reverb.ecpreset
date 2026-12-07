@@ -1,0 +1,164 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "reverbTime",
+          "name": "Reverb Time (milliseconds)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 5000.0,
+            "min": 1.0,
+            "slider_max": 1000.0,
+            "slider_min": 1.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "diffusion",
+          "name": "Diffusion",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 75.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "decay",
+          "name": "Decay",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 25.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "brightness",
+          "name": "Brightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 10.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "dryOut",
+          "name": "Dry Out",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 924,
+          "value": {
+            "t": "Scalar",
+            "v": 90.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "wetOut",
+          "name": "Wet Out",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 925,
+          "value": {
+            "t": "Scalar",
+            "v": 10.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.audio.reverb",
+        "kind": "Effect"
+      },
+      "match": "ec.audio.reverb",
+      "name": "Reverb",
+      "uid": 919
+    }
+  ],
+  "name": "Reverb",
+  "properties": [],
+  "textAnimators": []
+}

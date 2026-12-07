@@ -1,0 +1,132 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "swivel",
+          "name": "Swivel",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "tilt",
+          "name": "Tilt",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "distanceToImage",
+          "name": "Distance to Image",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 30000.0,
+            "min": -1000.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "specularHighlight",
+          "name": "Specular Highlight",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 923,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "children": [
+            {
+              "hold_only": true,
+              "match": "drawPreviewWireframe",
+              "name": "Draw Preview Wireframe",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Checkbox"
+              },
+              "uid": 924,
+              "value": {
+                "t": "Bool",
+                "v": false
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "preview",
+          "name": "Preview",
+          "node": "Group",
+          "uid": 925
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.obsolete.basic3d",
+        "kind": "Effect"
+      },
+      "match": "ec.obsolete.basic3d",
+      "name": "Basic 3D",
+      "uid": 919
+    }
+  ],
+  "name": "Basic_3D",
+  "properties": [],
+  "textAnimators": []
+}

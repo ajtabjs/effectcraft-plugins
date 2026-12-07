@@ -1,0 +1,159 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "hue_shift",
+          "name": "Hue Shift",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": -1.0,
+            "slider_max": 1.0,
+            "slider_min": -1.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "preserve_luma",
+          "name": "Preserve Luma",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "saturation",
+          "name": "Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 8.0,
+            "min": -2.0,
+            "slider_max": 3.0,
+            "slider_min": -2.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "brightness",
+          "name": "Brightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 8.0,
+            "min": 0.0,
+            "slider_max": 3.0,
+            "slider_min": 0.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "scale_colors",
+          "name": "Scale Colors",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 924,
+          "value": {
+            "t": "Color",
+            "v": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "offset_darks",
+          "name": "Offset Darks",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2.0,
+            "min": -8.0,
+            "slider_max": 2.0,
+            "slider_min": -8.0
+          },
+          "uid": 925,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "org.effectcraft.reimpl.sapphire-hue-sat-bright",
+        "kind": "Effect"
+      },
+      "match": "org.effectcraft.reimpl.sapphire-hue-sat-bright",
+      "name": "S_HueSatBright",
+      "uid": 919
+    }
+  ],
+  "name": "S_HueSatBright",
+  "properties": [],
+  "textAnimators": []
+}

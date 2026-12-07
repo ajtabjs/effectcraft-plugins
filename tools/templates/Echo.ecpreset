@@ -1,0 +1,144 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "echoTime",
+          "name": "Echo Time (seconds)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 30.0,
+            "min": -30.0,
+            "slider_max": 5.0,
+            "slider_min": -5.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": -0.03333333333333333
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "numberOfEchoes",
+          "name": "Number Of Echoes",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 255.0,
+            "min": 0.0,
+            "slider_max": 30.0,
+            "slider_min": 0.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "startingIntensity",
+          "name": "Starting Intensity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "decay",
+          "name": "Decay",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "echoOperator",
+          "name": "Echo Operator",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Add",
+              "Maximum",
+              "Minimum",
+              "Screen",
+              "Composite In Back",
+              "Composite In Front",
+              "Blend"
+            ]
+          },
+          "uid": 924,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.time.echo",
+        "kind": "Effect"
+      },
+      "match": "ec.time.echo",
+      "name": "Echo",
+      "uid": 919
+    }
+  ],
+  "name": "Echo",
+  "properties": [],
+  "textAnimators": []
+}

@@ -1,0 +1,115 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "filterOptions",
+          "name": "Filter Options",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "High Pass",
+              "Low Pass"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "cutoffFrequency",
+          "name": "Cutoff Frequency",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 20000.0,
+            "min": 20.0,
+            "slider_max": 20000.0,
+            "slider_min": 20.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 2000.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "dryOut",
+          "name": "Dry Out",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "wetOut",
+          "name": "Wet Out",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.audio.highlowpass",
+        "kind": "Effect"
+      },
+      "match": "ec.audio.highlowpass",
+      "name": "High-Low Pass",
+      "uid": 919
+    }
+  ],
+  "name": "High-Low_Pass",
+  "properties": [],
+  "textAnimators": []
+}

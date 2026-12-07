@@ -1,0 +1,327 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "hold_only": false,
+              "match": "point1",
+              "name": "Point 1",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": true,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Point"
+              },
+              "uid": 920,
+              "value": {
+                "t": "Vec2",
+                "v": [
+                  32.0,
+                  24.0
+                ]
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "color1",
+              "name": "Color 1",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Color"
+              },
+              "uid": 922,
+              "value": {
+                "t": "Color",
+                "v": [
+                  1.0,
+                  1.0,
+                  0.0,
+                  1.0
+                ]
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "point2",
+              "name": "Point 2",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": true,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Point"
+              },
+              "uid": 923,
+              "value": {
+                "t": "Vec2",
+                "v": [
+                  288.0,
+                  24.0
+                ]
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "color2",
+              "name": "Color 2",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Color"
+              },
+              "uid": 924,
+              "value": {
+                "t": "Color",
+                "v": [
+                  0.0,
+                  1.0,
+                  0.0,
+                  1.0
+                ]
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "point3",
+              "name": "Point 3",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": true,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Point"
+              },
+              "uid": 925,
+              "value": {
+                "t": "Vec2",
+                "v": [
+                  32.0,
+                  216.0
+                ]
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "color3",
+              "name": "Color 3",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Color"
+              },
+              "uid": 926,
+              "value": {
+                "t": "Color",
+                "v": [
+                  1.0,
+                  0.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "point4",
+              "name": "Point 4",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": true,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Point"
+              },
+              "uid": 927,
+              "value": {
+                "t": "Vec2",
+                "v": [
+                  288.0,
+                  216.0
+                ]
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "color4",
+              "name": "Color 4",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Color"
+              },
+              "uid": 928,
+              "value": {
+                "t": "Color",
+                "v": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "positionsColors",
+          "name": "Positions & Colors",
+          "node": "Group",
+          "uid": 921
+        },
+        {
+          "hold_only": false,
+          "match": "blend",
+          "name": "Blend",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 10000.0,
+            "min": 1.0,
+            "slider_max": 1000.0,
+            "slider_min": 1.0
+          },
+          "uid": 929,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "jitter",
+          "name": "Jitter",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 500.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 930,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "opacity",
+          "name": "Opacity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 931,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "blendingMode",
+          "name": "Blending Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "None",
+              "Normal",
+              "Add",
+              "Multiply",
+              "Screen",
+              "Overlay",
+              "Soft Light",
+              "Hard Light",
+              "Color Dodge",
+              "Color Burn",
+              "Darken",
+              "Lighten",
+              "Difference",
+              "Exclusion",
+              "Hue",
+              "Saturation",
+              "Color",
+              "Luminosity"
+            ]
+          },
+          "uid": 932,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.generate.fourcolor",
+        "kind": "Effect"
+      },
+      "match": "ec.generate.fourcolor",
+      "name": "4-Color Gradient",
+      "uid": 919
+    }
+  ],
+  "name": "4-Color_Gradient",
+  "properties": [],
+  "textAnimators": []
+}

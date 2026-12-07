@@ -1,0 +1,327 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "rr",
+          "name": "Red-Red",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "rg",
+          "name": "Red-Green",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "rb",
+          "name": "Red-Blue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "rc",
+          "name": "Red-Const",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "gr",
+          "name": "Green-Red",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 924,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "gg",
+          "name": "Green-Green",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 925,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "gb",
+          "name": "Green-Blue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 926,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "gc",
+          "name": "Green-Const",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 927,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "br",
+          "name": "Blue-Red",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 928,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bg",
+          "name": "Blue-Green",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 929,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bb",
+          "name": "Blue-Blue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 930,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bc",
+          "name": "Blue-Const",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": -200.0,
+            "slider_max": 200.0,
+            "slider_min": -200.0
+          },
+          "uid": 931,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "monochrome",
+          "name": "Monochrome",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 932,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.color.channelmixer",
+        "kind": "Effect"
+      },
+      "match": "ec.color.channelmixer",
+      "name": "Channel Mixer",
+      "uid": 919
+    }
+  ],
+  "name": "Channel_Mixer",
+  "properties": [],
+  "textAnimators": []
+}

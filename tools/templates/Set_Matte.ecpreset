@@ -1,0 +1,165 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "takeMatteFromLayer",
+          "name": "Take Matte From Layer",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Layer"
+          },
+          "uid": 920,
+          "value": {
+            "t": "Layer",
+            "v": null
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "takeMatteFromLayerSource",
+          "name": "Take Matte From Layer Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "takeMatteFrom",
+          "name": "Use For Matte",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Red",
+              "Green",
+              "Blue",
+              "Alpha",
+              "Luminance",
+              "Hue",
+              "Lightness",
+              "Saturation",
+              "Full",
+              "Off"
+            ]
+          },
+          "uid": 922,
+          "value": {
+            "t": "Enum",
+            "v": 3
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "invertMatte",
+          "name": "Invert Matte",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 923,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "stretchMatteToFit",
+          "name": "Stretch Matte to Fit",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 924,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "compositeMatteWithOriginal",
+          "name": "Composite Matte with Original",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 925,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "premultiplyMatteLayer",
+          "name": "Premultiply Matte Layer",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 926,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.channel.setmatte",
+        "kind": "Effect"
+      },
+      "match": "ec.channel.setmatte",
+      "name": "Set Matte",
+      "uid": 919
+    }
+  ],
+  "name": "Set_Matte",
+  "properties": [],
+  "textAnimators": []
+}

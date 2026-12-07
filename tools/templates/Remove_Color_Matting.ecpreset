@@ -1,0 +1,63 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "backgroundColor",
+          "name": "Background Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 920,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "clipHdr",
+          "name": "Clip HDR Values",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.channel.removecolormatting",
+        "kind": "Effect"
+      },
+      "match": "ec.channel.removecolormatting",
+      "name": "Remove Color Matting",
+      "uid": 919
+    }
+  ],
+  "name": "Remove_Color_Matting",
+  "properties": [],
+  "textAnimators": []
+}

@@ -1,0 +1,111 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "additionalEdgeRadius",
+          "name": "Additional Edge Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 20.0,
+            "slider_min": 0.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 3.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "reduceChatter",
+          "name": "Reduce Chatter",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "alphaContrast",
+          "name": "Alpha Contrast",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 500.0,
+            "min": 100.0,
+            "slider_max": 300.0,
+            "slider_min": 100.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "strength",
+          "name": "Strength",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.key.keycleaner",
+        "kind": "Effect"
+      },
+      "match": "ec.key.keycleaner",
+      "name": "Key Cleaner",
+      "uid": 919
+    }
+  ],
+  "name": "Key_Cleaner",
+  "properties": [],
+  "textAnimators": []
+}

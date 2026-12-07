@@ -1,0 +1,190 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "waveType",
+          "name": "Wave Type",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Sine",
+              "Square",
+              "Triangle",
+              "Sawtooth",
+              "Circle",
+              "Semicircle",
+              "Uncircle",
+              "Noise",
+              "Smooth Noise"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "height",
+          "name": "Wave Height",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 1000.0,
+            "min": -1000.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 10.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "width",
+          "name": "Wave Width",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 10000.0,
+            "min": 1.0,
+            "slider_max": 500.0,
+            "slider_min": 1.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 40.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "direction",
+          "name": "Direction",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 90.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "speed",
+          "name": "Wave Speed",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 5.0,
+            "slider_min": -5.0
+          },
+          "uid": 924,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "pinning",
+          "name": "Pinning",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "None",
+              "All Edges",
+              "Center",
+              "Left Edge",
+              "Top Edge",
+              "Right Edge",
+              "Bottom Edge",
+              "Horizontal Edges",
+              "Vertical Edges"
+            ]
+          },
+          "uid": 925,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "phase",
+          "name": "Phase",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 926,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.distort.wavewarp",
+        "kind": "Effect"
+      },
+      "match": "ec.distort.wavewarp",
+      "name": "Wave Warp",
+      "uid": 919
+    }
+  ],
+  "name": "Wave_Warp",
+  "properties": [],
+  "textAnimators": []
+}

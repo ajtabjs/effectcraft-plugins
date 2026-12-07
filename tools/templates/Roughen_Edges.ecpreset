@@ -1,0 +1,337 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "edgeType",
+          "name": "Edge Type",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Roughen",
+              "Roughen Color",
+              "Cut",
+              "Spiky",
+              "Rusty",
+              "Rusty Color",
+              "Photocopy",
+              "Photocopy Color"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "edgeColor",
+          "name": "Edge Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.55,
+              0.3,
+              0.1,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "border",
+          "name": "Border",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 500.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 8.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "edgeSharpness",
+          "name": "Edge Sharpness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 10.0,
+            "min": 0.0,
+            "slider_max": 10.0,
+            "slider_min": 0.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "fractalInfluence",
+          "name": "Fractal Influence",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 924,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "scale",
+          "name": "Scale",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 1000.0,
+            "min": 10.0,
+            "slider_max": 300.0,
+            "slider_min": 10.0
+          },
+          "uid": 925,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "stretch",
+          "name": "Stretch Width or Height",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 10.0,
+            "min": -10.0,
+            "slider_max": 5.0,
+            "slider_min": -5.0
+          },
+          "uid": 926,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "offset",
+          "name": "Offset (Turbulence)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": true,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point"
+          },
+          "uid": 927,
+          "value": {
+            "t": "Vec2",
+            "v": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "complexity",
+          "name": "Complexity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 10.0,
+            "min": 1.0,
+            "slider_max": 10.0,
+            "slider_min": 1.0
+          },
+          "uid": 928,
+          "value": {
+            "t": "Scalar",
+            "v": 2.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "evolution",
+          "name": "Evolution",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 929,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "children": [
+            {
+              "hold_only": true,
+              "match": "cycleEvolution",
+              "name": "Cycle Evolution",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Checkbox"
+              },
+              "uid": 930,
+              "value": {
+                "t": "Bool",
+                "v": false
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "cycle",
+              "name": "Cycle (in Revolutions)",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 0,
+                "kind": "Slider",
+                "max": 1000.0,
+                "min": 1.0,
+                "slider_max": 20.0,
+                "slider_min": 1.0
+              },
+              "uid": 932,
+              "value": {
+                "t": "Scalar",
+                "v": 1.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "randomSeed",
+              "name": "Random Seed",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 0,
+                "kind": "Slider",
+                "max": 10000.0,
+                "min": 0.0,
+                "slider_max": 100.0,
+                "slider_min": 0.0
+              },
+              "uid": 933,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "evolutionOptions",
+          "name": "Evolution Options",
+          "node": "Group",
+          "uid": 931
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.stylize.roughenedges",
+        "kind": "Effect"
+      },
+      "match": "ec.stylize.roughenedges",
+      "name": "Roughen Edges",
+      "uid": 919
+    }
+  ],
+  "name": "Roughen_Edges",
+  "properties": [],
+  "textAnimators": []
+}

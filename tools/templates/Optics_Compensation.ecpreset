@@ -1,0 +1,153 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "fieldOfView",
+          "name": "Field Of View (FOV)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 180.0,
+            "slider_min": 0.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "reverseLensDistortion",
+          "name": "Reverse Lens Distortion",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "fovOrientation",
+          "name": "FOV Orientation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Horizontal",
+              "Vertical",
+              "Diagonal"
+            ]
+          },
+          "uid": 922,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "viewCenter",
+          "name": "View Center",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": true,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point"
+          },
+          "uid": 923,
+          "value": {
+            "t": "Vec2",
+            "v": [
+              160.0,
+              120.0
+            ]
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "optimalPixels",
+          "name": "Optimal Pixels (Invalidates Resize)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 924,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "resize",
+          "name": "Resize",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Off",
+              "Max 2X",
+              "Max 4X",
+              "Unlimited"
+            ]
+          },
+          "uid": 925,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.distort.opticscompensation",
+        "kind": "Effect"
+      },
+      "match": "ec.distort.opticscompensation",
+      "name": "Optics Compensation",
+      "uid": 919
+    }
+  ],
+  "name": "Optics_Compensation",
+  "properties": [],
+  "textAnimators": []
+}

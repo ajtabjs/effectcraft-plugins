@@ -1,0 +1,398 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "channels",
+          "name": "Channels",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Master",
+              "Individual Channels"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "children": [
+            {
+              "hold_only": false,
+              "match": "exposure",
+              "name": "Exposure",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 2,
+                "kind": "Slider",
+                "max": 100.0,
+                "min": -100.0,
+                "slider_max": 4.0,
+                "slider_min": -4.0
+              },
+              "uid": 921,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "offset",
+              "name": "Offset",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 4,
+                "kind": "Slider",
+                "max": 2.0,
+                "min": -2.0,
+                "slider_max": 0.5,
+                "slider_min": -0.5
+              },
+              "uid": 923,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "gamma",
+              "name": "Gamma Correction",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 2,
+                "kind": "Slider",
+                "max": 10.0,
+                "min": 0.1,
+                "slider_max": 10.0,
+                "slider_min": 0.1
+              },
+              "uid": 924,
+              "value": {
+                "t": "Scalar",
+                "v": 1.0
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "master",
+          "name": "Master",
+          "node": "Group",
+          "uid": 922
+        },
+        {
+          "children": [
+            {
+              "hold_only": false,
+              "match": "redExposure",
+              "name": "Exposure",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 2,
+                "kind": "Slider",
+                "max": 100.0,
+                "min": -100.0,
+                "slider_max": 4.0,
+                "slider_min": -4.0
+              },
+              "uid": 925,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "redOffset",
+              "name": "Offset",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 4,
+                "kind": "Slider",
+                "max": 2.0,
+                "min": -2.0,
+                "slider_max": 0.5,
+                "slider_min": -0.5
+              },
+              "uid": 927,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "redGamma",
+              "name": "Gamma Correction",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 2,
+                "kind": "Slider",
+                "max": 10.0,
+                "min": 0.1,
+                "slider_max": 10.0,
+                "slider_min": 0.1
+              },
+              "uid": 928,
+              "value": {
+                "t": "Scalar",
+                "v": 1.0
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "red",
+          "name": "Red",
+          "node": "Group",
+          "uid": 926
+        },
+        {
+          "children": [
+            {
+              "hold_only": false,
+              "match": "greenExposure",
+              "name": "Exposure",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 2,
+                "kind": "Slider",
+                "max": 100.0,
+                "min": -100.0,
+                "slider_max": 4.0,
+                "slider_min": -4.0
+              },
+              "uid": 929,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "greenOffset",
+              "name": "Offset",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 4,
+                "kind": "Slider",
+                "max": 2.0,
+                "min": -2.0,
+                "slider_max": 0.5,
+                "slider_min": -0.5
+              },
+              "uid": 931,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "greenGamma",
+              "name": "Gamma Correction",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 2,
+                "kind": "Slider",
+                "max": 10.0,
+                "min": 0.1,
+                "slider_max": 10.0,
+                "slider_min": 0.1
+              },
+              "uid": 932,
+              "value": {
+                "t": "Scalar",
+                "v": 1.0
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "green",
+          "name": "Green",
+          "node": "Group",
+          "uid": 930
+        },
+        {
+          "children": [
+            {
+              "hold_only": false,
+              "match": "blueExposure",
+              "name": "Exposure",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 2,
+                "kind": "Slider",
+                "max": 100.0,
+                "min": -100.0,
+                "slider_max": 4.0,
+                "slider_min": -4.0
+              },
+              "uid": 933,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "blueOffset",
+              "name": "Offset",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 4,
+                "kind": "Slider",
+                "max": 2.0,
+                "min": -2.0,
+                "slider_max": 0.5,
+                "slider_min": -0.5
+              },
+              "uid": 935,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "blueGamma",
+              "name": "Gamma Correction",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 2,
+                "kind": "Slider",
+                "max": 10.0,
+                "min": 0.1,
+                "slider_max": 10.0,
+                "slider_min": 0.1
+              },
+              "uid": 936,
+              "value": {
+                "t": "Scalar",
+                "v": 1.0
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "blue",
+          "name": "Blue",
+          "node": "Group",
+          "uid": 934
+        },
+        {
+          "hold_only": true,
+          "match": "bypassLinearLight",
+          "name": "Bypass Linear Light Conversion",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 937,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.color.exposure",
+        "kind": "Effect"
+      },
+      "match": "ec.color.exposure",
+      "name": "Exposure",
+      "uid": 919
+    }
+  ],
+  "name": "Exposure",
+  "properties": [],
+  "textAnimators": []
+}

@@ -1,0 +1,319 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "sourceLayer1",
+          "name": "Source Layer 1",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Layer"
+          },
+          "uid": 920,
+          "value": {
+            "t": "Layer",
+            "v": null
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "sourceLayer1Source",
+          "name": "Source Layer 1 Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "setRedTo",
+          "name": "Set Red To Source 1's",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Red",
+              "Green",
+              "Blue",
+              "Alpha",
+              "Luminance",
+              "Hue",
+              "Lightness",
+              "Saturation",
+              "Full",
+              "Half",
+              "Off"
+            ]
+          },
+          "uid": 922,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "sourceLayer2",
+          "name": "Source Layer 2",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Layer"
+          },
+          "uid": 923,
+          "value": {
+            "t": "Layer",
+            "v": null
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "sourceLayer2Source",
+          "name": "Source Layer 2 Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 924,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "setGreenTo",
+          "name": "Set Green To Source 2's",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Red",
+              "Green",
+              "Blue",
+              "Alpha",
+              "Luminance",
+              "Hue",
+              "Lightness",
+              "Saturation",
+              "Full",
+              "Half",
+              "Off"
+            ]
+          },
+          "uid": 925,
+          "value": {
+            "t": "Enum",
+            "v": 1
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "sourceLayer3",
+          "name": "Source Layer 3",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Layer"
+          },
+          "uid": 926,
+          "value": {
+            "t": "Layer",
+            "v": null
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "sourceLayer3Source",
+          "name": "Source Layer 3 Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 927,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "setBlueTo",
+          "name": "Set Blue To Source 3's",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Red",
+              "Green",
+              "Blue",
+              "Alpha",
+              "Luminance",
+              "Hue",
+              "Lightness",
+              "Saturation",
+              "Full",
+              "Half",
+              "Off"
+            ]
+          },
+          "uid": 928,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "sourceLayer4",
+          "name": "Source Layer 4",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Layer"
+          },
+          "uid": 929,
+          "value": {
+            "t": "Layer",
+            "v": null
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "sourceLayer4Source",
+          "name": "Source Layer 4 Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 930,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "setAlphaTo",
+          "name": "Set Alpha To Source 4's",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Red",
+              "Green",
+              "Blue",
+              "Alpha",
+              "Luminance",
+              "Hue",
+              "Lightness",
+              "Saturation",
+              "Full",
+              "Half",
+              "Off"
+            ]
+          },
+          "uid": 931,
+          "value": {
+            "t": "Enum",
+            "v": 3
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "stretchLayersToFit",
+          "name": "Stretch Layers to Fit",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 932,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.channel.setchannels",
+        "kind": "Effect"
+      },
+      "match": "ec.channel.setchannels",
+      "name": "Set Channels",
+      "uid": 919
+    }
+  ],
+  "name": "Set_Channels",
+  "properties": [],
+  "textAnimators": []
+}

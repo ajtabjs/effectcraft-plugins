@@ -1,7 +1,7 @@
 import { ec_set_manifest, ec_alloc, ec_manifest_ptr, ec_manifest_len, fp } from "./abi";
 import {
   bufp, copyN, fill, clamp01, clampf, luma709, max3, screen, overlay,
-  blurChannels, dirBlur, sampleEdge
+  blurChannels, blur4, glowPyramid, sampleEdge
 } from "./core";
 import * as core from "./core";
 
@@ -83,9 +83,13 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   const bias = fp(params, 12);
   const wx = fp(params, 13), wy = fp(params, 14);
   const wr = fp(params, 15), wg = fp(params, 16), wb = fp(params, 17);
-  const show = <i32>fp(params, 20);
-  const afterWidth = fp(params, 21) * <f32>Mathf.max(<f32>w, <f32>h) * <f32>scale;
-  const ar = fp(params, 22), ag = fp(params, 23), ab = fp(params, 24);
+  // Parameter indices count *flattened* values: a color is four of them, a
+  // point two. Getting one wrong shifts every index after it, which is how
+  // After Glow Width once read the after-glow colour (1.0) and blurred the
+  // whole frame by a frame width.
+  const show = <i32>fp(params, 19);
+  const afterWidth = fp(params, 20) * <f32>Mathf.max(<f32>w, <f32>h) * <f32>scale;
+  const ar = fp(params, 21), ag = fp(params, 22), ab = fp(params, 23);
   const asx = fp(params, 25), asy = fp(params, 26);
   const streakH = fp(params, 27) * widthBase;
   const streakV = fp(params, 28) * widthBase;
@@ -133,10 +137,25 @@ export function ec_render(pixels: i32, width: i32, height: i32,
     return 0;
   }
 
-  copyN(glow, bright, n);
-  blurChannels(glow, tmp, w, h,
-               widthBase * wx * wr, widthBase * wy * wg, widthBase * wx * wb,
-               widthBase * wy * wg, 3);
+  // The primary glow is built as a pyramid, not one wide blur. A single gaussian
+  // with a 400 px sigma on a 1080 px frame averages the frame to a flat lift;
+  // stacked octaves keep a bright core near the source with a wide falloff, which
+  // is the whole point of the effect.
+  const chanAvg: f32 = (wr + wg + wb) / 3.0;
+  copyN(tmp, bright, n);
+  glowPyramid(tmp, glow, w, h,
+              Mathf.max(widthBase * wx * chanAvg, <f32>0.0), 0,
+              <f32>1.0, <f32>1.0,
+              wx, wy, <f32>1.0);
+  // Per-channel widths refine the pyramid: a channel wider than the average gets
+  // the extra width, a narrower one keeps the average (it cannot be narrower than
+  // what the coarse octaves already spread).
+  if (wr != chanAvg || wg != chanAvg || wb != chanAvg) {
+    blurChannels(glow, tmp, w, h,
+                 Mathf.max(widthBase * wx * (wr - chanAvg), <f32>0.0),
+                 Mathf.max(widthBase * wy * (wg - chanAvg), <f32>0.0),
+                 Mathf.max(widthBase * wx * (wb - chanAvg), <f32>0.0), 0.0, 1);
+  }
 
   // Falloff shapes the decay curve; bias grows the outskirts.
   if (falloff != 0.0 || bias != 0.0) {
@@ -158,10 +177,11 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   }
 
   if (afterWidth > 0.5) {
+    // Stretch X/Y are a shape, not a per-channel width: a glow stretched along
+    // one axis is wider there for every channel. Applying them per channel
+    // blurs red wider than green and tints the halo green.
     copyN(sec, glow, n);
-    blurChannels(sec, tmp, w, h,
-                 afterWidth * asx * 1.0, afterWidth * asy * 1.0,
-                 afterWidth * asx * 1.0, afterWidth * asy * 1.0, 2);
+    blur4(sec, tmp, w, h, afterWidth * asx * 0.5, afterWidth * asy * 0.5, 2);
     for (let o = 0; o < n * 4; o += 16) {
       store<f32>(glow + <usize>o, load<f32>(glow + <usize>o) + load<f32>(sec + <usize>o) * ar);
       store<f32>(glow + <usize>o + 4, load<f32>(glow + <usize>o + 4) + load<f32>(sec + <usize>o + 4) * ag);
@@ -169,22 +189,27 @@ export function ec_render(pixels: i32, width: i32, height: i32,
     }
   }
 
+  // Streaks are a blur along one axis, done separably. A directional blur is
+  // O(taps) per pixel and its tap count grows with the streak length, which for
+  // a frame-wide streak is tens of millions of samples; a box blur along the
+  // axis is O(1) per pixel whatever the length, and stacking passes gives the
+  // same soft-ended look.
   if (streakH > 1.0) {
     copyN(tmp, glow, n);
-    dirBlur(sec, tmp, w, h, 1.0, 0.0, streakH, 0.0, 0.5, edgeMode, true);
+    blur4(tmp, sec, w, h, streakH * 0.5, 0.2, 3);
     for (let o = 0; o < n * 4; o += 16) {
-      store<f32>(glow + <usize>o, load<f32>(glow + <usize>o) + load<f32>(sec + <usize>o) * 0.5);
-      store<f32>(glow + <usize>o + 4, load<f32>(glow + <usize>o + 4) + load<f32>(sec + <usize>o + 4) * 0.5);
-      store<f32>(glow + <usize>o + 8, load<f32>(glow + <usize>o + 8) + load<f32>(sec + <usize>o + 8) * 0.5);
+      store<f32>(glow + <usize>o, load<f32>(glow + <usize>o) + load<f32>(tmp + <usize>o) * 0.5);
+      store<f32>(glow + <usize>o + 4, load<f32>(glow + <usize>o + 4) + load<f32>(tmp + <usize>o + 4) * 0.5);
+      store<f32>(glow + <usize>o + 8, load<f32>(glow + <usize>o + 8) + load<f32>(tmp + <usize>o + 8) * 0.5);
     }
   }
   if (streakV > 1.0) {
     copyN(tmp, glow, n);
-    dirBlur(sec, tmp, w, h, 0.0, 1.0, streakV, 0.0, 0.5, edgeMode, true);
+    blur4(tmp, sec, w, h, 0.2, streakV * 0.5, 3);
     for (let o = 0; o < n * 4; o += 16) {
-      store<f32>(glow + <usize>o, load<f32>(glow + <usize>o) + load<f32>(sec + <usize>o) * 0.5);
-      store<f32>(glow + <usize>o + 4, load<f32>(glow + <usize>o + 4) + load<f32>(sec + <usize>o + 4) * 0.5);
-      store<f32>(glow + <usize>o + 8, load<f32>(glow + <usize>o + 8) + load<f32>(sec + <usize>o + 8) * 0.5);
+      store<f32>(glow + <usize>o, load<f32>(glow + <usize>o) + load<f32>(tmp + <usize>o) * 0.5);
+      store<f32>(glow + <usize>o + 4, load<f32>(glow + <usize>o + 4) + load<f32>(tmp + <usize>o + 4) * 0.5);
+      store<f32>(glow + <usize>o + 8, load<f32>(glow + <usize>o + 8) + load<f32>(tmp + <usize>o + 8) * 0.5);
     }
   }
 

@@ -105,9 +105,13 @@ export function ec_render(pixels: i32, width: i32, height: i32,
       nb += amp * wB * cw * ((sb - bl) - (cb - cbl));
     }
 
-    store<f32>(p + <usize>o, nr);
-    store<f32>(p + <usize>o + 4, ng);
-    store<f32>(p + <usize>o + 8, nb);
+    // Sharpening overshoots on both sides of an edge, but a premultiplied
+    // buffer cannot carry a negative colour: it is not a representable pixel,
+    // and the host would clamp it on display anyway. Clamp here so the value
+    // that leaves the effect is the value that reaches the screen.
+    store<f32>(p + <usize>o, nr > 0.0 ? nr : 0.0);
+    store<f32>(p + <usize>o + 4, ng > 0.0 ? ng : 0.0);
+    store<f32>(p + <usize>o + 8, nb > 0.0 ? nb : 0.0);
     store<f32>(p + <usize>o + 12, load<f32>(src + <usize>o + 12));
   }
   return 0;

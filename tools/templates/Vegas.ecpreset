@@ -1,0 +1,636 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "stroke",
+          "name": "Stroke",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Image Contours",
+              "Mask/Path"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "inputLayer",
+          "name": "Image Contours: Input Layer",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Layer"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Layer",
+            "v": null
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "inputLayerSource",
+          "name": "Image Contours: Input Layer Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 922,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "invertInput",
+          "name": "Image Contours: Invert Input",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 923,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "ifLayerSizesDiffer",
+          "name": "Image Contours: If Layer Sizes Differ",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Center",
+              "Stretch to Fit"
+            ]
+          },
+          "uid": 924,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "channel",
+          "name": "Image Contours: Channel",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Intensity",
+              "Red",
+              "Green",
+              "Blue",
+              "Alpha"
+            ]
+          },
+          "uid": 925,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "threshold",
+          "name": "Image Contours: Threshold",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 926,
+          "value": {
+            "t": "Scalar",
+            "v": 50.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "preBlur",
+          "name": "Image Contours: Pre-Blur",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 20.0,
+            "slider_min": 0.0
+          },
+          "uid": 927,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "tolerance",
+          "name": "Image Contours: Tolerance",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 0.1,
+            "slider_min": 0.0
+          },
+          "uid": 928,
+          "value": {
+            "t": "Scalar",
+            "v": 0.01
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "renderMode",
+          "name": "Image Contours: Render",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "All Contours",
+              "Selected Contour"
+            ]
+          },
+          "uid": 929,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "selectedContour",
+          "name": "Image Contours: Selected Contour",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 1000.0,
+            "min": 1.0,
+            "slider_max": 20.0,
+            "slider_min": 1.0
+          },
+          "uid": 930,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "shorterContoursHave",
+          "name": "Image Contours: Shorter Contours Have",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Same Number of Segments",
+              "Fewer Segments"
+            ]
+          },
+          "uid": 931,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "path",
+          "name": "Mask/Path: Path",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Mask"
+          },
+          "uid": 932,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "segments",
+          "name": "Segments: Segments",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 1000.0,
+            "min": 1.0,
+            "slider_max": 100.0,
+            "slider_min": 1.0
+          },
+          "uid": 933,
+          "value": {
+            "t": "Scalar",
+            "v": 32.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "length",
+          "name": "Segments: Length",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 934,
+          "value": {
+            "t": "Scalar",
+            "v": 0.5
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "segmentDistribution",
+          "name": "Segments: Segment Distribution",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Bunched",
+              "Even"
+            ]
+          },
+          "uid": 935,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "rotation",
+          "name": "Segments: Rotation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 936,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "randomPhase",
+          "name": "Segments: Random Phase",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 937,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "randomSeed",
+          "name": "Segments: Random Seed",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 10000.0,
+            "min": 1.0,
+            "slider_max": 100.0,
+            "slider_min": 1.0
+          },
+          "uid": 938,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "blendMode",
+          "name": "Rendering: Blend Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Transparent",
+              "Over",
+              "Under",
+              "Stencil"
+            ]
+          },
+          "uid": 939,
+          "value": {
+            "t": "Enum",
+            "v": 1
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "color",
+          "name": "Rendering: Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 940,
+          "value": {
+            "t": "Color",
+            "v": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "width",
+          "name": "Rendering: Width",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 20.0,
+            "slider_min": 0.0
+          },
+          "uid": 941,
+          "value": {
+            "t": "Scalar",
+            "v": 2.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "hardness",
+          "name": "Rendering: Hardness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 942,
+          "value": {
+            "t": "Scalar",
+            "v": 0.5
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "startOpacity",
+          "name": "Rendering: Start Opacity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 943,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "midpointOpacity",
+          "name": "Rendering: Mid-point Opacity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 944,
+          "value": {
+            "t": "Scalar",
+            "v": 0.5
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "midpointPosition",
+          "name": "Rendering: Mid-point Position",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 945,
+          "value": {
+            "t": "Scalar",
+            "v": 0.5
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "endOpacity",
+          "name": "Rendering: End Opacity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 946,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.generate.vegas",
+        "kind": "Effect"
+      },
+      "match": "ec.generate.vegas",
+      "name": "Vegas",
+      "uid": 919
+    }
+  ],
+  "name": "Vegas",
+  "properties": [],
+  "textAnimators": []
+}

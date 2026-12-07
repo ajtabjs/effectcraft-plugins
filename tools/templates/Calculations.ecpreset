@@ -1,0 +1,255 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "inputChannel",
+          "name": "Input Channel",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "RGBA",
+              "Gray",
+              "Red",
+              "Green",
+              "Blue",
+              "Alpha"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "invertInput",
+          "name": "Invert Input",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "secondLayer",
+          "name": "Second Layer",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Layer"
+          },
+          "uid": 922,
+          "value": {
+            "t": "Layer",
+            "v": null
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "secondLayerSource",
+          "name": "Second Layer Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 923,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "secondLayerChannel",
+          "name": "Second Layer Channel",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "RGBA",
+              "Gray",
+              "Red",
+              "Green",
+              "Blue",
+              "Alpha"
+            ]
+          },
+          "uid": 924,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "secondLayerOpacity",
+          "name": "Second Layer Opacity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 925,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "invertSecondLayer",
+          "name": "Invert Second Layer",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 926,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "stretchSecondLayerToFit",
+          "name": "Stretch Second Layer to Fit",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 927,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "blendingMode",
+          "name": "Blending Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Normal",
+              "Darken",
+              "Multiply",
+              "Color Burn",
+              "Linear Burn",
+              "Add",
+              "Lighten",
+              "Screen",
+              "Color Dodge",
+              "Linear Dodge",
+              "Overlay",
+              "Soft Light",
+              "Hard Light",
+              "Linear Light",
+              "Vivid Light",
+              "Pin Light",
+              "Hard Mix",
+              "Difference",
+              "Exclusion",
+              "Hue",
+              "Saturation",
+              "Luminosity"
+            ]
+          },
+          "uid": 928,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "preserveTransparency",
+          "name": "Preserve Transparency",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 929,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.channel.calculations",
+        "kind": "Effect"
+      },
+      "match": "ec.channel.calculations",
+      "name": "Calculations",
+      "uid": 919
+    }
+  ],
+  "name": "Calculations",
+  "properties": [],
+  "textAnimators": []
+}

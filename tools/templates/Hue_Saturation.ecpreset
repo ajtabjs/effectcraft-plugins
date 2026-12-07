@@ -1,0 +1,1179 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "channelControl",
+          "name": "Channel Control",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Master",
+              "Reds",
+              "Yellows",
+              "Greens",
+              "Cyans",
+              "Blues",
+              "Magentas"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "hue",
+          "name": "Master Hue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "saturation",
+          "name": "Master Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "lightness",
+          "name": "Master Lightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "redsHue",
+          "name": "Red Hue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 924,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "redsSaturation",
+          "name": "Red Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 925,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "redsLightness",
+          "name": "Red Lightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 926,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "redsRangeStart",
+          "name": "Red Range Start",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 927,
+          "value": {
+            "t": "Scalar",
+            "v": -15.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "redsRangeEnd",
+          "name": "Red Range End",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 928,
+          "value": {
+            "t": "Scalar",
+            "v": 15.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "redsStartFalloff",
+          "name": "Red Start Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 929,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "redsEndFalloff",
+          "name": "Red End Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 930,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "yellowsHue",
+          "name": "Yellow Hue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 931,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "yellowsSaturation",
+          "name": "Yellow Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 932,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "yellowsLightness",
+          "name": "Yellow Lightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 933,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "yellowsRangeStart",
+          "name": "Yellow Range Start",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 934,
+          "value": {
+            "t": "Scalar",
+            "v": 45.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "yellowsRangeEnd",
+          "name": "Yellow Range End",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 935,
+          "value": {
+            "t": "Scalar",
+            "v": 75.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "yellowsStartFalloff",
+          "name": "Yellow Start Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 936,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "yellowsEndFalloff",
+          "name": "Yellow End Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 937,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "greensHue",
+          "name": "Green Hue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 938,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "greensSaturation",
+          "name": "Green Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 939,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "greensLightness",
+          "name": "Green Lightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 940,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "greensRangeStart",
+          "name": "Green Range Start",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 941,
+          "value": {
+            "t": "Scalar",
+            "v": 105.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "greensRangeEnd",
+          "name": "Green Range End",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 942,
+          "value": {
+            "t": "Scalar",
+            "v": 135.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "greensStartFalloff",
+          "name": "Green Start Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 943,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "greensEndFalloff",
+          "name": "Green End Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 944,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "cyansHue",
+          "name": "Cyan Hue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 945,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "cyansSaturation",
+          "name": "Cyan Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 946,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "cyansLightness",
+          "name": "Cyan Lightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 947,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "cyansRangeStart",
+          "name": "Cyan Range Start",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 948,
+          "value": {
+            "t": "Scalar",
+            "v": 165.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "cyansRangeEnd",
+          "name": "Cyan Range End",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 949,
+          "value": {
+            "t": "Scalar",
+            "v": 195.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "cyansStartFalloff",
+          "name": "Cyan Start Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 950,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "cyansEndFalloff",
+          "name": "Cyan End Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 951,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bluesHue",
+          "name": "Blue Hue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 952,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bluesSaturation",
+          "name": "Blue Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 953,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bluesLightness",
+          "name": "Blue Lightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 954,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bluesRangeStart",
+          "name": "Blue Range Start",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 955,
+          "value": {
+            "t": "Scalar",
+            "v": 225.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bluesRangeEnd",
+          "name": "Blue Range End",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 956,
+          "value": {
+            "t": "Scalar",
+            "v": 255.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bluesStartFalloff",
+          "name": "Blue Start Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 957,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "bluesEndFalloff",
+          "name": "Blue End Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 958,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "magentasHue",
+          "name": "Magenta Hue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 959,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "magentasSaturation",
+          "name": "Magenta Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 960,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "magentasLightness",
+          "name": "Magenta Lightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 961,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "magentasRangeStart",
+          "name": "Magenta Range Start",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 962,
+          "value": {
+            "t": "Scalar",
+            "v": 285.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "magentasRangeEnd",
+          "name": "Magenta Range End",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 720.0,
+            "min": -360.0,
+            "slider_max": 360.0,
+            "slider_min": -180.0
+          },
+          "uid": 963,
+          "value": {
+            "t": "Scalar",
+            "v": 315.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "magentasStartFalloff",
+          "name": "Magenta Start Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 964,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "magentasEndFalloff",
+          "name": "Magenta End Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 180.0,
+            "min": 0.0,
+            "slider_max": 90.0,
+            "slider_min": 0.0
+          },
+          "uid": 965,
+          "value": {
+            "t": "Scalar",
+            "v": 30.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "colorize",
+          "name": "Colorize",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 966,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "colorizeHue",
+          "name": "Colorize Hue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 967,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "colorizeSaturation",
+          "name": "Colorize Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 968,
+          "value": {
+            "t": "Scalar",
+            "v": 25.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "colorizeLightness",
+          "name": "Colorize Lightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 969,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.color.huesaturation",
+        "kind": "Effect"
+      },
+      "match": "ec.color.huesaturation",
+      "name": "Hue/Saturation",
+      "uid": 919
+    }
+  ],
+  "name": "Hue_Saturation",
+  "properties": [],
+  "textAnimators": []
+}

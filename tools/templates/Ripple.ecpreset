@@ -1,0 +1,180 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "radius",
+          "name": "Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 50.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "center",
+          "name": "Center of Ripple",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": true,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Vec2",
+            "v": [
+              160.0,
+              120.0
+            ]
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "conversion",
+          "name": "Type of Conversion",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Asymmetric",
+              "Symmetric"
+            ]
+          },
+          "uid": 922,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "speed",
+          "name": "Wave Speed",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 15.0,
+            "min": -15.0,
+            "slider_max": 5.0,
+            "slider_min": -5.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "waveWidth",
+          "name": "Wave Width",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 1000.0,
+            "min": 1.0,
+            "slider_max": 100.0,
+            "slider_min": 1.0
+          },
+          "uid": 924,
+          "value": {
+            "t": "Scalar",
+            "v": 20.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "waveHeight",
+          "name": "Wave Height",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 400.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 925,
+          "value": {
+            "t": "Scalar",
+            "v": 10.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "phase",
+          "name": "Ripple Phase",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 926,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.distort.ripple",
+        "kind": "Effect"
+      },
+      "match": "ec.distort.ripple",
+      "name": "Ripple",
+      "uid": 919
+    }
+  ],
+  "name": "Ripple",
+  "properties": [],
+  "textAnimators": []
+}

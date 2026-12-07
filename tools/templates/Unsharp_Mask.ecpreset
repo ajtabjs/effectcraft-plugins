@@ -1,0 +1,92 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "amount",
+          "name": "Amount",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 500.0,
+            "min": 0.0,
+            "slider_max": 500.0,
+            "slider_min": 0.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 50.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "radius",
+          "name": "Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 500.0,
+            "min": 0.1,
+            "slider_max": 50.0,
+            "slider_min": 0.1
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "threshold",
+          "name": "Threshold",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 255.0,
+            "min": 0.0,
+            "slider_max": 255.0,
+            "slider_min": 0.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.blur.unsharp",
+        "kind": "Effect"
+      },
+      "match": "ec.blur.unsharp",
+      "name": "Unsharp Mask",
+      "uid": 919
+    }
+  ],
+  "name": "Unsharp_Mask",
+  "properties": [],
+  "textAnimators": []
+}

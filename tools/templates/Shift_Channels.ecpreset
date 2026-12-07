@@ -1,0 +1,148 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "takeAlphaFrom",
+          "name": "Take Alpha From",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Alpha",
+              "Red",
+              "Green",
+              "Blue",
+              "Luminance",
+              "Hue",
+              "Lightness",
+              "Saturation",
+              "Full On",
+              "Full Off",
+              "Half On"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "takeRedFrom",
+          "name": "Take Red From",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Alpha",
+              "Red",
+              "Green",
+              "Blue",
+              "Luminance",
+              "Hue",
+              "Lightness",
+              "Saturation",
+              "Full On",
+              "Full Off",
+              "Half On"
+            ]
+          },
+          "uid": 921,
+          "value": {
+            "t": "Enum",
+            "v": 1
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "takeGreenFrom",
+          "name": "Take Green From",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Alpha",
+              "Red",
+              "Green",
+              "Blue",
+              "Luminance",
+              "Hue",
+              "Lightness",
+              "Saturation",
+              "Full On",
+              "Full Off",
+              "Half On"
+            ]
+          },
+          "uid": 922,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "takeBlueFrom",
+          "name": "Take Blue From",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Alpha",
+              "Red",
+              "Green",
+              "Blue",
+              "Luminance",
+              "Hue",
+              "Lightness",
+              "Saturation",
+              "Full On",
+              "Full Off",
+              "Half On"
+            ]
+          },
+          "uid": 923,
+          "value": {
+            "t": "Enum",
+            "v": 3
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.channel.shiftchannels",
+        "kind": "Effect"
+      },
+      "match": "ec.channel.shiftchannels",
+      "name": "Shift Channels",
+      "uid": 919
+    }
+  ],
+  "name": "Shift_Channels",
+  "properties": [],
+  "textAnimators": []
+}

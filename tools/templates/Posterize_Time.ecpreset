@@ -1,0 +1,44 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "frameRate",
+          "name": "Frame Rate",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 99.0,
+            "min": 0.1,
+            "slider_max": 60.0,
+            "slider_min": 1.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 12.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.time.posterizetime",
+        "kind": "Effect"
+      },
+      "match": "ec.time.posterizetime",
+      "name": "Posterize Time",
+      "uid": 919
+    }
+  ],
+  "name": "Posterize_Time",
+  "properties": [],
+  "textAnimators": []
+}

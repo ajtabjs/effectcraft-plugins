@@ -1,0 +1,66 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "radius",
+          "name": "Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 2500.0,
+            "min": 0.0,
+            "slider_max": 2500.0,
+            "slider_min": 0.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "center",
+          "name": "Center of Sphere",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": true,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Vec2",
+            "v": [
+              160.0,
+              120.0
+            ]
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.distort.spherize",
+        "kind": "Effect"
+      },
+      "match": "ec.distort.spherize",
+      "name": "Spherize",
+      "uid": 919
+    }
+  ],
+  "name": "Spherize",
+  "properties": [],
+  "textAnimators": []
+}

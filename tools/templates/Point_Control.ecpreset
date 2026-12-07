@@ -1,0 +1,42 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "point",
+          "name": "Point",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": true,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point"
+          },
+          "uid": 920,
+          "value": {
+            "t": "Vec2",
+            "v": [
+              160.0,
+              120.0
+            ]
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.control.point",
+        "kind": "Effect"
+      },
+      "match": "ec.control.point",
+      "name": "Point Control",
+      "uid": 919
+    }
+  ],
+  "name": "Point_Control",
+  "properties": [],
+  "textAnimators": []
+}

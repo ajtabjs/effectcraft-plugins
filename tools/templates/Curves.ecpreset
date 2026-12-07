@@ -1,0 +1,134 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "channel",
+          "name": "Channel",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "rgb",
+          "name": "RGB",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Str",
+            "v": "0,0 1,1"
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "red",
+          "name": "Red",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 922,
+          "value": {
+            "t": "Str",
+            "v": "0,0 1,1"
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "green",
+          "name": "Green",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 923,
+          "value": {
+            "t": "Str",
+            "v": "0,0 1,1"
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "blue",
+          "name": "Blue",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 924,
+          "value": {
+            "t": "Str",
+            "v": "0,0 1,1"
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "alpha",
+          "name": "Alpha",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 925,
+          "value": {
+            "t": "Str",
+            "v": "0,0 1,1"
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.color.curves",
+        "kind": "Effect"
+      },
+      "match": "ec.color.curves",
+      "name": "Curves",
+      "uid": 919
+    }
+  ],
+  "name": "Curves",
+  "properties": [],
+  "textAnimators": []
+}

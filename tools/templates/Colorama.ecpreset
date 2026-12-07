@@ -1,0 +1,591 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "hold_only": true,
+              "match": "mode",
+              "name": "Get Phase From",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Popup",
+                "options": [
+                  "Intensity",
+                  "Red",
+                  "Green",
+                  "Blue",
+                  "Hue",
+                  "Lightness",
+                  "Saturation",
+                  "Value",
+                  "Alpha",
+                  "Zero"
+                ]
+              },
+              "uid": 920,
+              "value": {
+                "t": "Enum",
+                "v": 0
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "addPhase",
+              "name": "Add Phase",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Layer"
+              },
+              "uid": 922,
+              "value": {
+                "t": "Layer",
+                "v": null
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "addPhaseSource",
+              "name": "Add Phase Source",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Hidden"
+              },
+              "uid": 923,
+              "value": {
+                "t": "Enum",
+                "v": 2
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "addPhaseFrom",
+              "name": "Add Phase From",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Popup",
+                "options": [
+                  "Intensity",
+                  "Red",
+                  "Green",
+                  "Blue",
+                  "Hue",
+                  "Lightness",
+                  "Saturation",
+                  "Value",
+                  "Alpha",
+                  "Zero"
+                ]
+              },
+              "uid": 924,
+              "value": {
+                "t": "Enum",
+                "v": 0
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "addMode",
+              "name": "Add Mode",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Popup",
+                "options": [
+                  "Wrap",
+                  "Clamp",
+                  "Average",
+                  "Screen"
+                ]
+              },
+              "uid": 925,
+              "value": {
+                "t": "Enum",
+                "v": 0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "phaseShift",
+              "name": "Phase Shift",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Angle"
+              },
+              "uid": 926,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "inputPhase",
+          "name": "Input Phase",
+          "node": "Group",
+          "uid": 921
+        },
+        {
+          "children": [
+            {
+              "hold_only": true,
+              "match": "usePresetPalette",
+              "name": "Use Preset Palette",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Popup",
+                "options": [
+                  "Hue Cycle",
+                  "Ramp Grayscale",
+                  "Fire",
+                  "Ice",
+                  "Ramp Red",
+                  "Ramp Green",
+                  "Ramp Blue",
+                  "Pastel Cycle",
+                  "Custom"
+                ]
+              },
+              "uid": 927,
+              "value": {
+                "t": "Enum",
+                "v": 0
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "palette",
+              "name": "Output Cycle",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Text"
+              },
+              "uid": 929,
+              "value": {
+                "t": "Str",
+                "v": "0:1,0,0 0.1667:1,1,0 0.3333:0,1,0 0.5:0,1,1 0.6667:0,0,1 0.8333:1,0,1"
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "cycles",
+              "name": "Cycle Repetitions",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 1,
+                "kind": "Slider",
+                "max": 100.0,
+                "min": 0.0,
+                "slider_max": 10.0,
+                "slider_min": 0.0
+              },
+              "uid": 930,
+              "value": {
+                "t": "Scalar",
+                "v": 1.0
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "interpolatePalette",
+              "name": "Interpolate Palette",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Checkbox"
+              },
+              "uid": 931,
+              "value": {
+                "t": "Bool",
+                "v": true
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "outputCycle",
+          "name": "Output Cycle",
+          "node": "Group",
+          "uid": 928
+        },
+        {
+          "children": [
+            {
+              "hold_only": true,
+              "match": "modify",
+              "name": "Modify",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Popup",
+                "options": [
+                  "All",
+                  "Red",
+                  "Green",
+                  "Blue",
+                  "Hue",
+                  "Lightness",
+                  "Saturation",
+                  "Value",
+                  "Red & Green",
+                  "Green & Blue",
+                  "Blue & Red",
+                  "None"
+                ]
+              },
+              "uid": 932,
+              "value": {
+                "t": "Enum",
+                "v": 0
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "modifyAlpha",
+              "name": "Modify Alpha",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Checkbox"
+              },
+              "uid": 934,
+              "value": {
+                "t": "Bool",
+                "v": false
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "changeEmptyPixels",
+              "name": "Change Empty Pixels",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Checkbox"
+              },
+              "uid": 935,
+              "value": {
+                "t": "Bool",
+                "v": false
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "modify",
+          "name": "Modify",
+          "node": "Group",
+          "uid": 933
+        },
+        {
+          "children": [
+            {
+              "hold_only": false,
+              "match": "matchingColor",
+              "name": "Matching Color",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Color"
+              },
+              "uid": 936,
+              "value": {
+                "t": "Color",
+                "v": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "matchingTolerance",
+              "name": "Matching Tolerance",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 1,
+                "kind": "Slider",
+                "max": 100.0,
+                "min": 0.0,
+                "slider_max": 100.0,
+                "slider_min": 0.0
+              },
+              "uid": 938,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": false,
+              "match": "matchingSoftness",
+              "name": "Matching Softness",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "decimals": 1,
+                "kind": "Slider",
+                "max": 100.0,
+                "min": 0.0,
+                "slider_max": 100.0,
+                "slider_min": 0.0
+              },
+              "uid": 939,
+              "value": {
+                "t": "Scalar",
+                "v": 0.0
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "matchingMode",
+              "name": "Matching Mode",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Popup",
+                "options": [
+                  "Off",
+                  "RGB",
+                  "Hue",
+                  "Chroma"
+                ]
+              },
+              "uid": 940,
+              "value": {
+                "t": "Enum",
+                "v": 0
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "pixelSelection",
+          "name": "Pixel Selection",
+          "node": "Group",
+          "uid": 937
+        },
+        {
+          "children": [
+            {
+              "hold_only": true,
+              "match": "maskLayer",
+              "name": "Mask Layer",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Layer"
+              },
+              "uid": 941,
+              "value": {
+                "t": "Layer",
+                "v": null
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "maskLayerSource",
+              "name": "Mask Layer Source",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Hidden"
+              },
+              "uid": 943,
+              "value": {
+                "t": "Enum",
+                "v": 2
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "maskingMode",
+              "name": "Masking Mode",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Popup",
+                "options": [
+                  "Off",
+                  "Luminance",
+                  "Inverted Luminance",
+                  "Alpha",
+                  "Inverted Alpha"
+                ]
+              },
+              "uid": 944,
+              "value": {
+                "t": "Enum",
+                "v": 0
+              }
+            },
+            {
+              "hold_only": true,
+              "match": "compositeOverLayer",
+              "name": "Composite Over Layer",
+              "node": "Prop",
+              "shown_dims": 0,
+              "spatial": false,
+              "static_only": false,
+              "three_d_only": false,
+              "two_d_only": false,
+              "ui": {
+                "kind": "Checkbox"
+              },
+              "uid": 945,
+              "value": {
+                "t": "Bool",
+                "v": true
+              }
+            }
+          ],
+          "enabled": true,
+          "kind": {
+            "kind": "Plain"
+          },
+          "match": "masking",
+          "name": "Masking",
+          "node": "Group",
+          "uid": 942
+        },
+        {
+          "hold_only": false,
+          "match": "blend",
+          "name": "Blend With Original",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 946,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.color.colorama",
+        "kind": "Effect"
+      },
+      "match": "ec.color.colorama",
+      "name": "Colorama",
+      "uid": 919
+    }
+  ],
+  "name": "Colorama",
+  "properties": [],
+  "textAnimators": []
+}

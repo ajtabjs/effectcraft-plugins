@@ -1,0 +1,68 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "bass",
+          "name": "Bass",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "treble",
+          "name": "Treble",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": -100.0,
+            "slider_max": 100.0,
+            "slider_min": -100.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.audio.basstreble",
+        "kind": "Effect"
+      },
+      "match": "ec.audio.basstreble",
+      "name": "Bass & Treble",
+      "uid": 919
+    }
+  ],
+  "name": "Bass___Treble",
+  "properties": [],
+  "textAnimators": []
+}

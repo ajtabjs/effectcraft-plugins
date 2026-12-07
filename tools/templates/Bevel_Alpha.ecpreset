@@ -1,0 +1,111 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "edgeThickness",
+          "name": "Edge Thickness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 200.0,
+            "min": 0.0,
+            "slider_max": 10.0,
+            "slider_min": 0.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 2.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "lightAngle",
+          "name": "Light Angle",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": -60.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "lightColor",
+          "name": "Light Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 922,
+          "value": {
+            "t": "Color",
+            "v": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "lightIntensity",
+          "name": "Light Intensity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1.0,
+            "min": 0.0,
+            "slider_max": 1.0,
+            "slider_min": 0.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 0.4
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.perspective.bevelalpha",
+        "kind": "Effect"
+      },
+      "match": "ec.perspective.bevelalpha",
+      "name": "Bevel Alpha",
+      "uid": 919
+    }
+  ],
+  "name": "Bevel_Alpha",
+  "properties": [],
+  "textAnimators": []
+}

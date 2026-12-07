@@ -1,0 +1,42 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "lut",
+          "name": "LUT",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "filters": [
+              "cube"
+            ],
+            "kind": "File"
+          },
+          "uid": 920,
+          "value": {
+            "t": "Str",
+            "v": ""
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.utility.applylut",
+        "kind": "Effect"
+      },
+      "match": "ec.utility.applylut",
+      "name": "Apply Color LUT",
+      "uid": 919
+    }
+  ],
+  "name": "Apply_Color_LUT",
+  "properties": [],
+  "textAnimators": []
+}

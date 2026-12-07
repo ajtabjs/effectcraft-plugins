@@ -3,6 +3,7 @@
 // Exercise the ABI exactly as plugins.md describes: one ec_alloc buffer holding
 // nparams little-endian f64 values followed by w*h*4 little-endian f32 pixels.
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 
 const wasmPath = process.argv[2];
@@ -11,7 +12,7 @@ const H = parseInt(process.argv[4] || '256', 10);
 const overrides = process.argv[5] && fs.existsSync(process.argv[5])
   ? JSON.parse(fs.readFileSync(process.argv[5], 'utf8'))
   : {};
-const outPath = process.argv[6] || '/tmp/opencode/out.ppm';
+const outPath = process.argv[6] || path.join(os.tmpdir(), 'effectcraft-out.ppm');
 
 const bytes = fs.readFileSync(wasmPath);
 const mod = new WebAssembly.Module(bytes);

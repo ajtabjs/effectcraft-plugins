@@ -1,0 +1,44 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "amount",
+          "name": "Sharpen Amount",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 4000.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.blur.sharpen",
+        "kind": "Effect"
+      },
+      "match": "ec.blur.sharpen",
+      "name": "Sharpen",
+      "uid": 919
+    }
+  ],
+  "name": "Sharpen",
+  "properties": [],
+  "textAnimators": []
+}

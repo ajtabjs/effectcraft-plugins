@@ -1,0 +1,190 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "waveformOptions",
+          "name": "Waveform Options",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Sine",
+              "Triangle",
+              "Saw",
+              "Square",
+              "White Noise"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "frequency1",
+          "name": "Frequency 1",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 22000.0,
+            "min": 0.0,
+            "slider_max": 2000.0,
+            "slider_min": 0.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 440.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "frequency2",
+          "name": "Frequency 2",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 22000.0,
+            "min": 0.0,
+            "slider_max": 2000.0,
+            "slider_min": 0.0
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 493.88
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "frequency3",
+          "name": "Frequency 3",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 22000.0,
+            "min": 0.0,
+            "slider_max": 2000.0,
+            "slider_min": 0.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 587.33
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "frequency4",
+          "name": "Frequency 4",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 22000.0,
+            "min": 0.0,
+            "slider_max": 2000.0,
+            "slider_min": 0.0
+          },
+          "uid": 924,
+          "value": {
+            "t": "Scalar",
+            "v": 659.26
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "frequency5",
+          "name": "Frequency 5",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 22000.0,
+            "min": 0.0,
+            "slider_max": 2000.0,
+            "slider_min": 0.0
+          },
+          "uid": 925,
+          "value": {
+            "t": "Scalar",
+            "v": 783.99
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "level",
+          "name": "Level",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 926,
+          "value": {
+            "t": "Scalar",
+            "v": 20.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.audio.tone",
+        "kind": "Effect"
+      },
+      "match": "ec.audio.tone",
+      "name": "Tone",
+      "uid": 919
+    }
+  ],
+  "name": "Tone",
+  "properties": [],
+  "textAnimators": []
+}

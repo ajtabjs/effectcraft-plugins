@@ -1,0 +1,44 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "amount",
+          "name": "Amount",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 100.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.utility.hdrcompression",
+        "kind": "Effect"
+      },
+      "match": "ec.utility.hdrcompression",
+      "name": "HDR Highlight Compression",
+      "uid": 919
+    }
+  ],
+  "name": "HDR_Highlight_Compression",
+  "properties": [],
+  "textAnimators": []
+}

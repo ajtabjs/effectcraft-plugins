@@ -1,0 +1,91 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "mode",
+          "name": "Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Compress Range",
+              "Expand Range"
+            ]
+          },
+          "uid": 920,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "gain",
+          "name": "Gain",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 1.0,
+            "slider_max": 100.0,
+            "slider_min": 1.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "gamma",
+          "name": "Gamma",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 10.0,
+            "min": 0.1,
+            "slider_max": 3.0,
+            "slider_min": 0.1
+          },
+          "uid": 922,
+          "value": {
+            "t": "Scalar",
+            "v": 1.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.utility.hdrcompander",
+        "kind": "Effect"
+      },
+      "match": "ec.utility.hdrcompander",
+      "name": "HDR Compander",
+      "uid": 919
+    }
+  ],
+  "name": "HDR_Compander",
+  "properties": [],
+  "textAnimators": []
+}

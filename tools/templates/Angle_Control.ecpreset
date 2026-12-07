@@ -1,0 +1,39 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "angle",
+          "name": "Angle",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 920,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.control.angle",
+        "kind": "Effect"
+      },
+      "match": "ec.control.angle",
+      "name": "Angle Control",
+      "uid": 919
+    }
+  ],
+  "name": "Angle_Control",
+  "properties": [],
+  "textAnimators": []
+}

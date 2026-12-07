@@ -1,0 +1,180 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "useSecondLayer",
+          "name": "Use 2nd Layer",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 920,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "sourceLayer",
+          "name": "Source Layer",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Layer"
+          },
+          "uid": 921,
+          "value": {
+            "t": "Layer",
+            "v": null
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "sourceLayerSource",
+          "name": "Source Layer Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Hidden"
+          },
+          "uid": 922,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "from",
+          "name": "From",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "RGB to HLS",
+              "HLS to RGB",
+              "RGB to YUV",
+              "YUV to RGB",
+              "Red",
+              "Green",
+              "Blue",
+              "Alpha",
+              "Lightness",
+              "Hue",
+              "Saturation",
+              "Luminance",
+              "Max RGB",
+              "Min RGB"
+            ]
+          },
+          "uid": 923,
+          "value": {
+            "t": "Enum",
+            "v": 8
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "to",
+          "name": "To",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Red Only",
+              "Green Only",
+              "Blue Only",
+              "Alpha Only",
+              "Lightness Only",
+              "Hue Only",
+              "Saturation Only",
+              "Grayscale",
+              "Saturation Multiplied"
+            ]
+          },
+          "uid": 924,
+          "value": {
+            "t": "Enum",
+            "v": 4
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "invert",
+          "name": "Invert",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 925,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "solidAlpha",
+          "name": "Solid Alpha",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 926,
+          "value": {
+            "t": "Bool",
+            "v": false
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.channel.combiner",
+        "kind": "Effect"
+      },
+      "match": "ec.channel.combiner",
+      "name": "Channel Combiner",
+      "uid": 919
+    }
+  ],
+  "name": "Channel_Combiner",
+  "properties": [],
+  "textAnimators": []
+}
