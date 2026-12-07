@@ -32,6 +32,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ffxlib import parse, tdb4_fields  # noqa: E402
+import ffxprops  # noqa: E402
 
 TICKS = 254016000000  # EffectCraft keyframe ticks per second
 
@@ -604,7 +605,7 @@ def renumber(effects):
 
 # --------------------------------------------------------------------------- #
 
-def convert(path, root, name_map, templates, outdir):
+def convert(path, root, name_map, templates, outdir, anim_donor=None):
     stem = os.path.splitext(os.path.basename(path))[0]
     insts, fps = ffx_instances(path)
     _, docroot = parse(path)
@@ -661,7 +662,18 @@ def convert(path, root, name_map, templates, outdir):
         misses += m
         effects.append(eff)
 
-    if not effects:
+    properties, animators = [], []
+    left = {}
+    if anim_donor is not None:
+        properties, animators, left = ffxprops.convert_besc(
+            docroot, size, anim_donor, fps)
+
+    # Property classes with no EffectCraft equivalent (mask atoms, vector shape
+    # data, layer styles) are reported per name so the skip list stays honest.
+    for k, n in left.items():
+        skipped.append('#prop ' + k)
+
+    if not effects and not properties and not animators:
         return None, skipped, 0, 0
 
     renumber(effects)
@@ -669,8 +681,8 @@ def convert(path, root, name_map, templates, outdir):
         'effectcraftAnimationPreset': 4,
         'effects': effects,
         'name': stem,
-        'properties': [],
-        'textAnimators': [],
+        'properties': properties,
+        'textAnimators': animators,
     }
     rel = os.path.splitext(os.path.relpath(path, root))[0]
     out = os.path.join(outdir, rel + '.ecpreset')
@@ -709,6 +721,17 @@ def main():
         if eid:
             templates[eid] = doc
 
+    # One text animator saved by EffectCraft is the shape donor for every
+    # animator lifted out of an .ffx: the node kinds, uids and ui blocks are
+    # all taken from it, only the values move.
+    anim_donor = None
+    donor_path = os.path.join(args.templates, 'text-animator.ecpreset')
+    if os.path.exists(donor_path):
+        doc = json.load(open(donor_path))
+        anims = doc.get('textAnimators') or []
+        if anims:
+            anim_donor = anims[0]
+
     rows = []
     for root, _, files in os.walk(args.presets):
         for f in sorted(files):
@@ -722,7 +745,8 @@ def main():
     for f in rows:
         files += 1
         try:
-            out, sk, h, m = convert(f, args.presets, byname, templates, args.out)
+            out, sk, h, m = convert(f, args.presets, byname, templates, args.out,
+                                    anim_donor)
         except Exception as e:  # noqa: BLE001
             print('ERR', f, type(e).__name__, e)
             continue
@@ -736,11 +760,16 @@ def main():
     print('files %d written %d params applied %d unmatched %d'
           % (files, written, hits, misses))
     print('unmapped effect names: %d' % len(skipped))
-    need_port = {k: v for k, v in skipped.items() if not k.startswith('#template ')}
+    need_port = {k: v for k, v in skipped.items() if not k.startswith('#')}
     need_tmpl = {k: v for k, v in skipped.items() if k.startswith('#template ')}
+    props = {k: v for k, v in skipped.items() if k.startswith('#prop ')}
     print('  need a port: %d' % len(need_port))
     for k, v in sorted(need_port.items(), key=lambda x: -x[1]):
         print('  %5d %r' % (v, k))
+    if props:
+        print('  property classes with no equivalent: %d' % len(props))
+        for k, v in sorted(props.items(), key=lambda x: -x[1])[:20]:
+            print('  %5d %r' % (v, k[6:]))
     if need_tmpl:
         print('  need a template only: %d' % len(need_tmpl))
         for k, v in sorted(need_tmpl.items(), key=lambda x: -x[1]):

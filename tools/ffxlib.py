@@ -86,7 +86,15 @@ def tree(d, off, end):
 
 def parse(path):
     d = open(path, 'rb').read()
-    return d, tree(d, 0, len(d))
+    root = tree(d, 0, len(d))
+    # Some presets carry a body length far smaller than the file: AE appends
+    # XMP metadata past the end of the RIFX it declared. A declared size
+    # shorter than the container makes `chunks` bail on the first child, so the
+    # whole tree comes back as one `head` node. Trust the file over the header.
+    for r in root:
+        if r.cid in (b'RIFX', b'RIFF') and r.body + r.sz < len(d):
+            r.sz = len(d) - r.body
+    return d, root
 
 
 def doubles(payload):
