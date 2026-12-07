@@ -44,6 +44,7 @@ const effects = {
   'instant-4k': 'src/instant-4k.ts',
   'crates-godrays': 'src/crates-godrays.ts',
   'colorista-v': 'src/colorista-v.ts',
+  'tracery': 'src/tracery.ts',
   'separate-xyz-position': 'src/separate-xyz-position.ts',
   'probe-params': 'src/probe-params.ts',
   'crop-edges': 'src/crop-edges.ts',

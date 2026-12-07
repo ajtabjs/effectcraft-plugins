@@ -19,9 +19,9 @@ const MANIFEST = `{"api":1,"id":"org.effectcraft.reimpl.tracery","name":"Tracery
 {"id":"border_color","name":"Border Color","type":"color","default":[1,0,0,1]},
 {"id":"border_thickness","name":"Border Thickness","type":"slider","default":1.67,"min":0,"max":20,"decimals":2},
 {"id":"fill_color","name":"Fill Color","type":"color","default":[1,0.388,0,1]},
-{"id":"fill_opacity","name":"Fill Opacity","type":"slider","default":0.67,"min":0,"max":100,"decimals":2},
+{"id":"fill_opacity","name":"Fill Opacity","type":"slider","default":0.67,"min":0,"max":1,"decimals":3},
 {"id":"enable_gaps","name":"Enable Gaps","type":"checkbox","default":false},
-{"id":"gap_size","name":"Gap Size","type":"slider","default":0.3,"min":0,"max":100,"decimals":2},
+{"id":"gap_size","name":"Gap Size","type":"slider","default":0.3,"min":0,"max":1,"decimals":3},
 {"id":"enable_text","name":"Enable Text","type":"checkbox","default":false},
 {"id":"text_color","name":"Text Color","type":"color","default":[1,1,1,1]},
 {"id":"font_scale","name":"Font Scale","type":"slider","default":7,"min":1,"max":100,"decimals":2},
@@ -34,7 +34,7 @@ const MANIFEST = `{"api":1,"id":"org.effectcraft.reimpl.tracery","name":"Tracery
 {"id":"enable_lines","name":"Enable Connection Lines","type":"checkbox","default":false},
 {"id":"connection_type","name":"Connection Type","type":"popup","options":["Sequential","Star","Full","MST"],"default":0},
 {"id":"line_color","name":"Line Color","type":"color","default":[1,1,1,1]},
-{"id":"line_opacity","name":"Line Opacity","type":"slider","default":0.8,"min":0,"max":100,"decimals":2},
+{"id":"line_opacity","name":"Line Opacity","type":"slider","default":0.8,"min":0,"max":1,"decimals":3},
 {"id":"curvature","name":"Curvature","type":"slider","default":0.5,"min":-2,"max":2,"decimals":3},
 {"id":"enable_dashes","name":"Enable Dashed Lines","type":"checkbox","default":true},
 {"id":"dash_length","name":"Dash Length","type":"slider","default":10,"min":0,"max":200,"decimals":2},
@@ -52,16 +52,16 @@ export { ec_manifest_ptr, ec_manifest_len, ec_alloc };
 // 3x5 digit glyphs, five rows each, low three bits of every row. Small enough to
 // fit inside a bounding box without swamping it, which is all a blob label needs.
 const GLYPH: StaticArray<u8> = [
-  2, 5, 7, 5, 5,   // 0
-  6, 5, 6, 5, 6,   // 1 -> actually drawn as a blocky one below
-  7, 1, 3, 1, 7,   // 2
-  6, 1, 2, 1, 6,   // 3
+  7, 5, 5, 5, 7,   // 0
+  2, 6, 2, 2, 7,   // 1
+  7, 1, 7, 4, 7,   // 2
+  7, 1, 3, 1, 7,   // 3
   5, 5, 7, 1, 1,   // 4
-  7, 4, 6, 1, 6,   // 5
-  3, 4, 7, 5, 7,   // 6
+  7, 4, 7, 1, 7,   // 5
+  7, 4, 7, 5, 7,   // 6
   7, 1, 1, 1, 1,   // 7
   7, 5, 7, 5, 7,   // 8
-  7, 5, 7, 1, 6,   // 9
+  7, 5, 7, 1, 7,   // 9
 ];
 
 // Alpha-composite one pixel: src over dst, straight alpha.
@@ -136,32 +136,33 @@ function seg(t: usize, w: i32, h: i32, x0: f32, y0: f32, x1: f32, y1: f32,
 // the connection lines tidy instead of tangled.
 function primEdges(pts: usize, count: i32, out: usize): i32 {
   if (count < 2) return 0;
-  const inTree = bufp(14, count);
+  const inTree = bufp(14, count * 4);
+  for (let i = 0; i < count; i++) store<f32>(inTree + <usize>(i * 4), <f32>0.0);
   let n = 0;
   let ne = 0;
-  inTree[0] = 1;
+  store<f32>(inTree, <f32>1.0);
   n = 1;
   while (n < count) {
     let best = <f32>1e18;
     let bi = -1, bj = -1;
     for (let i = 0; i < count; i++) {
-      if (inTree[i] == 0) continue;
+      if (load<f32>(inTree + <usize>(i * 4)) == <f32>0.0) continue;
       for (let j = 0; j < count; j++) {
-        if (inTree[j] != 0) continue;
-        const ax = load<f32>(pts + <usize>(i * 4));
-        const ay = load<f32>(pts + <usize>(i * 4 + 1));
-        const bx = load<f32>(pts + <usize>(j * 4));
-        const by = load<f32>(pts + <usize>(j * 4 + 1));
+        if (load<f32>(inTree + <usize>(j * 4)) != <f32>0.0) continue;
+        const ax = load<f32>(pts + <usize>(i * 16));
+        const ay = load<f32>(pts + <usize>(i * 16) + 4);
+        const bx = load<f32>(pts + <usize>(j * 16));
+        const by = load<f32>(pts + <usize>(j * 16) + 4);
         const dx = ax - bx, dy = ay - by;
         const d2 = dx * dx + dy * dy;
         if (d2 < best) { best = d2; bi = i; bj = j; }
       }
     }
     if (bj < 0) break;
-    inTree[bj] = 1;
+    store<f32>(inTree + <usize>(bj * 4), <f32>1.0);
     n++;
     store<f32>(out + <usize>(ne * 8), <f32>bi);
-    store<f32>(out + <usize>(ne * 8 + 1), <f32>bj);
+    store<f32>(out + <usize>(ne * 8) + 4, <f32>bj);
     ne++;
   }
   return ne;
@@ -175,32 +176,34 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   const p = <usize>pixels;
   const sc = <f32>scaleF <= 0.0 ? <f32>1.0 : <f32>scaleF;
 
-  const kr = fp(params, FP("key_color"));
-  const kg = fp(params, FP("key_color") + 1);
-  const kb = fp(params, FP("key_color") + 2);
-  const thr = clamp01(fp(params, FP("threshold")) * <f32>0.01);
-  const showMask = <i32>fp(params, FP("show_mask")) != 0;
-  const blurS = fp(params, FP("blur_strength")) * sc;
-  const alphaOut = <i32>fp(params, FP("alpha_layer")) != 0;
-  const quality = <i32>fp(params, FP("detection_quality"));
-  const doBoxes = <i32>fp(params, FP("enable_boxes")) != 0;
-  const doFill = fp(params, FP("fill_opacity")) > <f32>0.001;
-  const doGaps = <i32>fp(params, FP("enable_gaps")) != 0;
-  const gapAmt = clamp01(fp(params, FP("gap_size")) * <f32>0.01);
-  const doText = <i32>fp(params, FP("enable_text")) != 0;
-  const doMarkers = <i32>fp(params, FP("enable_markers")) != 0;
-  const markerType = <i32>fp(params, FP("marker_type"));
-  const doLines = <i32>fp(params, FP("enable_lines")) != 0;
-  const connType = <i32>fp(params, FP("connection_type"));
-  const curvature = fp(params, FP("curvature"));
-  const doDashes = <i32>fp(params, FP("enable_dashes")) != 0;
-  const dashLen = Mathf.max(fp(params, FP("dash_length")), <f32>1.0);
-  const gapLen = Mathf.max(fp(params, FP("gap_length")), <f32>0.0);
-  const doArrows = <i32>fp(params, FP("enable_arrows")) != 0;
-  const arrowSize = fp(params, FP("arrow_size")) * sc;
-  const arrowAngle = clamp01(fp(params, FP("arrow_angle")));
-  const arrowPos = clamp01(fp(params, FP("arrow_position")));
-  const filledArrows = <i32>fp(params, FP("filled_arrows")) != 0;
+  const kr = fp(params, 0);
+  const kg = fp(params, 0 + 1);
+  const kb = fp(params, 0 + 2);
+  const thr = clamp01(fp(params, 4) * <f32>0.01);
+  const showMask = <i32>fp(params, 5) != 0;
+  const blurS = fp(params, 6) * sc;
+  const alphaOut = <i32>fp(params, 7) != 0;
+  const quality = <i32>fp(params, 8);
+  const doBoxes = <i32>fp(params, 9) != 0;
+  const doFill = fp(params, 19) > <f32>0.001;
+  const doGaps = <i32>fp(params, 20) != 0;
+  // Fill Opacity, Gap Size and Line Opacity arrive as 0..1 fractions from the
+  // original effect, unlike Threshold which is a percentage.
+  const gapAmt = clamp01(fp(params, 21));
+  const doText = <i32>fp(params, 22) != 0;
+  const doMarkers = <i32>fp(params, 29) != 0;
+  const markerType = <i32>fp(params, 30);
+  const doLines = <i32>fp(params, 37) != 0;
+  const connType = <i32>fp(params, 38);
+  const curvature = fp(params, 44);
+  const doDashes = <i32>fp(params, 45) != 0;
+  const dashLen = Mathf.max(fp(params, 46), <f32>1.0);
+  const gapLen = Mathf.max(fp(params, 47), <f32>0.0);
+  const doArrows = <i32>fp(params, 48) != 0;
+  const arrowSize = fp(params, 49) * sc;
+  const arrowAngle = clamp01(fp(params, 50));
+  const arrowPos = clamp01(fp(params, 51));
+  const filledArrows = <i32>fp(params, 52) != 0;
 
   const src = bufp(0, n);
   copyN(src, p, n);
@@ -276,8 +279,8 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   for (let i = 0; i < qw * qh; i++) store<f32>(label + <usize>(i * 16), <f32>0.0);
   const stack = bufp(5, qw * qh * 2);
   const maxBlobs: i32 = 512;
-  const boxes = bufp(6, maxBlobs * 8);    // x0, y0, x1, y1, cx, cy, area, filled
-  const pts = bufp(7, maxBlobs * 4);      // cx, cy, radius, index
+  const boxes = bufp(6, maxBlobs * 8);    // eight f32 per blob record
+  const pts = bufp(7, maxBlobs * 4);      // four f32 per blob record
   let blobs = 0;
   let nextLabel = 1;
   // A blob has to be a real feature, not a stray pixel: the minimum area scales
@@ -291,14 +294,16 @@ export function ec_render(pixels: i32, width: i32, height: i32,
       if (load<f32>(label + si) > <f32>0.0) continue;
 
       let sp = 0;
-      stack[sp] = <f32>sx; stack[sp + 1] = <f32>sy;
+      store<f32>(stack, <f32>sx);
+      store<f32>(stack + 4, <f32>sy);
       sp += 2;
       store<f32>(label + si, <f32>nextLabel);
       let x0 = sx, y0 = sy, x1 = sx, y1 = sy, area = 0;
       let sumX: f32 = <f32>0.0, sumY: f32 = <f32>0.0;
       while (sp > 0) {
         sp -= 2;
-        const cxp = <i32>stack[sp], cyp = <i32>stack[sp + 1];
+        const cxp = <i32>load<f32>(stack + <usize>(sp * 4));
+        const cyp = <i32>load<f32>(stack + <usize>((sp + 1) * 4));
         area++;
         sumX += <f32>cxp + <f32>0.5;
         sumY += <f32>cyp + <f32>0.5;
@@ -313,7 +318,8 @@ export function ec_render(pixels: i32, width: i32, height: i32,
           if (load<f32>(bin + ni) < <f32>0.5) continue;
           if (load<f32>(label + ni) > <f32>0.0) continue;
           store<f32>(label + ni, <f32>nextLabel);
-          stack[sp] = <f32>cxp; stack[sp + 1] = <f32>ny;
+          store<f32>(stack + <usize>(sp * 4), <f32>cxp);
+          store<f32>(stack + <usize>((sp + 1) * 4), <f32>ny);
           sp += 2;
         }
         for (let dx = -1; dx <= 1; dx += 2) {
@@ -323,14 +329,16 @@ export function ec_render(pixels: i32, width: i32, height: i32,
           if (load<f32>(bin + ni) < <f32>0.5) continue;
           if (load<f32>(label + ni) > <f32>0.0) continue;
           store<f32>(label + ni, <f32>nextLabel);
-          stack[sp] = <f32>nx; stack[sp + 1] = <f32>cyp;
+          store<f32>(stack + <usize>(sp * 4), <f32>nx);
+          store<f32>(stack + <usize>((sp + 1) * 4), <f32>cyp);
           sp += 2;
         }
       }
       nextLabel++;
       if (area < minArea) continue;
 
-      const bo = <usize>(blobs * 8);
+      // Byte offsets: eight f32 per box record, four per point record.
+      const bo = <usize>(blobs * 32);
       // Back out of the detection grid into frame pixels. Box edges get the full
       // step added so the outline encloses the last pixel of the blob.
       const fx0: f32 = <f32>x0 * <f32>step;
@@ -338,19 +346,20 @@ export function ec_render(pixels: i32, width: i32, height: i32,
       const fx1: f32 = <f32>(x1 + 1) * <f32>step;
       const fy1: f32 = <f32>(y1 + 1) * <f32>step;
       const ic: f32 = area > 0 ? <f32>1.0 / <f32>area : <f32>0.0;
+      const ccx: f32 = sumX * ic * <f32>step;
+      const ccy: f32 = sumY * ic * <f32>step;
       store<f32>(boxes + bo, fx0);
-      store<f32>(boxes + bo + 1, fy0);
-      store<f32>(boxes + bo + 2, fx1);
-      store<f32>(boxes + bo + 3, fy1);
-      store<f32>(boxes + bo + 4, sumX * ic * <f32>step);
-      store<f32>(boxes + bo + 5, sumY * ic * <f32>step);
-      store<f32>(boxes + bo + 6, <f32>area);
-      const po = <usize>(blobs * 4);
-      store<f32>(pts + po, sumX * ic * <f32>step);
-      store<f32>(pts + po + 1, sumY * ic * <f32>step);
-      const rad: f32 = Mathf.sqrt(<f32>area) * <f32>0.5 * <f32>step;
-      store<f32>(pts + po + 2, rad);
-      store<f32>(pts + po + 3, <f32>blobs);
+      store<f32>(boxes + bo + 4, fy0);
+      store<f32>(boxes + bo + 8, fx1);
+      store<f32>(boxes + bo + 12, fy1);
+      store<f32>(boxes + bo + 16, ccx);
+      store<f32>(boxes + bo + 20, ccy);
+      store<f32>(boxes + bo + 24, <f32>area);
+      const po = <usize>(blobs * 16);
+      store<f32>(pts + po, ccx);
+      store<f32>(pts + po + 4, ccy);
+      store<f32>(pts + po + 8, Mathf.sqrt(<f32>area) * <f32>0.5 * <f32>step);
+      store<f32>(pts + po + 12, <f32>blobs);
       blobs++;
     }
   }
@@ -363,9 +372,9 @@ export function ec_render(pixels: i32, width: i32, height: i32,
       ne = primEdges(pts, blobs, edges);
     } else if (connType == 2) {
       for (let i = 0; i < blobs; i++) {
-        for (let j = i + 1; j < blobs && ne < maxBlobs * 8; j++) {
+        for (let j = i + 1; j < blobs && ne < maxBlobs * 4; j++) {
           store<f32>(edges + <usize>(ne * 8), <f32>i);
-          store<f32>(edges + <usize>(ne * 8 + 1), <f32>j);
+          store<f32>(edges + <usize>(ne * 8) + 4, <f32>j);
           ne++;
         }
       }
@@ -373,32 +382,32 @@ export function ec_render(pixels: i32, width: i32, height: i32,
       // Star: the first blob found is the hub.
       for (let j = 1; j < blobs; j++) {
         store<f32>(edges + <usize>(ne * 8), <f32>0);
-        store<f32>(edges + <usize>(ne * 8 + 1), <f32>j);
+        store<f32>(edges + <usize>(ne * 8) + 4, <f32>j);
         ne++;
       }
     } else {
       for (let i = 0; i + 1 < blobs; i++) {
         store<f32>(edges + <usize>(ne * 8), <f32>i);
-        store<f32>(edges + <usize>(ne * 8 + 1), <f32>(i + 1));
+        store<f32>(edges + <usize>(ne * 8) + 4, <f32>(i + 1));
         ne++;
       }
     }
 
     const lineCol: StaticArray<f32> = new StaticArray<f32>(3);
-    lineCol[0] = fp(params, FP("line_color"));
-    lineCol[1] = fp(params, FP("line_color") + 1);
-    lineCol[2] = fp(params, FP("line_color") + 2);
-    const lAlpha = clamp01(fp(params, FP("line_opacity")) * <f32>0.01);
-    const half = Mathf.max(fp(params, FP("line_thickness")) * sc * <f32>0.5, <f32>0.35);
+    lineCol[0] = fp(params, 39);
+    lineCol[1] = fp(params, 39 + 1);
+    lineCol[2] = fp(params, 39 + 2);
+    const lAlpha = clamp01(fp(params, 43));
+    const half = Mathf.max(fp(params, 36) * sc * <f32>0.5, <f32>0.35);
     const period = dashLen + gapLen;
 
     for (let e = 0; e < ne; e++) {
       const ia = <i32>load<f32>(edges + <usize>(e * 8));
-      const ib = <i32>load<f32>(edges + <usize>(e * 8 + 1));
-      const ax = load<f32>(pts + <usize>(ia * 4));
-      const ay = load<f32>(pts + <usize>(ia * 4 + 1));
-      const bx = load<f32>(pts + <usize>(ib * 4));
-      const by = load<f32>(pts + <usize>(ib * 4 + 1));
+      const ib = <i32>load<f32>(edges + <usize>(e * 8) + 4);
+      const ax = load<f32>(pts + <usize>(ia * 16));
+      const ay = load<f32>(pts + <usize>(ia * 16) + 4);
+      const bx = load<f32>(pts + <usize>(ib * 16));
+      const by = load<f32>(pts + <usize>(ib * 16) + 4);
       const dx = bx - ax, dy = by - ay;
       const len = Mathf.sqrt(dx * dx + dy * dy);
       if (len < <f32>1.0) continue;
@@ -483,32 +492,32 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   // Bounding boxes, fill, markers and labels.
   if (doBoxes) {
     const fillCol: StaticArray<f32> = new StaticArray<f32>(3);
-    fillCol[0] = fp(params, FP("fill_color"));
-    fillCol[1] = fp(params, FP("fill_color") + 1);
-    fillCol[2] = fp(params, FP("fill_color") + 2);
-    const fAlpha = clamp01(fp(params, FP("fill_opacity")) * <f32>0.01);
+    fillCol[0] = fp(params, 15);
+    fillCol[1] = fp(params, 15 + 1);
+    fillCol[2] = fp(params, 15 + 2);
+    const fAlpha = clamp01(fp(params, 19));
     const bCol: StaticArray<f32> = new StaticArray<f32>(3);
-    bCol[0] = fp(params, FP("border_color"));
-    bCol[1] = fp(params, FP("border_color") + 1);
-    bCol[2] = fp(params, FP("border_color") + 2);
+    bCol[0] = fp(params, 10);
+    bCol[1] = fp(params, 10 + 1);
+    bCol[2] = fp(params, 10 + 2);
     const tCol: StaticArray<f32> = new StaticArray<f32>(3);
-    tCol[0] = fp(params, FP("text_color"));
-    tCol[1] = fp(params, FP("text_color") + 1);
-    tCol[2] = fp(params, FP("text_color") + 2);
+    tCol[0] = fp(params, 23);
+    tCol[1] = fp(params, 23 + 1);
+    tCol[2] = fp(params, 23 + 2);
     const mCol: StaticArray<f32> = new StaticArray<f32>(3);
-    mCol[0] = fp(params, FP("marker_color"));
-    mCol[1] = fp(params, FP("marker_color") + 1);
-    mCol[2] = fp(params, FP("marker_color") + 2);
-    const bHalf = Mathf.max(fp(params, FP("border_thickness")) * sc * <f32>0.5, <f32>0.35);
-    const mSize = Mathf.max(fp(params, FP("marker_size")) * sc * <f32>0.5, <f32>0.5);
-    const fontScale = Mathf.max(fp(params, FP("font_scale")) * sc, <f32>1.0);
-    const textOff = fp(params, FP("text_v_offset"));
+    mCol[0] = fp(params, 31);
+    mCol[1] = fp(params, 31 + 1);
+    mCol[2] = fp(params, 31 + 2);
+    const bHalf = Mathf.max(fp(params, 14) * sc * <f32>0.5, <f32>0.35);
+    const mSize = Mathf.max(fp(params, 35) * sc * <f32>0.5, <f32>0.5);
+    const fontScale = Mathf.max(fp(params, 27) * sc, <f32>1.0);
+    const textOff = fp(params, 28);
 
     for (let b = 0; b < blobs; b++) {
-      const bo = <usize>(b * 8);
-      const x0 = load<f32>(boxes + bo), y0 = load<f32>(boxes + bo + 1);
-      const x1 = load<f32>(boxes + bo + 2), y1 = load<f32>(boxes + bo + 3);
-      const cxp = load<f32>(boxes + bo + 4), cyp = load<f32>(boxes + bo + 5);
+      const bo = <usize>(b * 32);
+      const x0 = load<f32>(boxes + bo), y0 = load<f32>(boxes + bo + 4);
+      const x1 = load<f32>(boxes + bo + 8), y1 = load<f32>(boxes + bo + 12);
+      const cxp = load<f32>(boxes + bo + 16), cyp = load<f32>(boxes + bo + 20);
 
       if (doFill && fAlpha > <f32>0.001) {
         rect(p, w, h, x0, y0, x1, y1, fillCol, fAlpha);
