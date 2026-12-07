@@ -69,10 +69,10 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   const copyAlpha = outOpacity == 1;
 
   for (let y = 0; y < h; y++) {
-    const py: f32 = (<f32>y * invBase - cy);
+    const py: f32 = (<f32>y - cy) * invBase;
     for (let x = 0; x < w; x++) {
       const o = <usize>((y * w + x) * 16);
-      const px: f32 = (<f32>x * invBase - cx);
+      const px: f32 = (<f32>x - cx) * invBase;
 
       // The fold field displaces the sample position of the base noise.
       const dx = (fbm2(px * foldFreq + fx, py * foldFreq + fy, foldOct, seed + <f32>7.0) - <f32>0.5) * amp;

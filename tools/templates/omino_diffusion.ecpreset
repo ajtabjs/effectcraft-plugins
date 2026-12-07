@@ -1,0 +1,453 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "error_across",
+     "name": "Diffusion Across",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 300.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 300.0
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 40.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "error_aside",
+     "name": "Diffusion Along",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 300.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 300.0
+     },
+     "uid": 901,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "direction",
+     "name": "Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "right",
+       "left",
+       "down",
+       "up"
+      ]
+     },
+     "uid": 902,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color_count",
+     "name": "Color Count",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 1.0,
+      "max": 6.0,
+      "decimals": 2,
+      "slider_min": 1.0,
+      "slider_max": 6.0
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 3.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color_1",
+     "name": "Color 1",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 904,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color_2",
+     "name": "Color 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 905,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.5,
+       0.52,
+       0.58,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color_3",
+     "name": "Color 3",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 906,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color_4",
+     "name": "Color 4",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 907,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       0.55,
+       0.1,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color_5",
+     "name": "Color 5",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 908,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.9,
+       0.1,
+       0.5,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color_6",
+     "name": "Color 6",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 909,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.1,
+       0.8,
+       0.9,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "width_1",
+     "name": "Width 1",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.05,
+      "max": 8.0,
+      "decimals": 3,
+      "slider_min": 0.05,
+      "slider_max": 8.0
+     },
+     "uid": 910,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "width_2",
+     "name": "Width 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.05,
+      "max": 8.0,
+      "decimals": 3,
+      "slider_min": 0.05,
+      "slider_max": 8.0
+     },
+     "uid": 911,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "width_3",
+     "name": "Width 3",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.05,
+      "max": 8.0,
+      "decimals": 3,
+      "slider_min": 0.05,
+      "slider_max": 8.0
+     },
+     "uid": 912,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "width_4",
+     "name": "Width 4",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.05,
+      "max": 8.0,
+      "decimals": 3,
+      "slider_min": 0.05,
+      "slider_max": 8.0
+     },
+     "uid": 913,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "width_5",
+     "name": "Width 5",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.05,
+      "max": 8.0,
+      "decimals": 3,
+      "slider_min": 0.05,
+      "slider_max": 8.0
+     },
+     "uid": 914,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "width_6",
+     "name": "Width 6",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.05,
+      "max": 8.0,
+      "decimals": 3,
+      "slider_min": 0.05,
+      "slider_max": 8.0
+     },
+     "uid": 915,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "grain",
+     "name": "Grain",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 916,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mix_orig",
+     "name": "Mix with Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 917,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.omino-diffusion",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.omino-diffusion",
+   "name": "omino diffusion",
+   "uid": 1
+  }
+ ],
+ "name": "omino_diffusion",
+ "properties": [],
+ "textAnimators": []
+}

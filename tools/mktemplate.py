@@ -188,6 +188,7 @@ def main():
 
     os.makedirs(args.out, exist_ok=True)
     seen = set()
+    used = set()
     written = 0
     for src, man in found:
         if not man.get('id') or not man.get('params'):
@@ -197,7 +198,16 @@ def main():
             continue
         seen.add(man['id'])
         doc = template_for(man)
-        out = os.path.join(args.out, doc['name'] + '.ecpreset')
+        # Two effects may share a display name ("BCC Directional Blur" and
+        # "BCC+Directional Blur" both slugify the same way), and the converter
+        # keys templates by effect id, not filename — so a clash only needs a
+        # disambiguating suffix, not a rename.
+        stem = doc['name']
+        out = os.path.join(args.out, stem + '.ecpreset')
+        if out in used:
+            stem = stem + '_' + man['id'].rsplit('.', 1)[-1].replace('-', '_')
+            out = os.path.join(args.out, stem + '.ecpreset')
+        used.add(out)
         json.dump(doc, open(out, 'w'), indent=1)
         written += 1
         print('%-42s %-4d params  %s' % (man['id'], len(man['params']), os.path.basename(out)))

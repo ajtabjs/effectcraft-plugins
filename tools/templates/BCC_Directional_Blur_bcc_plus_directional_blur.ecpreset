@@ -1,0 +1,299 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "direction",
+     "name": "Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 45.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "quality",
+     "name": "Blur Quality",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Box",
+       "Pyramid",
+       "Pyramid Smoother",
+       "Gaussian"
+      ]
+     },
+     "uid": 901,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blur",
+     "name": "Blur",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 800.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 800.0
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 63.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blur_x",
+     "name": "Blur X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -400.0,
+      "max": 400.0,
+      "decimals": 2,
+      "slider_min": -400.0,
+      "slider_max": 400.0
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blur_y",
+     "name": "Blur Y",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -400.0,
+      "max": 400.0,
+      "decimals": 2,
+      "slider_min": -400.0,
+      "slider_max": 400.0
+     },
+     "uid": 904,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blur_r",
+     "name": "Blur Red",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 400.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 400.0
+     },
+     "uid": 905,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blur_g",
+     "name": "Blur Green",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 400.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 400.0
+     },
+     "uid": 906,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blur_b",
+     "name": "Blur Blue",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 400.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 400.0
+     },
+     "uid": 907,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blur_a",
+     "name": "Blur Alpha",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 400.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 400.0
+     },
+     "uid": 908,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "edge_mode",
+     "name": "Edge Mode",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Transparent",
+       "Repeat",
+       "Reflect"
+      ]
+     },
+     "uid": 909,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "draft",
+     "name": "Draft",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 910,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mix_orig",
+     "name": "Mix with Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 911,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.bcc-plus-directional-blur",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.bcc-plus-directional-blur",
+   "name": "BCC+Directional Blur",
+   "uid": 1
+  }
+ ],
+ "name": "BCC_Directional_Blur",
+ "properties": [],
+ "textAnimators": []
+}

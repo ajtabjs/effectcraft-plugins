@@ -1,0 +1,329 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "output_size",
+     "name": "Output Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "640 x 480 Multimedia Large",
+       "648 x 486 NTSC D1 Square Pixel",
+       "720 x 480 NTSC DV",
+       "720 x 480 NTSC DV Widescreen",
+       "720 x 486 NTSC D1",
+       "720 x 576 PAL DV/D1",
+       "720 x 576 PAL DV/D1 Square Pixel",
+       "720 x 576 PAL DV/D1 Widescreen",
+       "(-",
+       "1280 x 720 (1080 x 720) NTSC DV/Widescreen",
+       "1280 x 720 (900 x 720) PAL DV/D1/Widescreen",
+       "1280 x 720 (1067 x 720) NTSC D1/Widescreen",
+       "(-",
+       "Fill 1280 x 720 (1422 x 948) NTSC DV",
+       "Fill 1280 x 720 (1067 x 712) NTSC DV Widescreen",
+       "Fill 1280 x 720 (1200 x 960) PAL DV/D1",
+       "Fill 1280 x 720 (900 x 720) PAL DV/D1 Widescreen",
+       "Fill 1280 x 720 (1422 x 960) NTSC D1",
+       "Fill 1280 x 720 (1067 x 720) NTSC D1 Widescreen",
+       "(-",
+       "1440 x 1080 (1620 x 1080) NTSC DV/Widescreen",
+       "1440 x 1080 (1350 x 1080) PAL DV/D1/Widescreen",
+       "1440 x 1080 (1600 x 1080) NTSC D1/Widescreen",
+       "(-",
+       "Fill 1440 x 1080 (2133 x 1422) NTSC DV",
+       "Fill 1440 x 1080 (1600 x 1067) NTSC DV Widescreen",
+       "Fill 1440 x 1080 (1800 x 1440) PAL DV/D1",
+       "Fill 1440 x 1080 (1350 x 1080) PAL DV/D1 Widscreen",
+       "Fill 1440 x 1080 (2133 x 1440) NTSC D1",
+       "Fill 1440 x 1080 (1600 x 1080) NTSC D1 Widescreen",
+       "(-",
+       "1920 x 1080 (1620 x 1080) NTSC DV/Widescreen",
+       "1920 x 1080 (1350 x 1080) PAL DV/D1/Widescreen",
+       "1920 x 1080 (1600 x 1080) NTSC D1/Widescreen",
+       "(-",
+       "Fill 1920 x 1080 (2133 x 1422) NTSC DV",
+       "Fill 1920 x 1080 (1600 x 1067) NTSC DV Widescreen",
+       "Fill 1920 x 1080 (1800 x 1440) PAL DV/D1",
+       "Fill 1920 x 1080 (1350 x 1080) PAL DV/D1 Widscreen",
+       "Fill 1920 x 1080 (2133 x 1440) NTSC D1",
+       "Fill 1920 x 1080 (1600 x 1080) NTSC D1 Widescreen",
+       "(-",
+       "2048 x 1556 (2276 x 1517) NTSC DV",
+       "2048 x 1556 (1707 x 1138) NTSC DV Widescreen",
+       "2048 x 1556 (1920 x 1536) PAL DV/D1",
+       "2048 x 1556 (1440 x 1152) PAL DV/D1 Widscreen",
+       "2048 x 1556 (2276 x 1536) NTSC D1",
+       "2048 x 1556 (1707 x 1152) NTSC D1 Widescreen",
+       "(-",
+       "Custom",
+       "(-"
+      ]
+     },
+     "uid": 900,
+     "value": {
+      "t": "Enum",
+      "v": 9
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "k4_output_size",
+     "name": "4K Output Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Fit To Comp Height",
+       "Fit To Comp Width",
+       "(-",
+       "1280 x 720 Fit To Height",
+       "1280 x 720 Fit To Width",
+       "(-",
+       "1440 x 1080 Fit To Height",
+       "1440 x 1080 Fit To Width",
+       "(-",
+       "1920 x 1080 Fit To Height",
+       "1920 x 1080 Fit To Width",
+       "(-",
+       "2048 x 1556 Fit To Height",
+       "2048 x 1556 Fit To Width",
+       "(-",
+       "Full Aperture 4K (4096 x 3112) Fit To Height ",
+       "Full Aperture 4K (4096 x 3112) Fit To Width",
+       "(-",
+       "Academy 4K (3656 x 2664) Fit To Height ",
+       "Academy 4K (3656 x 2664) Fit To Width",
+       "(-",
+       "Digital Cinema Native 4K (4096 x 2160) Fit To Height ",
+       "Digital Cinema Native 4K (4096 x 2160) Fit To Width",
+       "(-",
+       "Ultra HD (3840 x 2160) Fit To Height ",
+       "Ultra HD (3840 x 2160) Fit To Width",
+       "(-",
+       "Custom"
+      ]
+     },
+     "uid": 901,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "custom_size",
+     "name": "Custom Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 0,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "custom_width",
+     "name": "Custom Width",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 1.0,
+      "max": 16384.0,
+      "decimals": 0,
+      "slider_min": 1.0,
+      "slider_max": 16384.0
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "custom_height",
+     "name": "Custom Height",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 1.0,
+      "max": 16384.0,
+      "decimals": 0,
+      "slider_min": 1.0,
+      "slider_max": 16384.0
+     },
+     "uid": 904,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "constrain_proportions",
+     "name": "Constrain Proportions",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 905,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "filter_type",
+     "name": "Filter Type",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Draft",
+       "Quick",
+       "Better",
+       "Best"
+      ]
+     },
+     "uid": 906,
+     "value": {
+      "t": "Enum",
+      "v": 3
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sharpness",
+     "name": "Sharpness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -100.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": -100.0,
+      "slider_max": 100.0
+     },
+     "uid": 907,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "quality",
+     "name": "Quality",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 908,
+     "value": {
+      "t": "Scalar",
+      "v": 25.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "anti_aliasing",
+     "name": "Anti-aliasing",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 909,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.instant-4k",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.instant-4k",
+   "name": "Instant 4K",
+   "uid": 1
+  }
+ ],
+ "name": "Instant_4K",
+ "properties": [],
+ "textAnimators": []
+}

@@ -83,6 +83,11 @@ export function ec_render(pixels: i32, width: i32, height: i32,
         const hi = fbm2(px * fx * <f32>4.0, py * f * <f32>4.0, 2, seed + boilSeed + <f32>7.0);
         v = v + (hi - v) * details;
       }
+      // Twelve octaves of value noise only span roughly 0.2..0.8: the fractal
+      // sum contracts toward its mean. Stretching the field back out is what
+      // lets Threshold and Color1 do anything at all; without it every grain
+      // lands in a narrow band and the texture reads as a flat sheet.
+      v = clamp01((v - <f32>0.5) * (<f32>1.0 + <f32>oct * <f32>0.12) + <f32>0.5);
       // Threshold clips the field, then renormalises so the range stays 0..1.
       const s: f32 = (v - threshold) / kk;
       v = s <= 0.0 ? 0.0 : (s >= 1.0 ? 1.0 : s);

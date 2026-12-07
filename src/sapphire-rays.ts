@@ -96,8 +96,10 @@ export function ec_render(pixels: i32, width: i32, height: i32,
 
   const background = fp(params, 0) >= 0.5;
   const darkRays = <i32>fp(params, 1) == 1;
-  const cx = fp(params, 2) * <f32>w;
-  const cy = fp(params, 2 + 1) * <f32>h;
+  // Points arrive in pixels: the host scales the stored 0..1 value by the
+  // frame size before the plug-in sees it.
+  const cx = fp(params, 2);
+  const cy = fp(params, 2 + 1);
   const raysLen = fp(params, 4) * <f32>1.6;
   const reverse = fp(params, 8) >= 0.5;
   const raysBright = fp(params, 9);

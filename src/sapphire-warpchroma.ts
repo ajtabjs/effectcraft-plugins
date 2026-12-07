@@ -48,8 +48,8 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   // writing it would let an earlier row's output feed a later sample.
   const dst = bufp(1, n);
 
-  const cx = fp(params, 1) * <f32>w;
-  const cy = fp(params, 2) * <f32>h;
+  const cx = fp(params, 1);
+  const cy = fp(params, 2);
   const fromZ = Mathf.max(fp(params, 3), <f32>0.01);
   const fromSX = fp(params, 5);
   const fromSY = fp(params, 6);

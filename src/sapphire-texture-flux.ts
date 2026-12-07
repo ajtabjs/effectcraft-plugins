@@ -31,10 +31,10 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   const f = relX;
 
   for (let y = 0; y < h; y++) {
-    const py: f32 = (<f32>y * invBase - cy) * f;
+    const py: f32 = (<f32>y - cy) * invBase * f;
     for (let x = 0; x < w; x++) {
       const o = <usize>((y * w + x) * 16);
-      const px: f32 = (<f32>x * invBase - cx) * f;
+      const px: f32 = (<f32>x - cx) * invBase * f;
       // Two noise fields drifting against each other read as flow rather than
       // as static texture.
       const a = fbm2(px + t * <f32>0.31, py - t * <f32>0.17, 5, seed);

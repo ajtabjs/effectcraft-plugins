@@ -1,0 +1,92 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "x_position",
+     "name": "X Position",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -32768.0,
+      "max": 32768.0,
+      "decimals": 2,
+      "slider_min": -32768.0,
+      "slider_max": 32768.0
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "y_position",
+     "name": "Y Position",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -32768.0,
+      "max": 32768.0,
+      "decimals": 2,
+      "slider_min": -32768.0,
+      "slider_max": 32768.0
+     },
+     "uid": 901,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "z_position",
+     "name": "Z Position",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -32768.0,
+      "max": 32768.0,
+      "decimals": 2,
+      "slider_min": -32768.0,
+      "slider_max": 32768.0
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.separate-xyz-position",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.separate-xyz-position",
+   "name": "Separate XYZ Position",
+   "uid": 1
+  }
+ ],
+ "name": "Separate_XYZ_Position",
+ "properties": [],
+ "textAnimators": []
+}

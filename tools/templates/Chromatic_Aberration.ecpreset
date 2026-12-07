@@ -1,0 +1,399 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "master_distortion",
+     "name": "Master Distortion",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -4.0,
+      "max": 4.0,
+      "decimals": 3,
+      "slider_min": -4.0,
+      "slider_max": 2.0
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 0.7
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "master_scale",
+     "name": "Master Scale",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.1,
+      "max": 8.0,
+      "decimals": 3,
+      "slider_min": 0.1,
+      "slider_max": 4.0
+     },
+     "uid": 901,
+     "value": {
+      "t": "Scalar",
+      "v": 2.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "red_distortion",
+     "name": "Red Distortion",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -200.0,
+      "max": 200.0,
+      "decimals": 2,
+      "slider_min": -200.0,
+      "slider_max": 100.0
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 46.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "red_scale",
+     "name": "Red Scale",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.5,
+      "max": 1.5,
+      "decimals": 4,
+      "slider_min": 0.5,
+      "slider_max": 1.2
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 1.01
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "green_distortion",
+     "name": "Green Distortion",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -200.0,
+      "max": 200.0,
+      "decimals": 2,
+      "slider_min": -200.0,
+      "slider_max": 100.0
+     },
+     "uid": 904,
+     "value": {
+      "t": "Scalar",
+      "v": 35.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "green_scale",
+     "name": "Green Scale",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.5,
+      "max": 1.5,
+      "decimals": 4,
+      "slider_min": 0.5,
+      "slider_max": 1.2
+     },
+     "uid": 905,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blue_distortion",
+     "name": "Blue Distortion",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -200.0,
+      "max": 200.0,
+      "decimals": 2,
+      "slider_min": -200.0,
+      "slider_max": 100.0
+     },
+     "uid": 906,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blue_scale",
+     "name": "Blue Scale",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.5,
+      "max": 1.5,
+      "decimals": 4,
+      "slider_min": 0.5,
+      "slider_max": 1.2
+     },
+     "uid": 907,
+     "value": {
+      "t": "Scalar",
+      "v": 0.99
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "lens_distortion",
+     "name": "Lens Distortion",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -1.0,
+      "max": 1.0,
+      "decimals": 4,
+      "slider_min": -1.0,
+      "slider_max": 1.0
+     },
+     "uid": 908,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "flatten",
+     "name": "Flatten",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 3,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 909,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blur",
+     "name": "Blur",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 40.0,
+      "decimals": 3,
+      "slider_min": 0.0,
+      "slider_max": 20.0
+     },
+     "uid": 910,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "radial_blur",
+     "name": "Radial Blur",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 40.0,
+      "decimals": 3,
+      "slider_min": 0.0,
+      "slider_max": 20.0
+     },
+     "uid": 911,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "edge_radius",
+     "name": "Edge Radius",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4000.0,
+      "decimals": 1,
+      "slider_min": 0.0,
+      "slider_max": 2000.0
+     },
+     "uid": 912,
+     "value": {
+      "t": "Scalar",
+      "v": 800.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "edge_falloff",
+     "name": "Edge Falloff",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4000.0,
+      "decimals": 1,
+      "slider_min": 0.0,
+      "slider_max": 2000.0
+     },
+     "uid": 913,
+     "value": {
+      "t": "Scalar",
+      "v": 800.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "aspect",
+     "name": "Aspect",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.1,
+      "max": 4.0,
+      "decimals": 3,
+      "slider_min": 0.1,
+      "slider_max": 2.0
+     },
+     "uid": 914,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "edge_blur",
+     "name": "Edge Blur",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 915,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.uni-chromatic-aberration",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.uni-chromatic-aberration",
+   "name": "Chromatic Aberration",
+   "uid": 1
+  }
+ ],
+ "name": "Chromatic_Aberration",
+ "properties": [],
+ "textAnimators": []
+}

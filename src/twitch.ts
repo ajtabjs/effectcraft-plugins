@@ -197,8 +197,8 @@ function run(pixels: i32, width: i32, height: i32, params: i32,
 
   // ---- scale / slide geometry. Slide is measured in percent of the short
   // side, so `Slide Amount` 100 shifts a full frame width at full pulse.
-  const sox = (sclOx + (sclRand != 0.0 ? pulseAt(t, sclPer, sclSeed, <f32>40.0) * sclRand * <f32>0.5 : <f32>0.0)) * <f32>w;
-  const soy = (sclOy + (sclRand != 0.0 ? pulseAt(t, sclPer, sclSeed, <f32>41.0) * sclRand * <f32>0.5 : <f32>0.0)) * <f32>h;
+  const sox = sclOx + (sclRand != 0.0 ? pulseAt(t, sclPer, sclSeed, <f32>40.0) * sclRand * <f32>0.5 * <f32>w : <f32>0.0);
+  const soy = sclOy + (sclRand != 0.0 ? pulseAt(t, sclPer, sclSeed, <f32>41.0) * sclRand * <f32>0.5 * <f32>h : <f32>0.0);
   const zoom = Mathf.max(<f32>1.0 + eScl, <f32>0.05);
   const shortSide: f32 = <f32>(w < h ? w : h);
   const sldDist = eSld * sldSpread * shortSide;

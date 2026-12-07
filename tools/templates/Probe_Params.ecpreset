@@ -1,0 +1,88 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "pt",
+     "name": "Point",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 900,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.5,
+       0.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "pt2",
+     "name": "Point 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 901,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.25,
+       0.75
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "col",
+     "name": "Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 902,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       0.5,
+       0.25,
+       1.0
+      ]
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.probe.params",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.probe.params",
+   "name": "Probe Params",
+   "uid": 1
+  }
+ ],
+ "name": "Probe_Params",
+ "properties": [],
+ "textAnimators": []
+}

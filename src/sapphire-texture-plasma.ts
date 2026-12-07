@@ -16,7 +16,7 @@ const MANIFEST = `{"api":1,"id":"org.effectcraft.reimpl.sapphire-texture-plasma"
 {"id":"brightness","name":"Brightness","type":"slider","default":2.24,"min":0,"max":8,"sliderMax":4,"decimals":3},
 {"id":"color","name":"Color","type":"color","default":[1,1,1,1]},
 {"id":"glow_brightness","name":"Glow Brightness","type":"slider","default":2.1,"min":0,"max":8,"sliderMax":4,"decimals":3},
-{"id":"glow_color","name":"Glow Color","type":"color","default":[1,1,0,0.009]},
+{"id":"glow_color","name":"Glow Color","type":"color","default":[1,1,0,1]},
 {"id":"glow_width","name":"Glow Width","type":"slider","default":90,"min":0,"max":1000,"sliderMax":200,"decimals":2},
 {"id":"glow_width_red","name":"Glow Width Red","type":"slider","default":0.8,"min":0,"max":4,"sliderMax":2,"decimals":3},
 {"id":"glow_width_grn","name":"Glow Width Grn","type":"slider","default":1.2,"min":0,"max":4,"sliderMax":2,"decimals":3},
@@ -87,6 +87,13 @@ export function ec_render(pixels: i32, width: i32, height: i32,
     for (let x = 0; x < w; x++) {
       const px: f32 = (<f32>x - cx) * invBase;
       let v = fbm2(px * f + phase, py * f - phase, oct, seed);
+      // A fractal sum of value noise contracts toward its mean as octaves are
+      // added: ten octaves only spans about 0.2..0.8. Stretching that back to a
+      // usable range keeps the layered contours separated, and the 0.45 ceiling
+      // leaves headroom for the default Brightness of 2.24, which is calibrated
+      // against Sapphire's own field and would otherwise clip the frame to white.
+      const stretch: f32 = <f32>1.0 + <f32>oct * <f32>0.1;
+      v = clamp01((v - <f32>0.5) * stretch + <f32>0.5) * <f32>0.45;
       // Layers quantise the field so the plasma reads as stacked sheets.
       const q = v * lay;
       v = (Mathf.floor(q) + smoothing(q - Mathf.floor(q), threshold)) / lay;
@@ -118,7 +125,10 @@ export function ec_render(pixels: i32, width: i32, height: i32,
       let tr = cr * v * bright + gr * hR * glowBright;
       let tg = cg * v * bright + gg * hG * glowBright;
       let tb = cb * v * bright + gb * hB * glowBright;
-      const ta = ca < ga ? ca : ga;
+      // The glow contributes colour only; the alpha comes from Color0. Taking
+      // the minimum of the two alphas made the whole frame transparent whenever
+      // a preset left the glow colour's alpha near zero.
+      const ta = ca;
 
       const sr = load<f32>(src + o), sg = load<f32>(src + o + 4),
             sb = load<f32>(src + o + 8), sa = load<f32>(src + o + 12);

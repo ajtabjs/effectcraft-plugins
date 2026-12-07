@@ -66,8 +66,9 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   const src = bufp(0, n);
   copyN(src, p, n);
 
-  const ax = fp(params, 0), ay = fp(params, 1);
-  const bx = fp(params, 2), by = fp(params, 3);
+  // Centres arrive in pixels; the ring maths is in frame fractions.
+  const axPx = fp(params, 0), ayPx = fp(params, 1);
+  const bxPx = fp(params, 2), byPx = fp(params, 3);
   const freq = fp(params, 4);
   const rfR = fp(params, 5), rfG = fp(params, 6), rfB = fp(params, 7);
   const dbl = fp(params, 8) >= 0.5;
@@ -100,6 +101,8 @@ export function ec_render(pixels: i32, width: i32, height: i32,
 
   const base = <f32>Mathf.max(<f32>w, <f32>h);
   const invBase = <f32>1.0 / base;
+  const ax = axPx / <f32>w, ay = ayPx / <f32>h;
+  const bx = bxPx / <f32>w, by = byPx / <f32>h;
   const t = <f32>time;
   const phase = phaseStart + phaseSpeed * t;
   const moire = moirePhase + moireSpeed * t;

@@ -80,8 +80,10 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   const base = <f32>Mathf.max(<f32>w, <f32>h);
   const invBase = <f32>1.0 / base;
   const t = <f32>time;
-  const cx = shx + shSpeedX * t * <f32>0.1;
-  const cy = shy + shSpeedY * t * <f32>0.1;
+  // Shift XY arrives in pixels; the thread field works in frame fractions, so
+  // the shift is normalised here and the speed term stays in fractions too.
+  const cx = shx * invBase + shSpeedX * t * <f32>0.1;
+  const cy = shy * invBase + shSpeedY * t * <f32>0.1;
   const hOff = hSpeedX * t * <f32>0.1;
   const vOff = vSpeedY * t * <f32>0.1;
   // Thread aspect: H threads run along X so their profile is across Y, and V
