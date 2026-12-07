@@ -1,0 +1,110 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "motionBlurLevels",
+          "name": "Motion Blur Levels",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 64.0,
+            "min": 2.0,
+            "slider_max": 32.0,
+            "slider_min": 2.0
+          },
+          "uid": 921,
+          "value": {
+            "t": "Scalar",
+            "v": 8.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "overrideShutterAngle",
+          "name": "Override Shutter Angle",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 922,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "shutterAngle",
+          "name": "Shutter Angle",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 3600.0,
+            "min": 0.0,
+            "slider_max": 360.0,
+            "slider_min": 0.0
+          },
+          "uid": 923,
+          "value": {
+            "t": "Scalar",
+            "v": 180.0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "nativeMotionBlur",
+          "name": "Native Motion Blur",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Off",
+              "On"
+            ]
+          },
+          "uid": 924,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.time.ccforcemotionblur",
+        "kind": "Effect"
+      },
+      "match": "ec.time.ccforcemotionblur",
+      "name": "Temporal Motion Blur",
+      "uid": 920
+    }
+  ],
+  "name": "Temporal_Motion_Blur",
+  "properties": [],
+  "textAnimators": []
+}

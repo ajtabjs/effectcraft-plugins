@@ -209,6 +209,39 @@ export function blur4(dst: usize, tmp: usize, w: i32, h: i32,
   }
 }
 
+// Box-average downsample by an integer power-of-two factor, in one pass.
+export function downsampleK(src: usize, dst: usize, w: i32, h: i32, k: i32): void {
+  if (k <= 1) { copyN(dst, src, w * h * 4); return; }
+  const ww = (w + k - 1) / k;
+  const hh = (h + k - 1) / k;
+  const inv: f32 = 1.0 / <f32>(k * k);
+  const sstride = <usize>(w * 16);
+  for (let y = 0; y < hh; y++) {
+    for (let x = 0; x < ww; x++) {
+      let r: f32 = 0.0, g: f32 = 0.0, b: f32 = 0.0, a: f32 = 0.0;
+      for (let dy = 0; dy < k; dy++) {
+        let sy = y * k + dy;
+        if (sy >= h) sy = h - 1;
+        const row = <usize>sy * sstride;
+        for (let dx = 0; dx < k; dx++) {
+          let sx = x * k + dx;
+          if (sx >= w) sx = w - 1;
+          const o = row + <usize>(sx * 16);
+          r += load<f32>(src + o);
+          g += load<f32>(src + o + 4);
+          b += load<f32>(src + o + 8);
+          a += load<f32>(src + o + 12);
+        }
+      }
+      const d = <usize>((y * ww + x) * 16);
+      store<f32>(dst + d, r * inv);
+      store<f32>(dst + d + 4, g * inv);
+      store<f32>(dst + d + 8, b * inv);
+      store<f32>(dst + d + 12, a * inv);
+    }
+  }
+}
+
 // ---------------------------------------------------------------------------
 // per-channel blur widths (Sapphire-style RGB glow widths)
 
@@ -358,6 +391,38 @@ export function glowPyramid(src: usize, acc: usize, w: i32, h: i32,
                             radius: f32, iterations: i32,
                             spread: f32, falloff: f32,
                             sx: f32, sy: f32, quality: f32): void {
+  const n = w * h * 4;
+  fill(acc, n, 0.0);
+  if (radius < 0.75) { copyN(acc, src, n); return; }
+
+  // The glow is low frequency, so it is built at a bounded working resolution
+  // and upsampled once at the end. Without this the number of pixels touched is
+  // proportional to the frame area times the octave count: a scaled-up layer
+  // reaches the host's 4096x4096 buffer cap, where the full-resolution pyramid
+  // costs tens of seconds and the host cancels the render, leaving the frame
+  // untouched. That is why a big glow on big text simply never appeared.
+  const MAXP: i32 = 1100000;
+  let k: i32 = 1;
+  while (((w + k - 1) / k) * ((h + k - 1) / k) > MAXP && k < 8) k *= 2;
+
+  if (k > 1) {
+    const ww = (w + k - 1) / k, hh = (h + k - 1) / k;
+    const nn = ww * hh * 4;
+    const small = bufp(10, nn);
+    downsampleK(src, small, w, h, k);
+    const sacc = bufp(11, nn);
+    pyramidCore(small, sacc, ww, hh, radius / <f32>k, iterations,
+                spread, falloff, sx, sy, quality);
+    upsample2(sacc, ww, hh, acc, w, h, false);
+    return;
+  }
+  pyramidCore(src, acc, w, h, radius, iterations, spread, falloff, sx, sy, quality);
+}
+
+function pyramidCore(src: usize, acc: usize, w: i32, h: i32,
+                     radius: f32, iterations: i32,
+                     spread: f32, falloff: f32,
+                     sx: f32, sy: f32, quality: f32): void {
   const n = w * h * 4;
   const nb = n * 4;
   fill(acc, n, 0.0);

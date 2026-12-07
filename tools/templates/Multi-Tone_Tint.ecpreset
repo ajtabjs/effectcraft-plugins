@@ -1,0 +1,188 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": true,
+          "match": "tones",
+          "name": "Tones",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Duotone",
+              "Tritone",
+              "Pentone"
+            ]
+          },
+          "uid": 921,
+          "value": {
+            "t": "Enum",
+            "v": 1
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "highlights",
+          "name": "Highlights",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 922,
+          "value": {
+            "t": "Color",
+            "v": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "brights",
+          "name": "Brights",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 923,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.86,
+              0.78,
+              0.64,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "midtones",
+          "name": "Midtones",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 924,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.55,
+              0.43,
+              0.28,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "darktones",
+          "name": "Darktones",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 925,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.26,
+              0.18,
+              0.1,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "shadows",
+          "name": "Shadows",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 926,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "blend",
+          "name": "Blend w. Original",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100.0,
+            "min": 0.0,
+            "slider_max": 100.0,
+            "slider_min": 0.0
+          },
+          "uid": 927,
+          "value": {
+            "t": "Scalar",
+            "v": 0.0
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "ec.color.cctoner",
+        "kind": "Effect"
+      },
+      "match": "ec.color.cctoner",
+      "name": "Multi-Tone Tint",
+      "uid": 920
+    }
+  ],
+  "name": "Multi-Tone_Tint",
+  "properties": [],
+  "textAnimators": []
+}

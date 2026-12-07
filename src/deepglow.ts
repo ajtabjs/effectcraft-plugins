@@ -59,23 +59,18 @@ export { ec_manifest_ptr, ec_manifest_len, ec_alloc };
   return c < t ? (c / t) * c * s : c;
 }
 
-@inline function sample(src: usize, w: i32, h: i32, x: i32, y: i32, c: i32): f32 {
-  let xi = x, yi = y;
-  if (core.edgeMode == 2) {
-    if (xi < 0) xi = 0; else if (xi >= w) xi = w - 1;
-    if (yi < 0) yi = 0; else if (yi >= h) yi = h - 1;
-  } else if (core.edgeMode == 1) {
-    if (xi < 0) xi = -xi - 1; else if (xi >= w) xi = w + w - xi - 1;
-    if (yi < 0) yi = -yi - 1; else if (yi >= h) yi = h + h - yi - 1;
-    if (xi < 0) xi = 0; else if (xi >= w) xi = w - 1;
-    if (yi < 0) yi = 0; else if (yi >= h) yi = h - 1;
-  } else {
-    if (xi < 0) xi = (xi % w) + w; else if (xi >= w) xi = xi % w;
-    if (yi < 0) yi = (yi % h) + h; else if (yi >= h) yi = yi % h;
-    if (xi >= w) xi = 0;
-    if (yi >= h) yi = 0;
-  }
-  return load<f32>(src + <usize>((yi * w + xi) * 4 + c * 4));
+@inline function sampleAt(src: usize, w: i32, h: i32, x: i32, y: i32, c: i32): f32 {
+  // core.sampleEdge indexes 16-byte RGBA pixels; the old helper here stepped by
+  // 4 bytes, so chromatic aberration read the wrong texels entirely.
+  return core.sampleEdge(src, w, h, x, y, c, core.edgeMode);
+}
+
+// Edge popup is Repeat / Mirror Repeat / Clamp to Edge (0-2); sampleEdge wants
+// 0 clear, 1 repeat, 2 mirror, 3 clamp.
+@inline function edgeModeFrom(v: i32): i32 {
+  if (v <= 0) return 1;
+  if (v == 1) return 2;
+  return 3;
 }
 
 export function ec_render(pixels: i32, width: i32, height: i32,
@@ -84,13 +79,23 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   if (width <= 0 || height <= 0) return 0;
   const w = width, h = height;
   const n = w * h * 4;
-  const src = bufp(0, n);
-  const glowSrc = bufp(1, n);
-  const glow = bufp(2, n);
-  const tmp = bufp(3, n);
   const p = <usize>pixels;
   dbgParams = params;
-  memory.copy(src, p, <usize>n * 4);
+
+  // Working resolution for the glow itself. The halo is low frequency, so it is
+  // built at a bounded resolution and upsampled once at the end. This is not an
+  // optimisation detail: a scaled-up layer gets the host's 4096x4096 buffer cap,
+  // where three full-resolution 16-byte-pixel buffers exhaust the module's heap
+  // and `ec_render` traps. The host then leaves the frame untouched, which is
+  // exactly how "no glow on large text" presented.
+  const MAXP: i32 = 900000;
+  let k: i32 = 1;
+  while (((w + k - 1) / k) * ((h + k - 1) / k) > MAXP && k < 8) k *= 2;
+  const gw = (w + k - 1) / k, gh = (h + k - 1) / k;
+  const gn = gw * gh * 4;
+
+  const glowSrc = bufp(1, gn);
+  const glow = bufp(2, gn);
 
   const radius = fp(params, 0);
   const exposure = fp(params, 1);
@@ -122,7 +127,7 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   const view = <i32>fp(params, 29);
   const sourceOpacity = clamp01(fp(params, 30) * 0.01);
   const unmult = fp(params, 31) >= 0.5;
-  core.edgeMode = <i32>fp(params, 32);
+  core.edgeMode = edgeModeFrom(<i32>fp(params, 32));
 
   const radiusPx = radius * <f32>scale;
   const caOff = caAmount;
@@ -136,22 +141,25 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   const sy: f32 = ay * aspectY;
 
   // ---- pre-process: threshold, gamma and exposure, per Deep Glow's preProcess shader
-  for (let y = 0; y < h; y++) {
-    for (let x = 0; x < w; x++) {
-      const o = <usize>((y * w + x) * 16);
-      let r = load<f32>(src + <usize>o);
-      let g = load<f32>(src + <usize>o + 4);
-      let b = load<f32>(src + <usize>o + 8);
-      let a = load<f32>(src + <usize>o + 12);
+  // Built at working resolution: box-average the frame down, then threshold.
+  core.downsampleK(p, glowSrc, w, h, k);
+  for (let y = 0; y < gh; y++) {
+    for (let x = 0; x < gw; x++) {
+      const o = <usize>((y * gw + x) * 16);
+      let r = load<f32>(glowSrc + <usize>o);
+      let g = load<f32>(glowSrc + <usize>o + 4);
+      let b = load<f32>(glowSrc + <usize>o + 8);
+      let a = load<f32>(glowSrc + <usize>o + 12);
       if (modeAlpha) {
-        const k = clamp01(a);
-        r *= k; g *= k; b *= k;
+        const kk = clamp01(a);
+        r *= kk; g *= kk; b *= kk;
       }
       if (caEnabled) {
         const c0 = caChannels == 0 ? 1 : (caChannels == 1 ? 2 : 0);
         const c1 = caChannels == 0 ? 2 : (caChannels == 1 ? 0 : 2);
-        const v0 = sample(src, w, h, x + <i32>caOff, y, c0);
-        const v1 = sample(src, w, h, x - <i32>caOff, y, c1);
+        const off = <i32>Mathf.round(caOff / <f32>k);
+        const v0 = sampleAt(glowSrc, gw, gh, x + off, y, c0);
+        const v1 = sampleAt(glowSrc, gw, gh, x - off, y, c1);
         if (caChannels == 0) { r = v0; b = v1; }
         else if (caChannels == 1) { r = v0; g = v1; }
         else { g = v0; b = v1; }
@@ -179,10 +187,11 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   }
 
   if (view == 1) {
+    core.upsample2(glowSrc, gw, gh, p, w, h, false);
     for (let o = 0; o < n * 4; o += 16) {
-      store<f32>(p + <usize>o, clamp01(load<f32>(glowSrc + <usize>o)));
-      store<f32>(p + <usize>o + 4, clamp01(load<f32>(glowSrc + <usize>o + 4)));
-      store<f32>(p + <usize>o + 8, clamp01(load<f32>(glowSrc + <usize>o + 8)));
+      store<f32>(p + <usize>o, clamp01(load<f32>(p + <usize>o)));
+      store<f32>(p + <usize>o + 4, clamp01(load<f32>(p + <usize>o + 4)));
+      store<f32>(p + <usize>o + 8, clamp01(load<f32>(p + <usize>o + 8)));
       store<f32>(p + <usize>o + 12, 1.0);
     }
     return 0;
@@ -200,17 +209,18 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   // Equal octave weights give the inverse-square far field; `spread` tilts the
   // balance toward the tight octaves (< 1) or the wide ones (> 1).
   const falloff = clampf(1.0 + (spread - 1.0) * 0.3, 0.55, 1.35);
-  dbgGlow = glow; dbgSrcB = glowSrc; dbgW = w; dbgH = h;
-  dbgSigma = Mathf.max(radiusPx * stepsMul, <f32>0.0);
+  dbgGlow = glow; dbgSrcB = glowSrc; dbgW = gw; dbgH = gh;
+  dbgSigma = Mathf.max(radiusPx / <f32>k * stepsMul, <f32>0.0);
   dbgIters = iters;
-  glowPyramid(glowSrc, glow, w, h, dbgSigma,
+  glowPyramid(glowSrc, glow, gw, gh, dbgSigma,
               iters, spread, falloff, sx, sy, quality);
 
   if (view == 2) {
+    core.upsample2(glow, gw, gh, p, w, h, false);
     for (let o = 0; o < n * 4; o += 16) {
-      store<f32>(p + <usize>o, clamp01(load<f32>(glow + <usize>o)));
-      store<f32>(p + <usize>o + 4, clamp01(load<f32>(glow + <usize>o + 4)));
-      store<f32>(p + <usize>o + 8, clamp01(load<f32>(glow + <usize>o + 8)));
+      store<f32>(p + <usize>o, clamp01(load<f32>(p + <usize>o)));
+      store<f32>(p + <usize>o + 4, clamp01(load<f32>(p + <usize>o + 4)));
+      store<f32>(p + <usize>o + 8, clamp01(load<f32>(p + <usize>o + 8)));
       store<f32>(p + <usize>o + 12, 1.0);
     }
     return 0;
@@ -224,19 +234,25 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   // is the grey wash.
   const exposurePost: f32 = addMode ? <f32>1.0 : exposure;
   const tintCh: f32 = tintMode == 1 ? 0.4545 : 0.0;
+  const gxf: f32 = <f32>gw / <f32>w;
+  const gyf: f32 = <f32>gh / <f32>h;
   for (let y = 0; y < h; y++) {
+    const gy = (<f32>y + 0.5) * gyf - 0.5;
     for (let x = 0; x < w; x++) {
       const o = <usize>((y * w + x) * 16);
-      const r = load<f32>(src + <usize>o);
-      const g = load<f32>(src + <usize>o + 4);
-      const b = load<f32>(src + <usize>o + 8);
-      const a = load<f32>(src + <usize>o + 12);
+      const gx = (<f32>x + 0.5) * gxf - 0.5;
+      // The source is read straight from the host's buffer: no full-resolution
+      // copy is kept, which is what lets the biggest frames render at all.
+      const r = load<f32>(p + <usize>o);
+      const g = load<f32>(p + <usize>o + 4);
+      const b = load<f32>(p + <usize>o + 8);
+      const a = load<f32>(p + <usize>o + 12);
       const sr = r * sourceOpacity;
       const sg = g * sourceOpacity;
       const sb = b * sourceOpacity;
-      let gr = load<f32>(glow + <usize>o) * exposurePost;
-      let gg = load<f32>(glow + <usize>o + 4) * exposurePost;
-      let gb = load<f32>(glow + <usize>o + 8) * exposurePost;
+      let gr = core.sampleBilinear(glow, gw, gh, gx, gy, 0, 3) * exposurePost;
+      let gg = core.sampleBilinear(glow, gw, gh, gx, gy, 1, 3) * exposurePost;
+      let gb = core.sampleBilinear(glow, gw, gh, gx, gy, 2, 3) * exposurePost;
 
       if (gamma) {
         gr = decGamma(gr);

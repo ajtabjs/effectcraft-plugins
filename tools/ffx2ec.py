@@ -51,10 +51,35 @@ OPAQUE = {'Layer', 'String'}
 
 VALUE_DIMS = {'Scalar': 1, 'Bool': 1, 'Enum': 1, 'Vec2': 2, 'Vec3': 3, 'Color': 4}
 
+# AE's own short names for effects that a port already covers. An entry is
+# only allowed here when the parameters that matter have been checked against
+# each other by *range*, not just by name: a matching label with a different
+# unit renders wrong, which is worse than leaving the preset unconverted.
+#
+# `{name: factor}` scales a parameter. `'width'` means "fraction of the longest
+# side" and is resolved per composition. Anything not listed is copied as is.
+EFFECT_ALIASES = {
+    # Same effect, AE spells it with underscores. 29 presets.
+    'S_Glow': ('Sapphire Glow', {'glowwidth': 'width'}),
+    # BCC's unsharp mask is the plain one: amount 3..100, radius 0..100,
+    # threshold 0..50 in both.
+    'BCC Unsharp Mask': ('Unsharp Mask', {}),
+    # -3.5..25 brightness and 0..5 contrast in both.
+    'BCC Brightness-Contrast': ('Brightness & Contrast', {}),
+    'CC Smear': ('Directional Smear', {}),
+    'CC Toner': ('Multi-Tone Tint', {}),
+    # Radius 510px, exposure 0.372, same threshold/gamma/aspect in both.
+    'Deep Glow 2': ('Deep Glow', {}),
+    'CC Force Motion Blur': ('Temporal Motion Blur', {}),
+    # CC vignette's amount runs to +-500 where EffectCraft's stops at +-100.
+    'CC Vignette': ('Vignette', {'amount': 0.2}),
+}
+
 # Parameter names that mean the same thing under different spellings. A name is
 # only rewritten when the literal form is not in the template, because
 # `position` is a real control on Transform and must not become `center`.
 ALIASES = {'colour': 'color', 'centerxy': 'center', 'position': 'center'}
+
 
 # AE's Behaviors, transitions with "master controls" and the rest of the
 # ADBE CM family are not effects at all: they are a stack of sliders whose only
@@ -535,6 +560,34 @@ def build_transform(template_effect, params, size):
     return build_effect(template_effect, params, size)
 
 
+def scale_params(params, scale, size):
+    """Apply an alias's unit conversion to a parameter list.
+
+    `'width'` means the source is in pixels of the composition and the target
+    wants a fraction of the longest side, which is how the Sapphire glow ports
+    read their width.
+    """
+    if not scale:
+        return params
+    longest = float(max(size[0], size[1])) or 1.0
+    out = []
+    for p in params:
+        factor = scale.get(norm(p['name']))
+        if factor is None:
+            out.append(p)
+            continue
+        if factor == 'width':
+            mul = 1.0 / longest
+        else:
+            mul = float(factor)
+        q = dict(p)
+        if q['value']:
+            q['value'] = [v * mul for v in q['value']]
+        q['keys'] = [(t, [v * mul for v in vals]) for t, vals in q['keys']]
+        out.append(q)
+    return out
+
+
 def renumber(effects):
     """Sequential uids in document order, so the tree reads top to bottom."""
     n = 1
@@ -575,6 +628,18 @@ def convert(path, root, name_map, templates, outdir):
             continue
 
         eid = name_map.get(name) or name_map.get(name.strip('()'))
+        target = name
+        alias = EFFECT_ALIASES.get(name)
+        if not eid and alias:
+            # The node keeps AE's name: expressions in the preset address the
+            # effect as `effect("S_Glow")`, and renaming it would silently break
+            # them. Only the template and the units change.
+            target, scale = alias
+            eid = name_map.get(target) or name_map.get(target.strip('()'))
+            if eid and eid == prefix:
+                eid = None           # an effect must not alias onto itself
+            if eid:
+                params = scale_params(params, scale, size)
         tmpl = templates.get(eid) if eid else None
         if not eid or not tmpl:
             # Distinguish a missing *port* from a missing *template*: the

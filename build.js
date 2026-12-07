@@ -29,7 +29,12 @@ const effects = {
   'bcc-colorize-glow': 'src/bcc-colorize-glow.ts',
   'bcc-drop-shadow': 'src/bcc-drop-shadow.ts',
   'bcc-directional-blur': 'src/bcc-directional-blur.ts',
-  'bcc-gaussian-blur': 'src/bcc-gaussian-blur.ts'
+  'bcc-gaussian-blur': 'src/bcc-gaussian-blur.ts',
+  'sapphire-flicker': 'src/sapphire-flicker.ts',
+  'sapphire-gradient': 'src/sapphire-gradient.ts',
+  'sapphire-shake': 'src/sapphire-shake.ts',
+  'twitch': 'src/twitch.ts',
+  'probe-frame': 'src/probe-frame.ts'
 };
 
 const wanted = process.argv.slice(2);
