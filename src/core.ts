@@ -86,6 +86,136 @@ export function hash2(x: f32, y: f32): f32 {
   return s - Mathf.floor(s);
 }
 
+@inline function vhash(ix: f32, iy: f32, seed: f32): f32 {
+  return hash2(ix + seed * 131.7, iy - seed * 57.3);
+}
+
+// Bicubic-ish value noise: hash the lattice, then interpolate with a smoothstep
+// curve so the field is continuous. Sapphire's texture family is built on this
+// shape, so every texture port starts here.
+export function vnoise2(x: f32, y: f32, seed: f32): f32 {
+  const xf = Mathf.floor(x), yf = Mathf.floor(y);
+  const tx = x - xf, ty = y - yf;
+  const sx = tx * tx * (3.0 - 2.0 * tx);
+  const sy = ty * ty * (3.0 - 2.0 * ty);
+  const a = vhash(xf, yf, seed);
+  const b = vhash(xf + 1.0, yf, seed);
+  const c = vhash(xf, yf + 1.0, seed);
+  const d = vhash(xf + 1.0, yf + 1.0, seed);
+  const ab = a + (b - a) * sx;
+  const cd = c + (d - c) * sx;
+  return ab + (cd - ab) * sy;
+}
+
+// Fractal sum of value noise, normalised so the result stays inside 0..1.
+export function fbm2(x: f32, y: f32, octaves: i32, seed: f32): f32 {
+  let sum: f32 = 0.0, amp: f32 = 0.5, norm: f32 = 0.0;
+  let fx = x, fy = y;
+  const n = octaves < 1 ? 1 : (octaves > 12 ? 12 : octaves);
+  for (let i = 0; i < n; i++) {
+    sum += vnoise2(fx, fy, seed + <f32>i * 3.1) * amp;
+    norm += amp;
+    amp *= 0.5;
+    fx = fx * 2.03 + 11.7;
+    fy = fy * 2.01 - 7.3;
+  }
+  return norm > 0.0 ? sum / norm : 0.0;
+}
+
+// ---------------------------------------------------------------------------
+// The tail every Sapphire texture effect shares: a scalar field becomes a
+// colour ramp between Color0 and Color1, then combines with the input.
+
+export function texRamp(v: f32, offset0: f32, bright1: f32,
+                        c0r: f32, c0g: f32, c0b: f32, c0a: f32,
+                        c1r: f32, c1g: f32, c1b: f32, c1a: f32,
+                        out: StaticArray<f32>): void {
+  let t = v + offset0;
+  t = t < 0.0 ? 0.0 : (t > 1.0 ? 1.0 : t);
+  out[0] = (c0r + (c1r - c0r) * t) * bright1;
+  out[1] = (c0g + (c1g - c0g) * t) * bright1;
+  out[2] = (c0b + (c1b - c0b) * t) * bright1;
+  out[3] = c0a + (c1a - c0a) * t;
+}
+
+// Applies a ramp colour to the frame. `combine` follows Sapphire's popup:
+// 0 texture only, 1 mult, 2 add, 3 screen, 4 difference, 5 overlay.
+export function texCombine(p: usize, src: usize, o: usize,
+                           tr: f32, tg: f32, tb: f32, ta: f32,
+                           sr: f32, sg: f32, sb: f32, sa: f32,
+                           bgBright: f32, combine: i32): void {
+  const br = sr * bgBright, bg = sg * bgBright, bb = sb * bgBright;
+  let vr: f32, vg: f32, vb: f32, va: f32;
+  if (combine == 0) {
+    vr = tr; vg = tg; vb = tb; va = ta;
+  } else if (combine == 1) {
+    vr = br * tr; vg = bg * tg; vb = bb * tb; va = sa;
+  } else if (combine == 2) {
+    vr = br + tr; vg = bg + tg; vb = bb + tb; va = sa;
+  } else if (combine == 3) {
+    vr = screen(clamp01(br), clamp01(tr));
+    vg = screen(clamp01(bg), clamp01(tg));
+    vb = screen(clamp01(bb), clamp01(tb));
+    va = sa;
+  } else if (combine == 4) {
+    vr = Mathf.abs(br - tr); vg = Mathf.abs(bg - tg); vb = Mathf.abs(bb - tb);
+    va = sa;
+  } else {
+    vr = overlay(clamp01(br), clamp01(tr));
+    vg = overlay(clamp01(bg), clamp01(tg));
+    vb = overlay(clamp01(bb), clamp01(tb));
+    va = sa;
+  }
+  store<f32>(p + o, vr);
+  store<f32>(p + o + 4, vg);
+  store<f32>(p + o + 8, vb);
+  store<f32>(p + o + 12, va);
+}
+
+// Mask blurring is not needed: every one of these controls belongs to the mocha
+// mask, which has no counterpart here and is left out of the manifests.
+
+// Distance to the nearest feature point of a jittered grid: the F1 of a
+// Worley / Voronoi cell field. The 3x3 neighbourhood is enough because the
+// points never leave their own cell.
+export function voronoiF1(x: f32, y: f32, seed: f32): f32 {
+  const xf = Mathf.floor(x), yf = Mathf.floor(y);
+  let best: f32 = 8.0;
+  for (let j = -1; j <= 1; j++) {
+    for (let i = -1; i <= 1; i++) {
+      const cx = xf + <f32>i, cy = yf + <f32>j;
+      const jx = vhash(cx, cy, seed);
+      const jy = vhash(cy + <f32>17.0, cx - <f32>9.0, seed);
+      const dx = cx + jx - x;
+      const dy = cy + jy - y;
+      const d = Mathf.sqrt(dx * dx + dy * dy);
+      if (d < best) best = d;
+    }
+  }
+  return best;
+}
+
+// Distance to the *border* between cells (F2 - F1), which is what Sapphire's
+// cell textures draw: a bright wall where two cells meet.
+export function voronoiEdge(x: f32, y: f32, seed: f32): f32 {
+  const xf = Mathf.floor(x), yf = Mathf.floor(y);
+  let f1: f32 = 8.0, f2: f32 = 8.0;
+  for (let j = -1; j <= 1; j++) {
+    for (let i = -1; i <= 1; i++) {
+      const cx = xf + <f32>i, cy = yf + <f32>j;
+      const jx = vhash(cx, cy, seed);
+      const jy = vhash(cy + <f32>17.0, cx - <f32>9.0, seed);
+      const dx = cx + jx - x;
+      const dy = cy + jy - y;
+      const d = Mathf.sqrt(dx * dx + dy * dy);
+      if (d < f1) { f2 = f1; f1 = d; }
+      else if (d < f2) { f2 = d; }
+    }
+  }
+  return f2 - f1;
+}
+
+
 // ---------------------------------------------------------------------------
 // gamma LUTs: the pow calls dominate the per-pixel cost otherwise
 

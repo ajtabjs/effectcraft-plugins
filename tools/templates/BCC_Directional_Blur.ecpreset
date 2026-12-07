@@ -1,290 +1,290 @@
 {
-  "effectcraftAnimationPreset": 4,
-  "effects": [
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
     {
-      "children": [
-        {
-          "hold_only": false,
-          "match": "amount",
-          "name": "Blur Amount",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 400.0,
-            "min": 0.0,
-            "slider_max": 100.0,
-            "slider_min": 0.0
-          },
-          "uid": 920,
-          "value": {
-            "t": "Scalar",
-            "v": 10.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "angle",
-          "name": "Angle",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Angle"
-          },
-          "uid": 921,
-          "value": {
-            "t": "Scalar",
-            "v": 90.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "thin",
-          "name": "Thin",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 100.0,
-            "min": -100.0,
-            "slider_max": 100.0,
-            "slider_min": -100.0
-          },
-          "uid": 922,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "spread",
-          "name": "Spread",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 100.0,
-            "min": -100.0,
-            "slider_max": 100.0,
-            "slider_min": -100.0
-          },
-          "uid": 923,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "threshold",
-          "name": "Blur Threshold",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 255.0,
-            "min": 0.0,
-            "slider_max": 255.0,
-            "slider_min": 0.0
-          },
-          "uid": 924,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "max_deviation",
-          "name": "Maximum Deviation",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 255.0,
-            "min": 0.0,
-            "slider_max": 255.0,
-            "slider_min": 0.0
-          },
-          "uid": 925,
-          "value": {
-            "t": "Scalar",
-            "v": 255.0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "avoid_clipping",
-          "name": "Avoid Clipping",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Checkbox"
-          },
-          "uid": 926,
-          "value": {
-            "t": "Bool",
-            "v": false
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "displace",
-          "name": "Displace Pixels",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Checkbox"
-          },
-          "uid": 927,
-          "value": {
-            "t": "Bool",
-            "v": false
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "apply_mode",
-          "name": "Apply Mode",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "Replace",
-              "Add",
-              "Screen",
-              "Multiply",
-              "Overlay"
-            ]
-          },
-          "uid": 928,
-          "value": {
-            "t": "Enum",
-            "v": 0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "apply_mix",
-          "name": "Apply Mix",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 100.0,
-            "min": 0.0,
-            "slider_max": 100.0,
-            "slider_min": 0.0
-          },
-          "uid": 929,
-          "value": {
-            "t": "Scalar",
-            "v": 100.0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "channels",
-          "name": "Channels",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "RGBA",
-              "RGB",
-              "Alpha"
-            ]
-          },
-          "uid": 930,
-          "value": {
-            "t": "Enum",
-            "v": 0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "mirror_edge",
-          "name": "Mirror Edge",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Checkbox"
-          },
-          "uid": 931,
-          "value": {
-            "t": "Bool",
-            "v": true
-          }
-        }
-      ],
-      "enabled": true,
-      "kind": {
-        "effect": "org.effectcraft.reimpl.bcc-directional-blur",
-        "kind": "Effect"
-      },
-      "match": "org.effectcraft.reimpl.bcc-directional-blur",
-      "name": "BCC Directional Blur",
-      "uid": 919
+     "hold_only": false,
+     "match": "amount",
+     "name": "Blur Amount",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 400.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "angle",
+     "name": "Angle",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 901,
+     "value": {
+      "t": "Scalar",
+      "v": 90.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "thin",
+     "name": "Thin",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -100.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": -100.0,
+      "slider_max": 100.0
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "spread",
+     "name": "Spread",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -100.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": -100.0,
+      "slider_max": 100.0
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "threshold",
+     "name": "Blur Threshold",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 255.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 255.0
+     },
+     "uid": 904,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "max_deviation",
+     "name": "Maximum Deviation",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 255.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 255.0
+     },
+     "uid": 905,
+     "value": {
+      "t": "Scalar",
+      "v": 255.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "avoid_clipping",
+     "name": "Avoid Clipping",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 906,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "displace",
+     "name": "Displace Pixels",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 907,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "apply_mode",
+     "name": "Apply Mode",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Replace",
+       "Add",
+       "Screen",
+       "Multiply",
+       "Overlay"
+      ]
+     },
+     "uid": 908,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "apply_mix",
+     "name": "Apply Mix",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 909,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "channels",
+     "name": "Channels",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "RGBA",
+       "RGB",
+       "Alpha"
+      ]
+     },
+     "uid": 910,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "mirror_edge",
+     "name": "Mirror Edge",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 911,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
     }
-  ],
-  "name": "BCC_Directional_Blur",
-  "properties": [],
-  "textAnimators": []
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.bcc-directional-blur",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.bcc-directional-blur",
+   "name": "BCC Directional Blur",
+   "uid": 1
+  }
+ ],
+ "name": "BCC_Directional_Blur",
+ "properties": [],
+ "textAnimators": []
 }

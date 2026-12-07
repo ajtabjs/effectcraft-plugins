@@ -1,0 +1,231 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "soft_width",
+     "name": "Soft Width",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 3,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 0.224
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "width_rel_x",
+     "name": "Width Rel X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 901,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "width_rel_y",
+     "name": "Width Rel Y",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mix_with_blurred",
+     "name": "Mix With Blurred",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mix_with_source",
+     "name": "Mix With Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 904,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "brightness",
+     "name": "Brightness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 905,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "offset_darks",
+     "name": "Offset Darks",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -8.0,
+      "max": 2.0,
+      "decimals": 2,
+      "slider_min": -8.0,
+      "slider_max": 2.0
+     },
+     "uid": 906,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "subpixel",
+     "name": "Subpixel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 907,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "opacity",
+     "name": "Opacity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "All Opaque",
+       "Normal",
+       "As Premult"
+      ]
+     },
+     "uid": 908,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.sapphire-soft-focus",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.sapphire-soft-focus",
+   "name": "S_SoftFocus",
+   "uid": 1
+  }
+ ],
+ "name": "S_SoftFocus",
+ "properties": [],
+ "textAnimators": []
+}

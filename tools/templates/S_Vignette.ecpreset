@@ -1,347 +1,347 @@
 {
-  "effectcraftAnimationPreset": 4,
-  "effects": [
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
     {
-      "children": [
-        {
-          "hold_only": false,
-          "match": "center",
-          "name": "Center",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": true,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Point"
-          },
-          "uid": 920,
-          "value": {
-            "t": "Vec2",
-            "v": [
-              160.0,
-              120.0
-            ]
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "squareness",
-          "name": "Squareness",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 1.0,
-            "min": 0.0,
-            "slider_max": 1.0,
-            "slider_min": 0.0
-          },
-          "uid": 921,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "radius",
-          "name": "Radius",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 3,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.0,
-            "slider_max": 2.0,
-            "slider_min": 0.0
-          },
-          "uid": 922,
-          "value": {
-            "t": "Scalar",
-            "v": 0.9
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "rel_height",
-          "name": "Rel Height",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.05,
-            "slider_max": 2.0,
-            "slider_min": 0.05
-          },
-          "uid": 923,
-          "value": {
-            "t": "Scalar",
-            "v": 0.75
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "rel_width",
-          "name": "Rel Width",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.05,
-            "slider_max": 2.0,
-            "slider_min": 0.05
-          },
-          "uid": 924,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "rotate",
-          "name": "Rotate",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Angle"
-          },
-          "uid": 925,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "edge_softness",
-          "name": "Edge Softness",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.0,
-            "slider_max": 2.0,
-            "slider_min": 0.0
-          },
-          "uid": 926,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "smooth_curve",
-          "name": "Smooth Curve",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 1.0,
-            "min": 0.0,
-            "slider_max": 1.0,
-            "slider_min": 0.0
-          },
-          "uid": 927,
-          "value": {
-            "t": "Scalar",
-            "v": 0.4
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "color",
-          "name": "Color",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Color"
-          },
-          "uid": 928,
-          "value": {
-            "t": "Color",
-            "v": [
-              0.0,
-              0.0,
-              0.0,
-              1.0
-            ]
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "opacity",
-          "name": "Opacity",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 2.0,
-            "min": 0.0,
-            "slider_max": 1.0,
-            "slider_min": 0.0
-          },
-          "uid": 929,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "blur_amount",
-          "name": "Blur Amount",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 3,
-            "kind": "Slider",
-            "max": 1.0,
-            "min": 0.0,
-            "slider_max": 0.2,
-            "slider_min": 0.0
-          },
-          "uid": 930,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "blur_inside",
-          "name": "Blur Inside",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Checkbox"
-          },
-          "uid": 931,
-          "value": {
-            "t": "Bool",
-            "v": false
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "source_brightness",
-          "name": "Source Brightness",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.0,
-            "slider_max": 2.0,
-            "slider_min": 0.0
-          },
-          "uid": 932,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "combine",
-          "name": "Combine",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "Composite",
-              "Mult",
-              "Add",
-              "Screen",
-              "Subtract Inv",
-              "Vignette Only"
-            ]
-          },
-          "uid": 933,
-          "value": {
-            "t": "Enum",
-            "v": 0
-          }
-        }
-      ],
-      "enabled": true,
-      "kind": {
-        "effect": "org.effectcraft.reimpl.sapphire-vignette",
-        "kind": "Effect"
-      },
-      "match": "org.effectcraft.reimpl.sapphire-vignette",
-      "name": "S_Vignette",
-      "uid": 919
+     "hold_only": false,
+     "match": "center",
+     "name": "Center",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 900,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.5,
+       0.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "squareness",
+     "name": "Squareness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 901,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "radius",
+     "name": "Radius",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 3,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 0.9
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rel_height",
+     "name": "Rel Height",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.05,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.05,
+      "slider_max": 2.0
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 0.75
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rel_width",
+     "name": "Rel Width",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.05,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.05,
+      "slider_max": 2.0
+     },
+     "uid": 904,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rotate",
+     "name": "Rotate",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 905,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "edge_softness",
+     "name": "Edge Softness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 906,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "smooth_curve",
+     "name": "Smooth Curve",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 907,
+     "value": {
+      "t": "Scalar",
+      "v": 0.4
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color",
+     "name": "Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 908,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "opacity",
+     "name": "Opacity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 2.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 909,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blur_amount",
+     "name": "Blur Amount",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 3,
+      "slider_min": 0.0,
+      "slider_max": 0.2
+     },
+     "uid": 910,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "blur_inside",
+     "name": "Blur Inside",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 911,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "source_brightness",
+     "name": "Source Brightness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 912,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "combine",
+     "name": "Combine",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Composite",
+       "Mult",
+       "Add",
+       "Screen",
+       "Subtract Inv",
+       "Vignette Only"
+      ]
+     },
+     "uid": 913,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
     }
-  ],
-  "name": "S_Vignette",
-  "properties": [],
-  "textAnimators": []
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.sapphire-vignette",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.sapphire-vignette",
+   "name": "S_Vignette",
+   "uid": 1
+  }
+ ],
+ "name": "S_Vignette",
+ "properties": [],
+ "textAnimators": []
 }

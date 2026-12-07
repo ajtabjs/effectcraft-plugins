@@ -1,227 +1,227 @@
 {
-  "effectcraftAnimationPreset": 4,
-  "effects": [
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
     {
-      "children": [
-        {
-          "hold_only": false,
-          "match": "source_opacity",
-          "name": "Source Opacity",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 100.0,
-            "min": 0.0,
-            "slider_max": 100.0,
-            "slider_min": 0.0
-          },
-          "uid": 920,
-          "value": {
-            "t": "Scalar",
-            "v": 100.0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "avoid_clipping",
-          "name": "Avoid Clipping",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Checkbox"
-          },
-          "uid": 921,
-          "value": {
-            "t": "Bool",
-            "v": true
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "distance",
-          "name": "Shadow Distance",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 500.0,
-            "min": 0.0,
-            "slider_max": 100.0,
-            "slider_min": 0.0
-          },
-          "uid": 922,
-          "value": {
-            "t": "Scalar",
-            "v": 20.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "intensity",
-          "name": "Shadow Intensity",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 200.0,
-            "min": 0.0,
-            "slider_max": 100.0,
-            "slider_min": 0.0
-          },
-          "uid": 923,
-          "value": {
-            "t": "Scalar",
-            "v": 45.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "angle",
-          "name": "Shadow Angle",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Angle"
-          },
-          "uid": 924,
-          "value": {
-            "t": "Scalar",
-            "v": 135.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "color",
-          "name": "Shadow Color",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Color"
-          },
-          "uid": 925,
-          "value": {
-            "t": "Color",
-            "v": [
-              0.0,
-              0.0,
-              0.0,
-              1.0
-            ]
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "softness",
-          "name": "Shadow Softness",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 200.0,
-            "min": 0.0,
-            "slider_max": 80.0,
-            "slider_min": 0.0
-          },
-          "uid": 926,
-          "value": {
-            "t": "Scalar",
-            "v": 10.0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "blur_quality",
-          "name": "Blur Quality",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "Low",
-              "Medium",
-              "High",
-              "Ultra"
-            ]
-          },
-          "uid": 927,
-          "value": {
-            "t": "Enum",
-            "v": 1
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "gamma",
-          "name": "Gamma",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.1,
-            "slider_max": 2.0,
-            "slider_min": 0.1
-          },
-          "uid": 928,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        }
-      ],
-      "enabled": true,
-      "kind": {
-        "effect": "org.effectcraft.reimpl.bcc-drop-shadow",
-        "kind": "Effect"
-      },
-      "match": "org.effectcraft.reimpl.bcc-drop-shadow",
-      "name": "BCC Drop Shadow",
-      "uid": 919
+     "hold_only": false,
+     "match": "source_opacity",
+     "name": "Source Opacity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 100.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "avoid_clipping",
+     "name": "Avoid Clipping",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 901,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "distance",
+     "name": "Shadow Distance",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 500.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "intensity",
+     "name": "Shadow Intensity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 200.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 100.0
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 45.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "angle",
+     "name": "Shadow Angle",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 904,
+     "value": {
+      "t": "Scalar",
+      "v": 135.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color",
+     "name": "Shadow Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 905,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "softness",
+     "name": "Shadow Softness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 200.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 80.0
+     },
+     "uid": 906,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "blur_quality",
+     "name": "Blur Quality",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Low",
+       "Medium",
+       "High",
+       "Ultra"
+      ]
+     },
+     "uid": 907,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "gamma",
+     "name": "Gamma",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.1,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.1,
+      "slider_max": 2.0
+     },
+     "uid": 908,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
     }
-  ],
-  "name": "BCC_Drop_Shadow",
-  "properties": [],
-  "textAnimators": []
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.bcc-drop-shadow",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.bcc-drop-shadow",
+   "name": "BCC Drop Shadow",
+   "uid": 1
+  }
+ ],
+ "name": "BCC_Drop_Shadow",
+ "properties": [],
+ "textAnimators": []
 }

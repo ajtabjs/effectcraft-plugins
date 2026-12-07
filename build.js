@@ -34,7 +34,20 @@ const effects = {
   'sapphire-gradient': 'src/sapphire-gradient.ts',
   'sapphire-shake': 'src/sapphire-shake.ts',
   'twitch': 'src/twitch.ts',
-  'probe-frame': 'src/probe-frame.ts'
+  'probe-frame': 'src/probe-frame.ts',
+  'sapphire-texture-loops': 'src/sapphire-texture-loops.ts',
+  'sapphire-texture-cells': 'src/sapphire-texture-cells.ts',
+  'sapphire-texture-weave': 'src/sapphire-texture-weave.ts',
+  'sapphire-texture-folded': 'src/sapphire-texture-folded.ts',
+  'sapphire-texture-moire': 'src/sapphire-texture-moire.ts',
+  'sapphire-texture-plasma': 'src/sapphire-texture-plasma.ts',
+  'sapphire-texture-flux': 'src/sapphire-texture-flux.ts',
+  'sapphire-texture-micro': 'src/sapphire-texture-micro.ts',
+  'sapphire-mathops': 'src/sapphire-mathops.ts',
+  'sapphire-filmdamage': 'src/sapphire-filmdamage.ts',
+  'sapphire-rays': 'src/sapphire-rays.ts',
+  'sapphire-warpchroma': 'src/sapphire-warpchroma.ts',
+  'sapphire-distortchroma': 'src/sapphire-distortchroma.ts'
 };
 
 const wanted = process.argv.slice(2);

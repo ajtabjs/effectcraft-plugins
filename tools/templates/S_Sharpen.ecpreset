@@ -1,356 +1,356 @@
 {
-  "effectcraftAnimationPreset": 4,
-  "effects": [
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
     {
-      "children": [
-        {
-          "hold_only": false,
-          "match": "sharpen_amp",
-          "name": "Sharpen Amp",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 6.0,
-            "min": -2.0,
-            "slider_max": 3.0,
-            "slider_min": -2.0
-          },
-          "uid": 920,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "edge_threshold",
-          "name": "Edge Threshold",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 3,
-            "kind": "Slider",
-            "max": 1.0,
-            "min": 0.0,
-            "slider_max": 1.0,
-            "slider_min": 0.0
-          },
-          "uid": 921,
-          "value": {
-            "t": "Scalar",
-            "v": 0.15
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "small_detail_size",
-          "name": "Small Detail Size",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 4,
-            "kind": "Slider",
-            "max": 0.5,
-            "min": 0.0,
-            "slider_max": 0.1,
-            "slider_min": 0.0
-          },
-          "uid": 922,
-          "value": {
-            "t": "Scalar",
-            "v": 0.01
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "scale_tiny",
-          "name": "Scale Tiny Details",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 8.0,
-            "min": 0.0,
-            "slider_max": 4.0,
-            "slider_min": 0.0
-          },
-          "uid": 923,
-          "value": {
-            "t": "Scalar",
-            "v": 3.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "scale_small",
-          "name": "Scale Small Details",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 8.0,
-            "min": 0.0,
-            "slider_max": 4.0,
-            "slider_min": 0.0
-          },
-          "uid": 924,
-          "value": {
-            "t": "Scalar",
-            "v": 1.5
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "scale_medium",
-          "name": "Scale Medium Details",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 8.0,
-            "min": 0.0,
-            "slider_max": 4.0,
-            "slider_min": 0.0
-          },
-          "uid": 925,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "scale_large",
-          "name": "Scale Large Details",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 8.0,
-            "min": 0.0,
-            "slider_max": 4.0,
-            "slider_min": 0.0
-          },
-          "uid": 926,
-          "value": {
-            "t": "Scalar",
-            "v": 2.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "sharpen_width",
-          "name": "Sharpen Width",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 3,
-            "kind": "Slider",
-            "max": 1.0,
-            "min": 0.0,
-            "slider_max": 0.4,
-            "slider_min": 0.0
-          },
-          "uid": 927,
-          "value": {
-            "t": "Scalar",
-            "v": 0.112
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "sharpen_luma",
-          "name": "Sharpen Luma",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.0,
-            "slider_max": 2.0,
-            "slider_min": 0.0
-          },
-          "uid": 928,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "sharpen_chroma",
-          "name": "Sharpen Chroma",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.0,
-            "slider_max": 2.0,
-            "slider_min": 0.0
-          },
-          "uid": 929,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "sharpen_r",
-          "name": "Sharpen Red",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": -2.0,
-            "slider_max": 2.0,
-            "slider_min": -2.0
-          },
-          "uid": 930,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "sharpen_g",
-          "name": "Sharpen Green",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": -2.0,
-            "slider_max": 2.0,
-            "slider_min": -2.0
-          },
-          "uid": 931,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "sharpen_b",
-          "name": "Sharpen Blue",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": -2.0,
-            "slider_max": 2.0,
-            "slider_min": -2.0
-          },
-          "uid": 932,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "opacity",
-          "name": "Opacity",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "All Opaque",
-              "Normal",
-              "As Premult"
-            ]
-          },
-          "uid": 933,
-          "value": {
-            "t": "Enum",
-            "v": 1
-          }
-        }
-      ],
-      "enabled": true,
-      "kind": {
-        "effect": "org.effectcraft.reimpl.sapphire-sharpen",
-        "kind": "Effect"
-      },
-      "match": "org.effectcraft.reimpl.sapphire-sharpen",
-      "name": "S_Sharpen",
-      "uid": 919
+     "hold_only": false,
+     "match": "sharpen_amp",
+     "name": "Sharpen Amp",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -2.0,
+      "max": 6.0,
+      "decimals": 2,
+      "slider_min": -2.0,
+      "slider_max": 3.0
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "edge_threshold",
+     "name": "Edge Threshold",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 3,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 901,
+     "value": {
+      "t": "Scalar",
+      "v": 0.15
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "small_detail_size",
+     "name": "Small Detail Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 0.5,
+      "decimals": 4,
+      "slider_min": 0.0,
+      "slider_max": 0.1
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 0.01
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "scale_tiny",
+     "name": "Scale Tiny Details",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 8.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 4.0
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 3.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "scale_small",
+     "name": "Scale Small Details",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 8.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 4.0
+     },
+     "uid": 904,
+     "value": {
+      "t": "Scalar",
+      "v": 1.5
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "scale_medium",
+     "name": "Scale Medium Details",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 8.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 4.0
+     },
+     "uid": 905,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "scale_large",
+     "name": "Scale Large Details",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 8.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 4.0
+     },
+     "uid": 906,
+     "value": {
+      "t": "Scalar",
+      "v": 2.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sharpen_width",
+     "name": "Sharpen Width",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 3,
+      "slider_min": 0.0,
+      "slider_max": 0.4
+     },
+     "uid": 907,
+     "value": {
+      "t": "Scalar",
+      "v": 0.112
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sharpen_luma",
+     "name": "Sharpen Luma",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 908,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sharpen_chroma",
+     "name": "Sharpen Chroma",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 909,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sharpen_r",
+     "name": "Sharpen Red",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -2.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": -2.0,
+      "slider_max": 2.0
+     },
+     "uid": 910,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sharpen_g",
+     "name": "Sharpen Green",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -2.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": -2.0,
+      "slider_max": 2.0
+     },
+     "uid": 911,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sharpen_b",
+     "name": "Sharpen Blue",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -2.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": -2.0,
+      "slider_max": 2.0
+     },
+     "uid": 912,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "opacity",
+     "name": "Opacity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "All Opaque",
+       "Normal",
+       "As Premult"
+      ]
+     },
+     "uid": 913,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
     }
-  ],
-  "name": "S_Sharpen",
-  "properties": [],
-  "textAnimators": []
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.sapphire-sharpen",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.sapphire-sharpen",
+   "name": "S_Sharpen",
+   "uid": 1
+  }
+ ],
+ "name": "S_Sharpen",
+ "properties": [],
+ "textAnimators": []
 }

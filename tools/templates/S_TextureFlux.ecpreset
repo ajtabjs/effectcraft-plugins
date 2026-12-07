@@ -1,0 +1,114 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "frequency_rel_x",
+     "name": "Frequency Rel X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.01,
+      "max": 40.0,
+      "decimals": 3,
+      "slider_min": 0.01,
+      "slider_max": 10.0
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 2.64
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "seed",
+     "name": "Seed",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 100.0,
+      "decimals": 4,
+      "slider_min": 0.0,
+      "slider_max": 10.0
+     },
+     "uid": 901,
+     "value": {
+      "t": "Scalar",
+      "v": 2.6
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shift_xy",
+     "name": "Shift XY",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 902,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.2667,
+       0.3333
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color0",
+     "name": "Color0",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 903,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       0.2,
+       0.445,
+       1.0
+      ]
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.sapphire-texture-flux",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.sapphire-texture-flux",
+   "name": "S_TextureFlux",
+   "uid": 1
+  }
+ ],
+ "name": "S_TextureFlux",
+ "properties": [],
+ "textAnimators": []
+}

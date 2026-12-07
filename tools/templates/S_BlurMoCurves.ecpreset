@@ -1,463 +1,463 @@
 {
-  "effectcraftAnimationPreset": 4,
-  "effects": [
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
     {
-      "children": [
-        {
-          "hold_only": false,
-          "match": "center",
-          "name": "Center",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": true,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Point"
-          },
-          "uid": 920,
-          "value": {
-            "t": "Vec2",
-            "v": [
-              160.0,
-              120.0
-            ]
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "mode",
-          "name": "Mode",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "Transform and Blur",
-              "Blur Only"
-            ]
-          },
-          "uid": 921,
-          "value": {
-            "t": "Enum",
-            "v": 0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "z_dist",
-          "name": "Z Dist",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 10.0,
-            "min": 0.001,
-            "slider_max": 4.0,
-            "slider_min": 0.001
-          },
-          "uid": 922,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "rotate",
-          "name": "Rotate",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Angle"
-          },
-          "uid": 923,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "shift_x",
-          "name": "Shift X",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 1,
-            "kind": "Slider",
-            "max": 4000.0,
-            "min": -4000.0,
-            "slider_max": 600.0,
-            "slider_min": -4000.0
-          },
-          "uid": 924,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "shift_y",
-          "name": "Shift Y",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 1,
-            "kind": "Slider",
-            "max": 4000.0,
-            "min": -4000.0,
-            "slider_max": 600.0,
-            "slider_min": -4000.0
-          },
-          "uid": 925,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "shutter_duration",
-          "name": "Shutter Duration",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.0,
-            "slider_max": 2.0,
-            "slider_min": 0.0
-          },
-          "uid": 926,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "shutter_shift",
-          "name": "Shutter Shift",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 2.0,
-            "min": -2.0,
-            "slider_max": 2.0,
-            "slider_min": -2.0
-          },
-          "uid": 927,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "exposure_bias",
-          "name": "Exposure Bias",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 1.0,
-            "min": 0.0,
-            "slider_max": 1.0,
-            "slider_min": 0.0
-          },
-          "uid": 928,
-          "value": {
-            "t": "Scalar",
-            "v": 0.5
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "brightness",
-          "name": "Brightness",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 4.0,
-            "min": 0.0,
-            "slider_max": 2.0,
-            "slider_min": 0.0
-          },
-          "uid": 929,
-          "value": {
-            "t": "Scalar",
-            "v": 1.0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "wrap_x",
-          "name": "Wrap X",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "No",
-              "Tile",
-              "Reflect"
-            ]
-          },
-          "uid": 930,
-          "value": {
-            "t": "Enum",
-            "v": 2
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "wrap_y",
-          "name": "Wrap Y",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "No",
-              "Tile",
-              "Reflect"
-            ]
-          },
-          "uid": 931,
-          "value": {
-            "t": "Enum",
-            "v": 2
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "blur_res",
-          "name": "Blur Res",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "Full",
-              "Half",
-              "Quarter"
-            ]
-          },
-          "uid": 932,
-          "value": {
-            "t": "Enum",
-            "v": 0
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "subpixel",
-          "name": "Subpixel",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Checkbox"
-          },
-          "uid": 933,
-          "value": {
-            "t": "Bool",
-            "v": true
-          }
-        },
-        {
-          "hold_only": true,
-          "match": "opacity",
-          "name": "Opacity",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "kind": "Popup",
-            "options": [
-              "All Opaque",
-              "Normal",
-              "As Premult"
-            ]
-          },
-          "uid": 934,
-          "value": {
-            "t": "Enum",
-            "v": 1
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "zoom_speed",
-          "name": "Z Dist Speed",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 50.0,
-            "min": -50.0,
-            "slider_max": 20.0,
-            "slider_min": -50.0
-          },
-          "uid": 935,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "rotate_speed",
-          "name": "Rotate Speed",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 180.0,
-            "min": -180.0,
-            "slider_max": 60.0,
-            "slider_min": -180.0
-          },
-          "uid": 936,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "shift_speed_x",
-          "name": "Shift Speed X",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 1000.0,
-            "min": -1000.0,
-            "slider_max": 300.0,
-            "slider_min": -1000.0
-          },
-          "uid": 937,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        },
-        {
-          "hold_only": false,
-          "match": "shift_speed_y",
-          "name": "Shift Speed Y",
-          "node": "Prop",
-          "shown_dims": 0,
-          "spatial": false,
-          "static_only": false,
-          "three_d_only": false,
-          "two_d_only": false,
-          "ui": {
-            "decimals": 2,
-            "kind": "Slider",
-            "max": 1000.0,
-            "min": -1000.0,
-            "slider_max": 300.0,
-            "slider_min": -1000.0
-          },
-          "uid": 938,
-          "value": {
-            "t": "Scalar",
-            "v": 0.0
-          }
-        }
-      ],
-      "enabled": true,
-      "kind": {
-        "effect": "org.effectcraft.reimpl.sapphire-blur-mo-curves",
-        "kind": "Effect"
-      },
-      "match": "org.effectcraft.reimpl.sapphire-blur-mo-curves",
-      "name": "S_BlurMoCurves",
-      "uid": 919
+     "hold_only": false,
+     "match": "center",
+     "name": "Center",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 900,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.5,
+       0.5
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "mode",
+     "name": "Mode",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Transform and Blur",
+       "Blur Only"
+      ]
+     },
+     "uid": 901,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "z_dist",
+     "name": "Z Dist",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.001,
+      "max": 10.0,
+      "decimals": 2,
+      "slider_min": 0.001,
+      "slider_max": 4.0
+     },
+     "uid": 902,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rotate",
+     "name": "Rotate",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 903,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shift_x",
+     "name": "Shift X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -4000.0,
+      "max": 4000.0,
+      "decimals": 1,
+      "slider_min": -4000.0,
+      "slider_max": 600.0
+     },
+     "uid": 904,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shift_y",
+     "name": "Shift Y",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -4000.0,
+      "max": 4000.0,
+      "decimals": 1,
+      "slider_min": -4000.0,
+      "slider_max": 600.0
+     },
+     "uid": 905,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shutter_duration",
+     "name": "Shutter Duration",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 906,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shutter_shift",
+     "name": "Shutter Shift",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -2.0,
+      "max": 2.0,
+      "decimals": 2,
+      "slider_min": -2.0,
+      "slider_max": 2.0
+     },
+     "uid": 907,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "exposure_bias",
+     "name": "Exposure Bias",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 908,
+     "value": {
+      "t": "Scalar",
+      "v": 0.5
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "brightness",
+     "name": "Brightness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 4.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 2.0
+     },
+     "uid": 909,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "wrap_x",
+     "name": "Wrap X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "No",
+       "Tile",
+       "Reflect"
+      ]
+     },
+     "uid": 910,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "wrap_y",
+     "name": "Wrap Y",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "No",
+       "Tile",
+       "Reflect"
+      ]
+     },
+     "uid": 911,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "blur_res",
+     "name": "Blur Res",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Full",
+       "Half",
+       "Quarter"
+      ]
+     },
+     "uid": 912,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "subpixel",
+     "name": "Subpixel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 913,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "opacity",
+     "name": "Opacity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "All Opaque",
+       "Normal",
+       "As Premult"
+      ]
+     },
+     "uid": 914,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "zoom_speed",
+     "name": "Z Dist Speed",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -50.0,
+      "max": 50.0,
+      "decimals": 2,
+      "slider_min": -50.0,
+      "slider_max": 20.0
+     },
+     "uid": 915,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rotate_speed",
+     "name": "Rotate Speed",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -180.0,
+      "max": 180.0,
+      "decimals": 2,
+      "slider_min": -180.0,
+      "slider_max": 60.0
+     },
+     "uid": 916,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shift_speed_x",
+     "name": "Shift Speed X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -1000.0,
+      "max": 1000.0,
+      "decimals": 2,
+      "slider_min": -1000.0,
+      "slider_max": 300.0
+     },
+     "uid": 917,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shift_speed_y",
+     "name": "Shift Speed Y",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": -1000.0,
+      "max": 1000.0,
+      "decimals": 2,
+      "slider_min": -1000.0,
+      "slider_max": 300.0
+     },
+     "uid": 918,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
     }
-  ],
-  "name": "S_BlurMoCurves",
-  "properties": [],
-  "textAnimators": []
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.reimpl.sapphire-blur-mo-curves",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.reimpl.sapphire-blur-mo-curves",
+   "name": "S_BlurMoCurves",
+   "uid": 1
+  }
+ ],
+ "name": "S_BlurMoCurves",
+ "properties": [],
+ "textAnimators": []
 }

@@ -1,0 +1,44 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "x",
+     "name": "X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Slider",
+      "min": 0.0,
+      "max": 1.0,
+      "decimals": 2,
+      "slider_min": 0.0,
+      "slider_max": 1.0
+     },
+     "uid": 900,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "org.effectcraft.probe.frame",
+    "kind": "Effect"
+   },
+   "match": "org.effectcraft.probe.frame",
+   "name": "Probe Frame",
+   "uid": 1
+  }
+ ],
+ "name": "Probe_Frame",
+ "properties": [],
+ "textAnimators": []
+}
