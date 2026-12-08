@@ -1,0 +1,149 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "frameLayout",
+     "name": "Frame Layout",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Monoscopic",
+       "Stereo - Over/Under",
+       "Stereo - Side by Side"
+      ]
+     },
+     "uid": 1115,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "scale",
+     "name": "Scale (Degrees)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 179.0,
+      "min": 1.0,
+      "slider_max": 179.0,
+      "slider_min": 1.0
+     },
+     "uid": 1116,
+     "value": {
+      "t": "Scalar",
+      "v": 90.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "feather",
+     "name": "Feather",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1117,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "tilt",
+     "name": "Tilt (X Axis)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1118,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "pan",
+     "name": "Pan (Y Axis)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1119,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "roll",
+     "name": "Roll (Z Axis)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1120,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.vr.planetosphere",
+    "kind": "Effect"
+   },
+   "match": "ec.vr.planetosphere",
+   "name": "VR Plane to Sphere",
+   "uid": 1114
+  }
+ ],
+ "name": "VR_Plane_to_Sphere",
+ "properties": [],
+ "textAnimators": []
+}

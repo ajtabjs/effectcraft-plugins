@@ -1,0 +1,185 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "pointA",
+     "name": "Point A",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1150,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       100.0,
+       75.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "pointB",
+     "name": "Point B",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1151,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       300.0,
+       225.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "removalStyle",
+     "name": "Removal Style",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Fade",
+       "Frame Offset",
+       "Displace",
+       "Displace Horizontal"
+      ]
+     },
+     "uid": 1152,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "thickness",
+     "name": "Thickness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 30.0,
+      "slider_min": 0.0
+     },
+     "uid": 1153,
+     "value": {
+      "t": "Scalar",
+      "v": 5.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "slope",
+     "name": "Slope",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1154,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mirrorBlend",
+     "name": "Mirror Blend",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1155,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "frameOffset",
+     "name": "Frame Offset",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": -100.0,
+      "slider_max": 10.0,
+      "slider_min": -10.0
+     },
+     "uid": 1156,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.key.ccsimplewireremoval",
+    "kind": "Effect"
+   },
+   "match": "ec.key.ccsimplewireremoval",
+   "name": "Line Removal",
+   "uid": 1149
+  }
+ ],
+ "name": "Line_Removal",
+ "properties": [],
+ "textAnimators": []
+}

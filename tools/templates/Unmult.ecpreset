@@ -1,0 +1,153 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "backgroundColor",
+     "name": "Background Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Black",
+       "White"
+      ]
+     },
+     "uid": 1109,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blackLevel",
+     "name": "Black Level",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1110,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "whiteLevel",
+     "name": "White Level",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1111,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "softness",
+     "name": "Softness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1112,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "removeColorMatting",
+     "name": "Remove Color Matting",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1113,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "clipHdrResults",
+     "name": "Clip HDR Results",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1114,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.key.unmult",
+    "kind": "Effect"
+   },
+   "match": "ec.key.unmult",
+   "name": "Unmult",
+   "uid": 1108
+  }
+ ],
+ "name": "Unmult",
+ "properties": [],
+ "textAnimators": []
+}

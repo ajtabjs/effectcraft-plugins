@@ -1,0 +1,592 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "leftEyebrowInner",
+     "name": "Left Eyebrow Inner",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 989,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       184.0,
+       117.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftEyebrowMiddle",
+     "name": "Left Eyebrow Middle",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 990,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       168.0,
+       112.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftEyebrowOuter",
+     "name": "Left Eyebrow Outer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 991,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       152.0,
+       117.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightEyebrowInner",
+     "name": "Right Eyebrow Inner",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 992,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       216.0,
+       117.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightEyebrowMiddle",
+     "name": "Right Eyebrow Middle",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 993,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       231.99999999999997,
+       112.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightEyebrowOuter",
+     "name": "Right Eyebrow Outer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 994,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       248.0,
+       117.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftEyeInner",
+     "name": "Left Eye Inner",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 995,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       183.0,
+       133.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftEyeOuter",
+     "name": "Left Eye Outer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 996,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       155.0,
+       133.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftEyeTop",
+     "name": "Left Eye Top",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 997,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       169.0,
+       128.1
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftEyeBottom",
+     "name": "Left Eye Bottom",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 998,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       169.0,
+       138.9
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftPupil",
+     "name": "Left Pupil",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 999,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       169.0,
+       133.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightEyeInner",
+     "name": "Right Eye Inner",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1000,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       217.0,
+       133.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightEyeOuter",
+     "name": "Right Eye Outer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1001,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       245.00000000000003,
+       133.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightEyeTop",
+     "name": "Right Eye Top",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1002,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       231.0,
+       128.1
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightEyeBottom",
+     "name": "Right Eye Bottom",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1003,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       231.0,
+       138.9
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightPupil",
+     "name": "Right Pupil",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1004,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       231.0,
+       133.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "noseTip",
+     "name": "Nose Tip",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1005,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       160.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftNostril",
+     "name": "Left Nostril",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1006,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       192.0,
+       165.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightNostril",
+     "name": "Right Nostril",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1007,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       208.0,
+       165.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mouthLeft",
+     "name": "Mouth Left",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1008,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       176.0,
+       187.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mouthRight",
+     "name": "Mouth Right",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1009,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       224.00000000000003,
+       187.5
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mouthTop",
+     "name": "Mouth Top",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1010,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       182.625
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mouthBottom",
+     "name": "Mouth Bottom",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1011,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       192.375
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "chin",
+     "name": "Chin",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1012,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       225.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftJaw",
+     "name": "Left Jaw",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1013,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       138.60000000000002,
+       193.04999999999998
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightJaw",
+     "name": "Right Jaw",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1014,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       261.4,
+       193.04999999999998
+      ]
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.utility.facetrackpoints",
+    "kind": "Effect"
+   },
+   "match": "ec.utility.facetrackpoints",
+   "name": "Face Track Points",
+   "uid": 988
+  }
+ ],
+ "name": "Face_Track_Points",
+ "properties": [],
+ "textAnimators": []
+}

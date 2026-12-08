@@ -1,0 +1,423 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "audioLayer",
+     "name": "Audio Layer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Layer"
+     },
+     "uid": 998,
+     "value": {
+      "t": "Layer",
+      "v": null
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "audioLayerSource",
+     "name": "Audio Layer Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 999,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "startPoint",
+     "name": "Start Point",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1000,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       40.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "endPoint",
+     "name": "End Point",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1001,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       360.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "path",
+     "name": "Path",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Mask"
+     },
+     "uid": 1002,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "usePolarPath",
+     "name": "Use Polar Path",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1003,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "displayedSamples",
+     "name": "Displayed Samples",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 4096.0,
+      "min": 2.0,
+      "slider_max": 1000.0,
+      "slider_min": 2.0
+     },
+     "uid": 1004,
+     "value": {
+      "t": "Scalar",
+      "v": 200.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "maximumHeight",
+     "name": "Maximum Height",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 10000.0,
+      "min": 0.0,
+      "slider_max": 500.0,
+      "slider_min": 0.0
+     },
+     "uid": 1005,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "audioDuration",
+     "name": "Audio Duration (milliseconds)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 30000.0,
+      "min": 1.0,
+      "slider_max": 1000.0,
+      "slider_min": 1.0
+     },
+     "uid": 1006,
+     "value": {
+      "t": "Scalar",
+      "v": 200.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "audioOffset",
+     "name": "Audio Offset (milliseconds)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 30000.0,
+      "min": -30000.0,
+      "slider_max": 1000.0,
+      "slider_min": -1000.0
+     },
+     "uid": 1007,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "thickness",
+     "name": "Thickness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 50.0,
+      "slider_min": 0.0
+     },
+     "uid": 1008,
+     "value": {
+      "t": "Scalar",
+      "v": 2.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "softness",
+     "name": "Softness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1009,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "randomSeed",
+     "name": "Random Seed (Analog)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 10000.0,
+      "min": 1.0,
+      "slider_max": 100.0,
+      "slider_min": 1.0
+     },
+     "uid": 1010,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "insideColor",
+     "name": "Inside Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1011,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "outsideColor",
+     "name": "Outside Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1012,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.2,
+       0.4,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "waveformOptions",
+     "name": "Waveform Options",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Mono",
+       "Left",
+       "Right"
+      ]
+     },
+     "uid": 1013,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "displayOptions",
+     "name": "Display Options",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Digital",
+       "Analog lines",
+       "Analog dots"
+      ]
+     },
+     "uid": 1014,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "compositeOnOriginal",
+     "name": "Composite On Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1015,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.generate.audiowaveform",
+    "kind": "Effect"
+   },
+   "match": "ec.generate.audiowaveform",
+   "name": "Audio Waveform",
+   "uid": 997
+  }
+ ],
+ "name": "Audio_Waveform",
+ "properties": [],
+ "textAnimators": []
+}

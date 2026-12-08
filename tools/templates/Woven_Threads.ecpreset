@@ -1,0 +1,205 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "width",
+     "name": "Width",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 1.0,
+      "slider_max": 200.0,
+      "slider_min": 1.0
+     },
+     "uid": 1046,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "height",
+     "name": "Height",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 1.0,
+      "slider_max": 200.0,
+      "slider_min": 1.0
+     },
+     "uid": 1047,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "overlaps",
+     "name": "Overlaps",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 20.0,
+      "min": 1.0,
+      "slider_max": 10.0,
+      "slider_min": 1.0
+     },
+     "uid": 1048,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "direction",
+     "name": "Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1049,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "center",
+     "name": "Center",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1050,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "coverage",
+     "name": "Coverage",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1051,
+     "value": {
+      "t": "Scalar",
+      "v": 80.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shadowing",
+     "name": "Shadowing",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1052,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "texture",
+     "name": "Texture",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1053,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.generate.ccthreads",
+    "kind": "Effect"
+   },
+   "match": "ec.generate.ccthreads",
+   "name": "Woven Threads",
+   "uid": 1045
+  }
+ ],
+ "name": "Woven_Threads",
+ "properties": [],
+ "textAnimators": []
+}

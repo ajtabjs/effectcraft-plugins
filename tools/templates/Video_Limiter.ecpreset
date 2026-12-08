@@ -1,0 +1,139 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "clipLevel",
+     "name": "Clip Level",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "90%",
+       "95%",
+       "100%",
+       "105%",
+       "109%"
+      ]
+     },
+     "uid": 1108,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "clipMethod",
+     "name": "Clip Method",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Luma",
+       "Chroma",
+       "Smart Limit"
+      ]
+     },
+     "uid": 1109,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "compressionBeforeClipping",
+     "name": "Compression before Clipping",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "3%",
+       "5%",
+       "10%",
+       "20%"
+      ]
+     },
+     "uid": 1110,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "gamutWarning",
+     "name": "Gamut Warning",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1111,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "gamutWarningColor",
+     "name": "Gamut Warning Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1112,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.color.videolimiter",
+    "kind": "Effect"
+   },
+   "match": "ec.color.videolimiter",
+   "name": "Video Limiter",
+   "uid": 1107
+  }
+ ],
+ "name": "Video_Limiter",
+ "properties": [],
+ "textAnimators": []
+}

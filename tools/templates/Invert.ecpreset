@@ -1,0 +1,78 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "channel",
+     "name": "Channel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "RGB",
+       "Red",
+       "Green",
+       "Blue",
+       "HLS",
+       "Hue",
+       "Lightness",
+       "Saturation",
+       "YIQ",
+       "Luminance",
+       "In Phase Chrominance",
+       "Quadrature Chrominance",
+       "Alpha"
+      ]
+     },
+     "uid": 971,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blend",
+     "name": "Blend With Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 972,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.channel.invert",
+    "kind": "Effect"
+   },
+   "match": "ec.channel.invert",
+   "name": "Invert",
+   "uid": 970
+  }
+ ],
+ "name": "Invert",
+ "properties": [],
+ "textAnimators": []
+}

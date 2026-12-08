@@ -1,0 +1,87 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "depth",
+     "name": "Depth",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 1000000.0,
+      "min": -1000000.0,
+      "slider_max": 10000.0,
+      "slider_min": -10000.0
+     },
+     "uid": 935,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "feather",
+     "name": "Feather",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 1000000.0,
+      "min": 0.0,
+      "slider_max": 1000.0,
+      "slider_min": 0.0
+     },
+     "uid": 936,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "invert",
+     "name": "Invert",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 937,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.3d.depthmatte",
+    "kind": "Effect"
+   },
+   "match": "ec.3d.depthmatte",
+   "name": "Depth Matte",
+   "uid": 934
+  }
+ ],
+ "name": "Depth_Matte",
+ "properties": [],
+ "textAnimators": []
+}

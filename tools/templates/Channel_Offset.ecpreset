@@ -1,0 +1,101 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "redPhase",
+     "name": "Red Phase",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1012,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "greenPhase",
+     "name": "Green Phase",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1013,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "bluePhase",
+     "name": "Blue Phase",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1014,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "overflow",
+     "name": "Overflow",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Wrap",
+       "Solarize",
+       "Polarize"
+      ]
+     },
+     "uid": 1015,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.color.cccoloroffset",
+    "kind": "Effect"
+   },
+   "match": "ec.color.cccoloroffset",
+   "name": "Channel Offset",
+   "uid": 1011
+  }
+ ],
+ "name": "Channel_Offset",
+ "properties": [],
+ "textAnimators": []
+}

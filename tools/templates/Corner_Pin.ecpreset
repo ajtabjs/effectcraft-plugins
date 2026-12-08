@@ -1,0 +1,108 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "ul",
+     "name": "Upper Left",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 995,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "ur",
+     "name": "Upper Right",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 996,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       400.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "ll",
+     "name": "Lower Left",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 997,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.0,
+       300.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "lr",
+     "name": "Lower Right",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 998,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       400.0,
+       300.0
+      ]
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.distort.cornerpin",
+    "kind": "Effect"
+   },
+   "match": "ec.distort.cornerpin",
+   "name": "Corner Pin",
+   "uid": 994
+  }
+ ],
+ "name": "Corner_Pin",
+ "properties": [],
+ "textAnimators": []
+}

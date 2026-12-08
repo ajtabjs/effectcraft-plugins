@@ -1,0 +1,366 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "type",
+       "name": "Type",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Number",
+         "Number [Leading Zeros]",
+         "Timecode [30]",
+         "Timecode [25]",
+         "Timecode [24]",
+         "Time",
+         "Numerical Date",
+         "Short Date",
+         "Long Date",
+         "Hexadecimal"
+        ]
+       },
+       "uid": 1005,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "randomValues",
+       "name": "Random Values",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Checkbox"
+       },
+       "uid": 1007,
+       "value": {
+        "t": "Bool",
+        "v": false
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "value",
+       "name": "Value/Offset/Random Max",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 30000.0,
+        "min": -30000.0,
+        "slider_max": 1000.0,
+        "slider_min": -1000.0
+       },
+       "uid": 1008,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "decimalPlaces",
+       "name": "Decimal Places",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 0,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 10.0,
+        "slider_min": 0.0
+       },
+       "uid": 1009,
+       "value": {
+        "t": "Scalar",
+        "v": 2.0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "currentTimeDate",
+       "name": "Current Time/Date",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Checkbox"
+       },
+       "uid": 1010,
+       "value": {
+        "t": "Bool",
+        "v": false
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "format",
+     "name": "Format",
+     "node": "Group",
+     "uid": 1006
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "position",
+       "name": "Position",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": true,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Point"
+       },
+       "uid": 1011,
+       "value": {
+        "t": "Vec2",
+        "v": [
+         200.0,
+         150.0
+        ]
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "displayOptions",
+       "name": "Display Options",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Fill Only",
+         "Stroke Only",
+         "Fill Over Stroke",
+         "Stroke Over Fill"
+        ]
+       },
+       "uid": 1013,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "fillColor",
+       "name": "Fill Color",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Color"
+       },
+       "uid": 1014,
+       "value": {
+        "t": "Color",
+        "v": [
+         1.0,
+         0.0,
+         0.0,
+         1.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "strokeColor",
+       "name": "Stroke Color",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Color"
+       },
+       "uid": 1015,
+       "value": {
+        "t": "Color",
+        "v": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "strokeWidth",
+       "name": "Stroke Width",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 50.0,
+        "min": 0.0,
+        "slider_max": 50.0,
+        "slider_min": 0.0
+       },
+       "uid": 1016,
+       "value": {
+        "t": "Scalar",
+        "v": 2.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "fillAndStroke",
+     "name": "Fill and Stroke",
+     "node": "Group",
+     "uid": 1012
+    },
+    {
+     "hold_only": false,
+     "match": "size",
+     "name": "Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 512.0,
+      "min": 0.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 1017,
+     "value": {
+      "t": "Scalar",
+      "v": 36.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "tracking",
+     "name": "Tracking",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": -100.0,
+      "slider_max": 50.0,
+      "slider_min": -20.0
+     },
+     "uid": 1018,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "proportionalSpacing",
+     "name": "Proportional Spacing",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1019,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "compositeOnOriginal",
+     "name": "Composite On Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1020,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.text.numbers",
+    "kind": "Effect"
+   },
+   "match": "ec.text.numbers",
+   "name": "Numbers",
+   "uid": 1004
+  }
+ ],
+ "name": "Numbers",
+ "properties": [],
+ "textAnimators": []
+}

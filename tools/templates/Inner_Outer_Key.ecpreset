@@ -1,0 +1,2751 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "foreground",
+     "name": "Foreground (Inside)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "Mask 1",
+       "Mask 2",
+       "Mask 3",
+       "Mask 4",
+       "Mask 5",
+       "Mask 6",
+       "Mask 7",
+       "Mask 8",
+       "Mask 9",
+       "Mask 10"
+      ]
+     },
+     "uid": 967,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "foreground1",
+       "name": "Foreground 1",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 968,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "foreground2",
+       "name": "Foreground 2",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 970,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "foreground3",
+       "name": "Foreground 3",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 971,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "foreground4",
+       "name": "Foreground 4",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 972,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "foreground5",
+       "name": "Foreground 5",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 973,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "foreground6",
+       "name": "Foreground 6",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 974,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "foreground7",
+       "name": "Foreground 7",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 975,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "foreground8",
+       "name": "Foreground 8",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 976,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "foreground9",
+       "name": "Foreground 9",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 977,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "foreground10",
+       "name": "Foreground 10",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 978,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "additionalForeground",
+     "name": "Additional Foreground",
+     "node": "Group",
+     "uid": 969
+    },
+    {
+     "hold_only": true,
+     "match": "background",
+     "name": "Background (Outside)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "Mask 1",
+       "Mask 2",
+       "Mask 3",
+       "Mask 4",
+       "Mask 5",
+       "Mask 6",
+       "Mask 7",
+       "Mask 8",
+       "Mask 9",
+       "Mask 10"
+      ]
+     },
+     "uid": 979,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "background1",
+       "name": "Background 1",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 980,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "background2",
+       "name": "Background 2",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 982,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "background3",
+       "name": "Background 3",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 983,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "background4",
+       "name": "Background 4",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 984,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "background5",
+       "name": "Background 5",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 985,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "background6",
+       "name": "Background 6",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 986,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "background7",
+       "name": "Background 7",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 987,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "background8",
+       "name": "Background 8",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 988,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "background9",
+       "name": "Background 9",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 989,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "background10",
+       "name": "Background 10",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "None",
+         "Mask 1",
+         "Mask 2",
+         "Mask 3",
+         "Mask 4",
+         "Mask 5",
+         "Mask 6",
+         "Mask 7",
+         "Mask 8",
+         "Mask 9",
+         "Mask 10"
+        ]
+       },
+       "uid": 990,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "additionalBackground",
+     "name": "Additional Background",
+     "node": "Group",
+     "uid": 981
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 991,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 994,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 995,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground1",
+       "name": "Cleanup Foreground 1",
+       "node": "Group",
+       "uid": 993
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 996,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 998,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 999,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground2",
+       "name": "Cleanup Foreground 2",
+       "node": "Group",
+       "uid": 997
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1000,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1002,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1003,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground3",
+       "name": "Cleanup Foreground 3",
+       "node": "Group",
+       "uid": 1001
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1004,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1006,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1007,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground4",
+       "name": "Cleanup Foreground 4",
+       "node": "Group",
+       "uid": 1005
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1008,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1010,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1011,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground5",
+       "name": "Cleanup Foreground 5",
+       "node": "Group",
+       "uid": 1009
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1012,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1014,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1015,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground6",
+       "name": "Cleanup Foreground 6",
+       "node": "Group",
+       "uid": 1013
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1016,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1018,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1019,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground7",
+       "name": "Cleanup Foreground 7",
+       "node": "Group",
+       "uid": 1017
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1020,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1022,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1023,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground8",
+       "name": "Cleanup Foreground 8",
+       "node": "Group",
+       "uid": 1021
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1024,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1026,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1027,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground9",
+       "name": "Cleanup Foreground 9",
+       "node": "Group",
+       "uid": 1025
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1028,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1030,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1031,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupForeground10",
+       "name": "Cleanup Foreground 10",
+       "node": "Group",
+       "uid": 1029
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "cleanupForeground",
+     "name": "Cleanup Foreground",
+     "node": "Group",
+     "uid": 992
+    },
+    {
+     "children": [
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1032,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1035,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1036,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground1",
+       "name": "Cleanup Background 1",
+       "node": "Group",
+       "uid": 1034
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1037,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1039,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1040,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground2",
+       "name": "Cleanup Background 2",
+       "node": "Group",
+       "uid": 1038
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1041,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1043,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1044,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground3",
+       "name": "Cleanup Background 3",
+       "node": "Group",
+       "uid": 1042
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1045,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1047,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1048,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground4",
+       "name": "Cleanup Background 4",
+       "node": "Group",
+       "uid": 1046
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1049,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1051,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1052,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground5",
+       "name": "Cleanup Background 5",
+       "node": "Group",
+       "uid": 1050
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1053,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1055,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1056,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground6",
+       "name": "Cleanup Background 6",
+       "node": "Group",
+       "uid": 1054
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1057,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1059,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1060,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground7",
+       "name": "Cleanup Background 7",
+       "node": "Group",
+       "uid": 1058
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1061,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1063,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1064,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground8",
+       "name": "Cleanup Background 8",
+       "node": "Group",
+       "uid": 1062
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1065,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1067,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1068,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground9",
+       "name": "Cleanup Background 9",
+       "node": "Group",
+       "uid": 1066
+      },
+      {
+       "children": [
+        {
+         "hold_only": true,
+         "match": "path",
+         "name": "Path",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "kind": "Popup",
+          "options": [
+           "None",
+           "Mask 1",
+           "Mask 2",
+           "Mask 3",
+           "Mask 4",
+           "Mask 5",
+           "Mask 6",
+           "Mask 7",
+           "Mask 8",
+           "Mask 9",
+           "Mask 10"
+          ]
+         },
+         "uid": 1069,
+         "value": {
+          "t": "Enum",
+          "v": 0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushRadius",
+         "name": "Brush Radius",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 1000.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1071,
+         "value": {
+          "t": "Scalar",
+          "v": 10.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "brushPressure",
+         "name": "Brush Pressure",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 1,
+          "kind": "Slider",
+          "max": 100.0,
+          "min": 0.0,
+          "slider_max": 100.0,
+          "slider_min": 0.0
+         },
+         "uid": 1072,
+         "value": {
+          "t": "Scalar",
+          "v": 80.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "cleanupBackground10",
+       "name": "Cleanup Background 10",
+       "node": "Group",
+       "uid": 1070
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "cleanupBackground",
+     "name": "Cleanup Background",
+     "node": "Group",
+     "uid": 1033
+    },
+    {
+     "hold_only": false,
+     "match": "singleMaskHighlightRadius",
+     "name": "Single Mask Highlight Radius",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1073,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "edgeThin",
+     "name": "Edge Thin",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": -10.0,
+      "slider_max": 10.0,
+      "slider_min": -10.0
+     },
+     "uid": 1074,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "edgeFeather",
+     "name": "Edge Feather",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 50.0,
+      "slider_min": 0.0
+     },
+     "uid": 1075,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "edgeThreshold",
+     "name": "Edge Threshold",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1076,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "invertExtraction",
+     "name": "Invert Extraction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1077,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blendWithOriginal",
+     "name": "Blend with Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1078,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.key.innerouter",
+    "kind": "Effect"
+   },
+   "match": "ec.key.innerouter",
+   "name": "Inner/Outer Key",
+   "uid": 966
+  }
+ ],
+ "name": "Inner_Outer_Key",
+ "properties": [],
+ "textAnimators": []
+}

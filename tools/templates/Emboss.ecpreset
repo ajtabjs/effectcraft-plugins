@@ -1,0 +1,111 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "direction",
+     "name": "Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 980,
+     "value": {
+      "t": "Scalar",
+      "v": 45.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "relief",
+     "name": "Relief",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 0.0,
+      "slider_max": 10.0,
+      "slider_min": 0.0
+     },
+     "uid": 981,
+     "value": {
+      "t": "Scalar",
+      "v": 1.5
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "contrast",
+     "name": "Contrast",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 500.0,
+      "min": 0.0,
+      "slider_max": 500.0,
+      "slider_min": 0.0
+     },
+     "uid": 982,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blend",
+     "name": "Blend With Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 983,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.stylize.emboss",
+    "kind": "Effect"
+   },
+   "match": "ec.stylize.emboss",
+   "name": "Emboss",
+   "uid": 979
+  }
+ ],
+ "name": "Emboss",
+ "properties": [],
+ "textAnimators": []
+}

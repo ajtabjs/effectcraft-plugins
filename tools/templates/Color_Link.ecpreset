@@ -1,0 +1,190 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "sourceLayer",
+     "name": "Source Layer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Layer"
+     },
+     "uid": 921,
+     "value": {
+      "t": "Layer",
+      "v": null
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "sourceLayerSource",
+     "name": "Source Layer Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 922,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "sampleSource",
+     "name": "Sample",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Average",
+       "Median",
+       "Brightest",
+       "Darkest",
+       "Max RGB",
+       "Min RGB",
+       "Average Alpha",
+       "Median Alpha",
+       "Max Alpha",
+       "Min Alpha"
+      ]
+     },
+     "uid": 923,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "clip",
+     "name": "Clip",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 924,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "stencilOriginalAlpha",
+     "name": "Stencil Original Alpha",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 925,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "opacity",
+     "name": "Opacity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 926,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "blendingMode",
+     "name": "Blending Mode",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Normal",
+       "Add",
+       "Multiply",
+       "Screen",
+       "Overlay",
+       "Soft Light",
+       "Hard Light",
+       "Darken",
+       "Lighten",
+       "Difference",
+       "Hue",
+       "Color",
+       "Luminosity"
+      ]
+     },
+     "uid": 927,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.color.colorlink",
+    "kind": "Effect"
+   },
+   "match": "ec.color.colorlink",
+   "name": "Color Link",
+   "uid": 920
+  }
+ ],
+ "name": "Color_Link",
+ "properties": [],
+ "textAnimators": []
+}

@@ -1,0 +1,173 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "redThreshold",
+     "name": "Red Threshold",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 972,
+     "value": {
+      "t": "Scalar",
+      "v": 127.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "greenThreshold",
+     "name": "Green Threshold",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 973,
+     "value": {
+      "t": "Scalar",
+      "v": 127.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blueThreshold",
+     "name": "Blue Threshold",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 974,
+     "value": {
+      "t": "Scalar",
+      "v": 127.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "invertRed",
+     "name": "Invert Red Channel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 975,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "invertGreen",
+     "name": "Invert Green Channel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 976,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "invertBlue",
+     "name": "Invert Blue Channel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 977,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blend",
+     "name": "Blend w. Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 978,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.stylize.ccthresholdrgb",
+    "kind": "Effect"
+   },
+   "match": "ec.stylize.ccthresholdrgb",
+   "name": "RGB Threshold",
+   "uid": 971
+  }
+ ],
+ "name": "RGB_Threshold",
+ "properties": [],
+ "textAnimators": []
+}

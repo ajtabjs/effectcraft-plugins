@@ -1,0 +1,63 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "radius",
+     "name": "Radius",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 20.0,
+      "slider_min": 0.0
+     },
+     "uid": 921,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "operateOnAlphaChannel",
+     "name": "Operate On Alpha Channel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 922,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.noise.medianlegacy",
+    "kind": "Effect"
+   },
+   "match": "ec.noise.medianlegacy",
+   "name": "Median (Legacy)",
+   "uid": 920
+  }
+ ],
+ "name": "Median_Legacy",
+ "properties": [],
+ "textAnimators": []
+}

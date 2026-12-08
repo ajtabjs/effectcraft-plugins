@@ -1,0 +1,212 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "fuzziness",
+     "name": "Fuzziness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 943,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "colorSpace",
+     "name": "Color Space",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Lab",
+       "YUV",
+       "RGB"
+      ]
+     },
+     "uid": 944,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "minL",
+     "name": "Min (L, Y, R)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 945,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "maxL",
+     "name": "Max (L, Y, R)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 946,
+     "value": {
+      "t": "Scalar",
+      "v": 255.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "minA",
+     "name": "Min (a, U, G)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 947,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "maxA",
+     "name": "Max (a, U, G)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 948,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "minB",
+     "name": "Min (b, V, B)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 949,
+     "value": {
+      "t": "Scalar",
+      "v": 128.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "maxB",
+     "name": "Max (b, V, B)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 950,
+     "value": {
+      "t": "Scalar",
+      "v": 255.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.key.colorrange",
+    "kind": "Effect"
+   },
+   "match": "ec.key.colorrange",
+   "name": "Color Range",
+   "uid": 942
+  }
+ ],
+ "name": "Color_Range",
+ "properties": [],
+ "textAnimators": []
+}

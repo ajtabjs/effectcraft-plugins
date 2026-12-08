@@ -1,0 +1,142 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "expandRight",
+     "name": "Expand Right",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 4000.0,
+      "min": 0.0,
+      "slider_max": 500.0,
+      "slider_min": 0.0
+     },
+     "uid": 961,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "expandLeft",
+     "name": "Expand Left",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 4000.0,
+      "min": 0.0,
+      "slider_max": 500.0,
+      "slider_min": 0.0
+     },
+     "uid": 962,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "expandDown",
+     "name": "Expand Down",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 4000.0,
+      "min": 0.0,
+      "slider_max": 500.0,
+      "slider_min": 0.0
+     },
+     "uid": 963,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "expandUp",
+     "name": "Expand Up",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 4000.0,
+      "min": 0.0,
+      "slider_max": 500.0,
+      "slider_min": 0.0
+     },
+     "uid": 964,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "tiling",
+     "name": "Tiling",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Repeat",
+       "Unfold",
+       "Checker Flip H",
+       "Checker Flip V",
+       "Checker Flip"
+      ]
+     },
+     "uid": 965,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.stylize.ccrepetile",
+    "kind": "Effect"
+   },
+   "match": "ec.stylize.ccrepetile",
+   "name": "Edge Tile Repeat",
+   "uid": 960
+  }
+ ],
+ "name": "Edge_Tile_Repeat",
+ "properties": [],
+ "textAnimators": []
+}

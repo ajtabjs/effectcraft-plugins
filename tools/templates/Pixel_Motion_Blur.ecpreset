@@ -1,0 +1,115 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "shutterControl",
+     "name": "Shutter Control",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Automatic",
+       "Manual"
+      ]
+     },
+     "uid": 1035,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shutterAngle",
+     "name": "Shutter Angle",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 720.0,
+      "min": 0.0,
+      "slider_max": 360.0,
+      "slider_min": 0.0
+     },
+     "uid": 1036,
+     "value": {
+      "t": "Scalar",
+      "v": 180.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shutterSamples",
+     "name": "Shutter Samples",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 64.0,
+      "min": 1.0,
+      "slider_max": 32.0,
+      "slider_min": 1.0
+     },
+     "uid": 1037,
+     "value": {
+      "t": "Scalar",
+      "v": 16.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "vectorDetail",
+     "name": "Vector Detail",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1038,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.time.pixelmotionblur",
+    "kind": "Effect"
+   },
+   "match": "ec.time.pixelmotionblur",
+   "name": "Pixel Motion Blur",
+   "uid": 1034
+  }
+ ],
+ "name": "Pixel_Motion_Blur",
+ "properties": [],
+ "textAnimators": []
+}

@@ -1,0 +1,240 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "completion",
+     "name": "Completion",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 936,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "layerToReveal",
+     "name": "Layer to Reveal",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Layer"
+     },
+     "uid": 937,
+     "value": {
+      "t": "Layer",
+      "v": null
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "layerToRevealSource",
+     "name": "Layer to Reveal Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 938,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "reactorLayer",
+     "name": "Reactor Layer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Layer"
+     },
+     "uid": 939,
+     "value": {
+      "t": "Layer",
+      "v": null
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "reactorLayerSource",
+     "name": "Reactor Layer Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 940,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "reactor",
+     "name": "Reactor",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Brightness",
+       "Contrast Differences",
+       "Local Differences"
+      ]
+     },
+     "uid": 941,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "smoothness",
+     "name": "Smoothness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 200.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 942,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "warpAmount",
+     "name": "Warp Amount",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": -1000.0,
+      "slider_max": 200.0,
+      "slider_min": -200.0
+     },
+     "uid": 943,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "warpDirection",
+     "name": "Warp Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Joint",
+       "Opposing",
+       "Twisting"
+      ]
+     },
+     "uid": 944,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blendSpan",
+     "name": "Blend Span",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 945,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.transition.ccwarpomatic",
+    "kind": "Effect"
+   },
+   "match": "ec.transition.ccwarpomatic",
+   "name": "Warp Dissolve",
+   "uid": 935
+  }
+ ],
+ "name": "Warp_Dissolve",
+ "properties": [],
+ "textAnimators": []
+}

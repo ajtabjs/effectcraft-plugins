@@ -1,0 +1,365 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "tool",
+     "name": "Tool",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Warp",
+       "Turbulence",
+       "Twirl Clockwise",
+       "Twirl Counterclockwise",
+       "Pucker",
+       "Bloat",
+       "Shift Pixels",
+       "Reflection",
+       "Clone",
+       "Reconstruction",
+       "Freeze",
+       "Thaw"
+      ]
+     },
+     "uid": 1010,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "brushSize",
+     "name": "Brush Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 600.0,
+      "min": 1.0,
+      "slider_max": 600.0,
+      "slider_min": 1.0
+     },
+     "uid": 1011,
+     "value": {
+      "t": "Scalar",
+      "v": 64.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "brushPressure",
+     "name": "Brush Pressure",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 1.0,
+      "slider_max": 100.0,
+      "slider_min": 1.0
+     },
+     "uid": 1012,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "freezeAreaMask",
+     "name": "Freeze Area Mask",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Mask"
+     },
+     "uid": 1013,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "turbulentJitter",
+     "name": "Turbulent Jitter",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 1.0,
+      "slider_max": 100.0,
+      "slider_min": 1.0
+     },
+     "uid": 1014,
+     "value": {
+      "t": "Scalar",
+      "v": 70.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "cloneOffset",
+     "name": "Clone Offset",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 1015,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "reconstructionMode",
+     "name": "Reconstruction Mode",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Revert",
+       "Displace",
+       "Amplitwist",
+       "Affine"
+      ]
+     },
+     "uid": 1016,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "viewFreezeAreaMask",
+     "name": "View Freeze Area Mask",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1017,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "viewMesh",
+     "name": "View Mesh",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1018,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "meshSize",
+     "name": "Mesh Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Small",
+       "Medium",
+       "Large"
+      ]
+     },
+     "uid": 1019,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "meshColor",
+     "name": "Mesh Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1020,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.5,
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "distortionMesh",
+     "name": "Distortion Mesh",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 1021,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "distortionMeshOffset",
+     "name": "Distortion Mesh Offset",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1022,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "distortionPercentage",
+     "name": "Distortion Percentage",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 200.0,
+      "min": 0.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 1023,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "distortionDisplayQuality",
+     "name": "Distortion Display Quality",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Draft",
+       "Smooth"
+      ]
+     },
+     "uid": 1024,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.distort.liquify",
+    "kind": "Effect"
+   },
+   "match": "ec.distort.liquify",
+   "name": "Liquify",
+   "uid": 1009
+  }
+ ],
+ "name": "Liquify",
+ "properties": [],
+ "textAnimators": []
+}

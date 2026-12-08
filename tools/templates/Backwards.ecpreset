@@ -1,0 +1,39 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "swapChannels",
+     "name": "Swap Channels",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 976,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.audio.backwards",
+    "kind": "Effect"
+   },
+   "match": "ec.audio.backwards",
+   "name": "Backwards",
+   "uid": 975
+  }
+ ],
+ "name": "Backwards",
+ "properties": [],
+ "textAnimators": []
+}

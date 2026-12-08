@@ -1,0 +1,567 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "birthRate",
+     "name": "Birth Rate",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 20.0,
+      "slider_min": 0.0
+     },
+     "uid": 1048,
+     "value": {
+      "t": "Scalar",
+      "v": 2.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "longevity",
+     "name": "Longevity (sec)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 10.0,
+      "slider_min": 0.0
+     },
+     "uid": 1049,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "position",
+       "name": "Position",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": true,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Point"
+       },
+       "uid": 1050,
+       "value": {
+        "t": "Vec2",
+        "v": [
+         200.0,
+         150.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "radiusX",
+       "name": "Radius X",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 2000.0,
+        "min": 0.0,
+        "slider_max": 200.0,
+        "slider_min": 0.0
+       },
+       "uid": 1052,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "radiusY",
+       "name": "Radius Y",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 2000.0,
+        "min": 0.0,
+        "slider_max": 200.0,
+        "slider_min": 0.0
+       },
+       "uid": 1053,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "producer",
+     "name": "Producer",
+     "node": "Group",
+     "uid": 1051
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "animation",
+       "name": "Animation",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Explosive",
+         "Direction Axis",
+         "Cone Axis",
+         "Viscouse",
+         "Twirly",
+         "Vortex",
+         "Fire",
+         "Jet Sideways",
+         "Fractal Omni",
+         "Fractal Uni"
+        ]
+       },
+       "uid": 1054,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "velocity",
+       "name": "Velocity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 20.0,
+        "min": -20.0,
+        "slider_max": 10.0,
+        "slider_min": 0.0
+       },
+       "uid": 1056,
+       "value": {
+        "t": "Scalar",
+        "v": 2.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "inheritVelocity",
+       "name": "Inherit Velocity %",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": -100.0,
+        "slider_max": 100.0,
+        "slider_min": -100.0
+       },
+       "uid": 1057,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "gravity",
+       "name": "Gravity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 20.0,
+        "min": -20.0,
+        "slider_max": 5.0,
+        "slider_min": -5.0
+       },
+       "uid": 1058,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "resistance",
+       "name": "Resistance",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 20.0,
+        "min": 0.0,
+        "slider_max": 5.0,
+        "slider_min": 0.0
+       },
+       "uid": 1059,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "direction",
+       "name": "Direction",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Angle"
+       },
+       "uid": 1060,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "extra",
+       "name": "Extra",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1061,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "physics",
+     "name": "Physics",
+     "node": "Group",
+     "uid": 1055
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "particleType",
+       "name": "Particle Type",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Line",
+         "Shaded Sphere",
+         "Faded Sphere",
+         "Bubble",
+         "Star",
+         "Motion Polygon",
+         "Tri-Polygon",
+         "Cube",
+         "Textured Square"
+        ]
+       },
+       "uid": 1062,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "birthSize",
+       "name": "Birth Size",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 20.0,
+        "min": 0.0,
+        "slider_max": 5.0,
+        "slider_min": 0.0
+       },
+       "uid": 1064,
+       "value": {
+        "t": "Scalar",
+        "v": 0.5
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "deathSize",
+       "name": "Death Size",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 20.0,
+        "min": 0.0,
+        "slider_max": 5.0,
+        "slider_min": 0.0
+       },
+       "uid": 1065,
+       "value": {
+        "t": "Scalar",
+        "v": 1.5
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "sizeVariation",
+       "name": "Size Variation",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 100.0,
+        "slider_min": 0.0
+       },
+       "uid": 1066,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "maxOpacity",
+       "name": "Max Opacity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 100.0,
+        "slider_min": 0.0
+       },
+       "uid": 1067,
+       "value": {
+        "t": "Scalar",
+        "v": 75.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "birthColor",
+       "name": "Birth Color",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Color"
+       },
+       "uid": 1068,
+       "value": {
+        "t": "Color",
+        "v": [
+         1.0,
+         1.0,
+         0.0,
+         1.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "deathColor",
+       "name": "Death Color",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Color"
+       },
+       "uid": 1069,
+       "value": {
+        "t": "Color",
+        "v": [
+         0.6,
+         0.0,
+         0.0,
+         1.0
+        ]
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "transferMode",
+       "name": "Transfer Mode",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Composite",
+         "Screen",
+         "Add",
+         "Black Matte"
+        ]
+       },
+       "uid": 1070,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "particle",
+     "name": "Particle",
+     "node": "Group",
+     "uid": 1063
+    },
+    {
+     "hold_only": false,
+     "match": "randomSeed",
+     "name": "Random Seed",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 10000.0,
+      "min": 0.0,
+      "slider_max": 1000.0,
+      "slider_min": 0.0
+     },
+     "uid": 1071,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.sim.ccparticlesystems2",
+    "kind": "Effect"
+   },
+   "match": "ec.sim.ccparticlesystems2",
+   "name": "Particle Emitter 2D",
+   "uid": 1047
+  }
+ ],
+ "name": "Particle_Emitter_2D",
+ "properties": [],
+ "textAnimators": []
+}

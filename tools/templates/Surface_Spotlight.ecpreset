@@ -1,0 +1,207 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "from",
+     "name": "From",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1159,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       120.0,
+       60.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "to",
+     "name": "To",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1160,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "height",
+     "name": "Height",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 1161,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "coneAngle",
+     "name": "Cone Angle",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 89.9,
+      "min": 0.1,
+      "slider_max": 89.0,
+      "slider_min": 1.0
+     },
+     "uid": 1162,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "edgeSoftness",
+     "name": "Edge Softness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1163,
+     "value": {
+      "t": "Scalar",
+      "v": 25.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color",
+     "name": "Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1164,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "intensity",
+     "name": "Intensity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 400.0,
+      "min": 0.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 1165,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "render",
+     "name": "Render",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Light",
+       "Light Only"
+      ]
+     },
+     "uid": 1166,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.perspective.ccspotlight",
+    "kind": "Effect"
+   },
+   "match": "ec.perspective.ccspotlight",
+   "name": "Surface Spotlight",
+   "uid": 1158
+  }
+ ],
+ "name": "Surface_Spotlight",
+ "properties": [],
+ "textAnimators": []
+}

@@ -1,0 +1,227 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "config",
+     "name": "Configuration",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Built-in (EffectCraft minimal)",
+       "Custom (.ocio file)"
+      ]
+     },
+     "uid": 1061,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "configFile",
+     "name": "Config File (.ocio)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "filters": [
+       "ocio"
+      ],
+      "kind": "File"
+     },
+     "uid": 1062,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "source",
+     "name": "Input Color Space",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "ACES2065-1",
+       "ACEScg",
+       "ACEScct",
+       "Linear Rec.709 (sRGB)",
+       "sRGB",
+       "Gamma 2.4 Rec.709",
+       "Linear Rec.2020",
+       "Gamma 2.4 Rec.2020",
+       "Linear P3-D65",
+       "Display P3",
+       "CIE-XYZ-D65",
+       "Raw"
+      ]
+     },
+     "uid": 1063,
+     "value": {
+      "t": "Enum",
+      "v": 3
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "sourceName",
+     "name": "Source (config name)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 1064,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "display",
+     "name": "Display Device",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "sRGB",
+       "Rec.1886 Rec.709",
+       "Display P3",
+       "Rec.2100-PQ"
+      ]
+     },
+     "uid": 1065,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "displayName",
+     "name": "Display (config name)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 1066,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "view",
+     "name": "View Transform",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Standard",
+       "Tone Mapped",
+       "Raw"
+      ]
+     },
+     "uid": 1067,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "viewName",
+     "name": "View (config name)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 1068,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "direction",
+     "name": "Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Forward",
+       "Inverse"
+      ]
+     },
+     "uid": 1069,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.color.ociodisplay",
+    "kind": "Effect"
+   },
+   "match": "ec.color.ociodisplay",
+   "name": "OCIO Display Transform",
+   "uid": 1060
+  }
+ ],
+ "name": "OCIO_Display_Transform",
+ "properties": [],
+ "textAnimators": []
+}

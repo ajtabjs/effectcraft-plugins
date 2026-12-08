@@ -1,0 +1,159 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "scatter",
+     "name": "Scatter",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 300.0,
+      "slider_min": 0.0
+     },
+     "uid": 1173,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "speed",
+     "name": "Speed",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": -10.0,
+      "slider_max": 4.0,
+      "slider_min": -4.0
+     },
+     "uid": 1174,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "phase",
+     "name": "Phase",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1175,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "gridSpacing",
+     "name": "Grid Spacing",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 1.0,
+      "slider_max": 20.0,
+      "slider_min": 1.0
+     },
+     "uid": 1176,
+     "value": {
+      "t": "Scalar",
+      "v": 2.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "size",
+     "name": "Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 300.0,
+      "slider_min": 0.0
+     },
+     "uid": 1177,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blendWithOriginal",
+     "name": "Blend w. Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1178,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.sim.ccstarburst",
+    "kind": "Effect"
+   },
+   "match": "ec.sim.ccstarburst",
+   "name": "Starfield",
+   "uid": 1172
+  }
+ ],
+ "name": "Starfield",
+ "properties": [],
+ "textAnimators": []
+}

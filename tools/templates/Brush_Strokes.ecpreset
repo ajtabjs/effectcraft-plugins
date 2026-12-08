@@ -1,0 +1,184 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "strokeAngle",
+     "name": "Stroke Angle",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1352,
+     "value": {
+      "t": "Scalar",
+      "v": 135.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "brushSize",
+     "name": "Brush Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 5.0,
+      "min": 0.0,
+      "slider_max": 5.0,
+      "slider_min": 0.0
+     },
+     "uid": 1353,
+     "value": {
+      "t": "Scalar",
+      "v": 2.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "strokeLength",
+     "name": "Stroke Length",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 40.0,
+      "min": 0.0,
+      "slider_max": 40.0,
+      "slider_min": 0.0
+     },
+     "uid": 1354,
+     "value": {
+      "t": "Scalar",
+      "v": 4.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "strokeDensity",
+     "name": "Stroke Density",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 2.0,
+      "min": 0.0,
+      "slider_max": 2.0,
+      "slider_min": 0.0
+     },
+     "uid": 1355,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "strokeRandomness",
+     "name": "Stroke Randomness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 2.0,
+      "min": 0.0,
+      "slider_max": 2.0,
+      "slider_min": 0.0
+     },
+     "uid": 1356,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "paintSurface",
+     "name": "Paint Surface",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Paint On Original Image",
+       "Paint On Transparent",
+       "Paint On White",
+       "Paint On Black"
+      ]
+     },
+     "uid": 1357,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blendWithOriginal",
+     "name": "Blend With Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1358,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.stylize.brushstrokes",
+    "kind": "Effect"
+   },
+   "match": "ec.stylize.brushstrokes",
+   "name": "Brush Strokes",
+   "uid": 1351
+  }
+ ],
+ "name": "Brush_Strokes",
+ "properties": [],
+ "textAnimators": []
+}

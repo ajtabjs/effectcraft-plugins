@@ -1,0 +1,125 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "displacementMapLayer",
+     "name": "Time Displacement Layer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Layer"
+     },
+     "uid": 1040,
+     "value": {
+      "t": "Layer",
+      "v": null
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "displacementMapLayerSource",
+     "name": "Time Displacement Layer Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 1041,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "maxDisplacementTime",
+     "name": "Max Displacement Time (sec)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 30.0,
+      "min": -30.0,
+      "slider_max": 5.0,
+      "slider_min": -5.0
+     },
+     "uid": 1042,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "timeResolution",
+     "name": "Time Resolution (fps)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 999.0,
+      "min": 1.0,
+      "slider_max": 120.0,
+      "slider_min": 1.0
+     },
+     "uid": 1043,
+     "value": {
+      "t": "Scalar",
+      "v": 60.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "stretchMap",
+     "name": "Stretch Map To Fit",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1044,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.time.timedisplacement",
+    "kind": "Effect"
+   },
+   "match": "ec.time.timedisplacement",
+   "name": "Time Displacement",
+   "uid": 1039
+  }
+ ],
+ "name": "Time_Displacement",
+ "properties": [],
+ "textAnimators": []
+}

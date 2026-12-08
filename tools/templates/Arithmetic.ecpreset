@@ -1,0 +1,145 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "operator",
+     "name": "Operator",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "And",
+       "Or",
+       "Xor",
+       "Add",
+       "Subtract",
+       "Difference",
+       "Min",
+       "Max",
+       "Block Above",
+       "Block Below",
+       "Slice",
+       "Multiply",
+       "Screen"
+      ]
+     },
+     "uid": 947,
+     "value": {
+      "t": "Enum",
+      "v": 3
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "redValue",
+     "name": "Red Value",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 948,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "greenValue",
+     "name": "Green Value",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 949,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blueValue",
+     "name": "Blue Value",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 950,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "clip",
+     "name": "Clip Result Values",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 951,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.channel.arithmetic",
+    "kind": "Effect"
+   },
+   "match": "ec.channel.arithmetic",
+   "name": "Arithmetic",
+   "uid": 946
+  }
+ ],
+ "name": "Arithmetic",
+ "properties": [],
+ "textAnimators": []
+}

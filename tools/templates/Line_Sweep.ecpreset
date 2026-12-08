@@ -1,0 +1,130 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "completion",
+     "name": "Completion",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1072,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "direction",
+     "name": "Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1073,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "thickness",
+     "name": "Thickness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 500.0,
+      "min": 1.0,
+      "slider_max": 100.0,
+      "slider_min": 1.0
+     },
+     "uid": 1074,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "slant",
+     "name": "Slant",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 500.0,
+      "min": -500.0,
+      "slider_max": 100.0,
+      "slider_min": -100.0
+     },
+     "uid": 1075,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "flipDirection",
+     "name": "Flip Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1076,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.transition.cclinesweep",
+    "kind": "Effect"
+   },
+   "match": "ec.transition.cclinesweep",
+   "name": "Line Sweep",
+   "uid": 1071
+  }
+ ],
+ "name": "Line_Sweep",
+ "properties": [],
+ "textAnimators": []
+}

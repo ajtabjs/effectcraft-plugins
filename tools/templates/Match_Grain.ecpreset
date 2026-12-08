@@ -1,0 +1,1003 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "viewingMode",
+     "name": "Viewing Mode",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Preview",
+       "Noise Samples",
+       "Compensation Samples",
+       "Blending Matte",
+       "Final Output"
+      ]
+     },
+     "uid": 1294,
+     "value": {
+      "t": "Enum",
+      "v": 4
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "noiseSourceLayer",
+     "name": "Noise Source Layer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Layer"
+     },
+     "uid": 1295,
+     "value": {
+      "t": "Layer",
+      "v": null
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "noiseSourceLayerSource",
+     "name": "Noise Source Layer Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 1296,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "compensateForExistingNoise",
+     "name": "Compensate for Existing Noise",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1297,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "center",
+       "name": "Center",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": true,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Point"
+       },
+       "uid": 1298,
+       "value": {
+        "t": "Vec2",
+        "v": [
+         200.0,
+         150.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "width",
+       "name": "Width",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 0,
+        "kind": "Slider",
+        "max": 10000.0,
+        "min": 1.0,
+        "slider_max": 1000.0,
+        "slider_min": 1.0
+       },
+       "uid": 1300,
+       "value": {
+        "t": "Scalar",
+        "v": 200.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "height",
+       "name": "Height",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 0,
+        "kind": "Slider",
+        "max": 10000.0,
+        "min": 1.0,
+        "slider_max": 1000.0,
+        "slider_min": 1.0
+       },
+       "uid": 1301,
+       "value": {
+        "t": "Scalar",
+        "v": 200.0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "showBox",
+       "name": "Show Box",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Checkbox"
+       },
+       "uid": 1302,
+       "value": {
+        "t": "Bool",
+        "v": true
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "boxColor",
+       "name": "Box Color",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Color"
+       },
+       "uid": 1303,
+       "value": {
+        "t": "Color",
+        "v": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ]
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "previewRegion",
+     "name": "Preview Region",
+     "node": "Group",
+     "uid": 1299
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "samplingProcess",
+       "name": "Sampling Process",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Automatic"
+        ]
+       },
+       "uid": 1304,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "numberOfSamples",
+       "name": "Number of Samples",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 0,
+        "kind": "Slider",
+        "max": 500.0,
+        "min": 1.0,
+        "slider_max": 200.0,
+        "slider_min": 1.0
+       },
+       "uid": 1306,
+       "value": {
+        "t": "Scalar",
+        "v": 80.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "sampleSize",
+       "name": "Sample Size",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 0,
+        "kind": "Slider",
+        "max": 64.0,
+        "min": 3.0,
+        "slider_max": 32.0,
+        "slider_min": 3.0
+       },
+       "uid": 1307,
+       "value": {
+        "t": "Scalar",
+        "v": 9.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "sampleBoxColor",
+       "name": "Sample Box Color",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Color"
+       },
+       "uid": 1308,
+       "value": {
+        "t": "Color",
+        "v": [
+         1.0,
+         1.0,
+         0.0,
+         1.0
+        ]
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "sampling",
+     "name": "Sampling",
+     "node": "Group",
+     "uid": 1305
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "intensity",
+       "name": "Intensity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 10.0,
+        "slider_min": 0.0
+       },
+       "uid": 1309,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "children": [
+        {
+         "hold_only": false,
+         "match": "redIntensity",
+         "name": "Red Intensity",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 2,
+          "kind": "Slider",
+          "max": 10.0,
+          "min": 0.0,
+          "slider_max": 2.0,
+          "slider_min": 0.0
+         },
+         "uid": 1311,
+         "value": {
+          "t": "Scalar",
+          "v": 1.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "greenIntensity",
+         "name": "Green Intensity",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 2,
+          "kind": "Slider",
+          "max": 10.0,
+          "min": 0.0,
+          "slider_max": 2.0,
+          "slider_min": 0.0
+         },
+         "uid": 1313,
+         "value": {
+          "t": "Scalar",
+          "v": 1.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "blueIntensity",
+         "name": "Blue Intensity",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 2,
+          "kind": "Slider",
+          "max": 10.0,
+          "min": 0.0,
+          "slider_max": 2.0,
+          "slider_min": 0.0
+         },
+         "uid": 1314,
+         "value": {
+          "t": "Scalar",
+          "v": 1.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "channelIntensities",
+       "name": "Channel Intensities",
+       "node": "Group",
+       "uid": 1312
+      },
+      {
+       "hold_only": false,
+       "match": "size",
+       "name": "Size",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.05,
+        "slider_max": 10.0,
+        "slider_min": 0.1
+       },
+       "uid": 1315,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "children": [
+        {
+         "hold_only": false,
+         "match": "redSize",
+         "name": "Red Size",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 2,
+          "kind": "Slider",
+          "max": 10.0,
+          "min": 0.0,
+          "slider_max": 2.0,
+          "slider_min": 0.0
+         },
+         "uid": 1316,
+         "value": {
+          "t": "Scalar",
+          "v": 1.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "greenSize",
+         "name": "Green Size",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 2,
+          "kind": "Slider",
+          "max": 10.0,
+          "min": 0.0,
+          "slider_max": 2.0,
+          "slider_min": 0.0
+         },
+         "uid": 1318,
+         "value": {
+          "t": "Scalar",
+          "v": 1.0
+         }
+        },
+        {
+         "hold_only": false,
+         "match": "blueSize",
+         "name": "Blue Size",
+         "node": "Prop",
+         "shown_dims": 0,
+         "spatial": false,
+         "static_only": false,
+         "three_d_only": false,
+         "two_d_only": false,
+         "ui": {
+          "decimals": 2,
+          "kind": "Slider",
+          "max": 10.0,
+          "min": 0.0,
+          "slider_max": 2.0,
+          "slider_min": 0.0
+         },
+         "uid": 1319,
+         "value": {
+          "t": "Scalar",
+          "v": 1.0
+         }
+        }
+       ],
+       "enabled": true,
+       "kind": {
+        "kind": "Plain"
+       },
+       "match": "channelSize",
+       "name": "Channel Size",
+       "node": "Group",
+       "uid": 1317
+      },
+      {
+       "hold_only": false,
+       "match": "softness",
+       "name": "Softness",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 5.0,
+        "slider_min": 0.0
+       },
+       "uid": 1320,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "aspectRatio",
+       "name": "Aspect Ratio",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 20.0,
+        "min": 0.05,
+        "slider_max": 4.0,
+        "slider_min": 0.25
+       },
+       "uid": 1321,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "tweaking",
+     "name": "Tweaking",
+     "node": "Group",
+     "uid": 1310
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "monochromatic",
+       "name": "Monochromatic",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Checkbox"
+       },
+       "uid": 1322,
+       "value": {
+        "t": "Bool",
+        "v": false
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "saturation",
+       "name": "Saturation",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1324,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "tintAmount",
+       "name": "Tint Amount",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1325,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "tintColor",
+       "name": "Tint Color",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Color"
+       },
+       "uid": 1326,
+       "value": {
+        "t": "Color",
+        "v": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "redBalance",
+       "name": "Red Balance",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1327,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "greenBalance",
+       "name": "Green Balance",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1328,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "blueBalance",
+       "name": "Blue Balance",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1329,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "color",
+     "name": "Color",
+     "node": "Group",
+     "uid": 1323
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "blendingMode",
+       "name": "Blending Mode",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Film",
+         "Multiply",
+         "Add",
+         "Screen",
+         "Overlay"
+        ]
+       },
+       "uid": 1330,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "shadows",
+       "name": "Shadows",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1332,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "midtones",
+       "name": "Midtones",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1333,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "highlights",
+       "name": "Highlights",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1334,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "midpoint",
+       "name": "Midpoint",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1335,
+       "value": {
+        "t": "Scalar",
+        "v": 0.5
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "application",
+     "name": "Application",
+     "node": "Group",
+     "uid": 1331
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "animationSpeed",
+       "name": "Animation Speed",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 5.0,
+        "slider_min": 0.0
+       },
+       "uid": 1336,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "animateSmoothly",
+       "name": "Animate Smoothly",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Checkbox"
+       },
+       "uid": 1338,
+       "value": {
+        "t": "Bool",
+        "v": true
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "randomSeed",
+       "name": "Random Seed",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 0,
+        "kind": "Slider",
+        "max": 100000.0,
+        "min": 0.0,
+        "slider_max": 1000.0,
+        "slider_min": 0.0
+       },
+       "uid": 1339,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "animation",
+     "name": "Animation",
+     "node": "Group",
+     "uid": 1337
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.noise.matchgrain",
+    "kind": "Effect"
+   },
+   "match": "ec.noise.matchgrain",
+   "name": "Match Grain",
+   "uid": 1293
+  }
+ ],
+ "name": "Match_Grain",
+ "properties": [],
+ "textAnimators": []
+}

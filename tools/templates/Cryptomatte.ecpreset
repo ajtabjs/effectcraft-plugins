@@ -1,0 +1,144 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "layer",
+     "name": "Layer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": true,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "CryptoObject",
+       "CryptoMaterial",
+       "CryptoAsset"
+      ]
+     },
+     "uid": 928,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "selection",
+     "name": "Selection",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 929,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "display",
+     "name": "Display",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Colors",
+       "Matte",
+       "Preview"
+      ]
+     },
+     "uid": 930,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "matteOnly",
+     "name": "Matte Only",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 931,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "matteOnlyInAlpha",
+     "name": "Matte Only In Alpha",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 932,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "layerName",
+     "name": "Layer Name",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": true,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 933,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.3d.cryptomatte",
+    "kind": "Effect"
+   },
+   "match": "ec.3d.cryptomatte",
+   "name": "Cryptomatte",
+   "uid": 927
+  }
+ ],
+ "name": "Cryptomatte",
+ "properties": [],
+ "textAnimators": []
+}

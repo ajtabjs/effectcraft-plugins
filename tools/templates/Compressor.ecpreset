@@ -1,0 +1,207 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "threshold",
+     "name": "Threshold (dB)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 0.0,
+      "min": -60.0,
+      "slider_max": 0.0,
+      "slider_min": -60.0
+     },
+     "uid": 978,
+     "value": {
+      "t": "Scalar",
+      "v": -16.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "ratio",
+     "name": "Ratio (x:1)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 30.0,
+      "min": 0.4,
+      "slider_max": 30.0,
+      "slider_min": 0.4
+     },
+     "uid": 979,
+     "value": {
+      "t": "Scalar",
+      "v": 3.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "knee",
+     "name": "Knee (dB)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 30.0,
+      "min": 0.0,
+      "slider_max": 30.0,
+      "slider_min": 0.0
+     },
+     "uid": 980,
+     "value": {
+      "t": "Scalar",
+      "v": 15.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "attack",
+     "name": "Attack (ms)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 400.0,
+      "min": 0.0,
+      "slider_max": 400.0,
+      "slider_min": 0.0
+     },
+     "uid": 981,
+     "value": {
+      "t": "Scalar",
+      "v": 6.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "release",
+     "name": "Release (ms)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 4000.0,
+      "min": 1.0,
+      "slider_max": 4000.0,
+      "slider_min": 1.0
+     },
+     "uid": 982,
+     "value": {
+      "t": "Scalar",
+      "v": 440.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "autoRelease",
+     "name": "Auto Release",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 983,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "makeupGain",
+     "name": "Makeup Gain (dB)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 30.0,
+      "min": -30.0,
+      "slider_max": 30.0,
+      "slider_min": -30.0
+     },
+     "uid": 984,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "outputLimit",
+     "name": "Output Limit (dB)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 0.0,
+      "min": -30.0,
+      "slider_max": 0.0,
+      "slider_min": -30.0
+     },
+     "uid": 985,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.audio.compressor",
+    "kind": "Effect"
+   },
+   "match": "ec.audio.compressor",
+   "name": "Compressor",
+   "uid": 977
+  }
+ ],
+ "name": "Compressor",
+ "properties": [],
+ "textAnimators": []
+}

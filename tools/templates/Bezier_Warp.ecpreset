@@ -1,0 +1,308 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "topLeftVertex",
+     "name": "Top Left Vertex",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1123,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "topLeftTangent",
+     "name": "Top Left Tangent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1124,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       133.33333333333331,
+       0.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "topRightTangent",
+     "name": "Top Right Tangent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1125,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       266.66666666666663,
+       0.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightTopVertex",
+     "name": "Right Top Vertex",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1126,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       400.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightTopTangent",
+     "name": "Right Top Tangent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1127,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       400.0,
+       100.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightBottomTangent",
+     "name": "Right Bottom Tangent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1128,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       400.0,
+       200.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "bottomRightVertex",
+     "name": "Bottom Right Vertex",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1129,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       400.0,
+       300.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "bottomRightTangent",
+     "name": "Bottom Right Tangent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1130,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       266.66666666666663,
+       300.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "bottomLeftTangent",
+     "name": "Bottom Left Tangent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1131,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       133.33333333333331,
+       300.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftBottomVertex",
+     "name": "Left Bottom Vertex",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1132,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.0,
+       300.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftBottomTangent",
+     "name": "Left Bottom Tangent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1133,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.0,
+       200.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftTopTangent",
+     "name": "Left Top Tangent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1134,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.0,
+       100.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "quality",
+     "name": "Quality",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 1.0,
+      "slider_max": 10.0,
+      "slider_min": 1.0
+     },
+     "uid": 1135,
+     "value": {
+      "t": "Scalar",
+      "v": 8.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.distort.bezierwarp",
+    "kind": "Effect"
+   },
+   "match": "ec.distort.bezierwarp",
+   "name": "Bezier Warp",
+   "uid": 1122
+  }
+ ],
+ "name": "Bezier_Warp",
+ "properties": [],
+ "textAnimators": []
+}

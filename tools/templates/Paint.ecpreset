@@ -1,0 +1,39 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "on_transparent",
+     "name": "Paint on Transparent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1082,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.paint.paint",
+    "kind": "Effect"
+   },
+   "match": "ec.paint.paint",
+   "name": "Paint",
+   "uid": 1081
+  }
+ ],
+ "name": "Paint",
+ "properties": [],
+ "textAnimators": []
+}

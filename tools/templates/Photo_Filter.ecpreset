@@ -1,0 +1,129 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "filter",
+     "name": "Filter",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Warming Filter (85)",
+       "Warming Filter (LBA)",
+       "Warming Filter (81)",
+       "Cooling Filter (80)",
+       "Cooling Filter (LBB)",
+       "Cooling Filter (82)",
+       "Red",
+       "Orange",
+       "Yellow",
+       "Green",
+       "Cyan",
+       "Blue",
+       "Violet",
+       "Magenta",
+       "Sepia",
+       "Deep Red",
+       "Deep Blue",
+       "Deep Emerald",
+       "Deep Yellow",
+       "Underwater",
+       "Custom"
+      ]
+     },
+     "uid": 1083,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color",
+     "name": "Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1084,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.93,
+       0.54,
+       0.09,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "density",
+     "name": "Density",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1085,
+     "value": {
+      "t": "Scalar",
+      "v": 25.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "preserveLuminosity",
+     "name": "Preserve Luminosity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1086,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.color.photofilter",
+    "kind": "Effect"
+   },
+   "match": "ec.color.photofilter",
+   "name": "Photo Filter",
+   "uid": 1082
+  }
+ ],
+ "name": "Photo_Filter",
+ "properties": [],
+ "textAnimators": []
+}

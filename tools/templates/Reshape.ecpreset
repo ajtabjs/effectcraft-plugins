@@ -1,0 +1,206 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "sourceMask",
+     "name": "Source Mask",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "Mask 1",
+       "Mask 2",
+       "Mask 3",
+       "Mask 4",
+       "Mask 5",
+       "Mask 6",
+       "Mask 7",
+       "Mask 8"
+      ]
+     },
+     "uid": 1053,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "destinationMask",
+     "name": "Destination Mask",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "Mask 1",
+       "Mask 2",
+       "Mask 3",
+       "Mask 4",
+       "Mask 5",
+       "Mask 6",
+       "Mask 7",
+       "Mask 8"
+      ]
+     },
+     "uid": 1054,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "boundaryMask",
+     "name": "Boundary Mask",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "Mask 1",
+       "Mask 2",
+       "Mask 3",
+       "Mask 4",
+       "Mask 5",
+       "Mask 6",
+       "Mask 7",
+       "Mask 8"
+      ]
+     },
+     "uid": 1055,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "percent",
+     "name": "Percent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1056,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "elasticity",
+     "name": "Elasticity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Stiff",
+       "Less Stiff",
+       "Below Normal",
+       "Absolutely Normal",
+       "Above Average",
+       "Loose",
+       "Liquid",
+       "Super Fluid"
+      ]
+     },
+     "uid": 1057,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "interpolation",
+     "name": "Interpolation Method",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Discrete",
+       "Linear",
+       "Smooth"
+      ]
+     },
+     "uid": 1058,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "correspondencePoints",
+     "name": "Correspondence Points",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 1059,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.distort.reshape",
+    "kind": "Effect"
+   },
+   "match": "ec.distort.reshape",
+   "name": "Reshape",
+   "uid": 1052
+  }
+ ],
+ "name": "Reshape",
+ "properties": [],
+ "textAnimators": []
+}

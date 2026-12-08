@@ -1,0 +1,356 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "headPositionX",
+     "name": "Head Position X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 1920.0,
+      "slider_min": 0.0
+     },
+     "uid": 974,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "headPositionY",
+     "name": "Head Position Y",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 1920.0,
+      "slider_min": 0.0
+     },
+     "uid": 975,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "headScale",
+     "name": "Head Scale",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 976,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "headOrientationX",
+     "name": "Head Orientation X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 180.0,
+      "min": -180.0,
+      "slider_max": 90.0,
+      "slider_min": -90.0
+     },
+     "uid": 977,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "headOrientationY",
+     "name": "Head Orientation Y",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 180.0,
+      "min": -180.0,
+      "slider_max": 90.0,
+      "slider_min": -90.0
+     },
+     "uid": 978,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "headOrientationZ",
+     "name": "Head Orientation Z",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 180.0,
+      "min": -180.0,
+      "slider_max": 90.0,
+      "slider_min": -90.0
+     },
+     "uid": 979,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftEyeOpenness",
+     "name": "Left Eye Openness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 980,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightEyeOpenness",
+     "name": "Right Eye Openness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 981,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "leftEyebrowRaise",
+     "name": "Left Eyebrow Distance from Eye",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 982,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rightEyebrowRaise",
+     "name": "Right Eyebrow Distance from Eye",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 983,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mouthOpenness",
+     "name": "Mouth Openness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 984,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mouthWidth",
+     "name": "Mouth Width",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 985,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mouthOffsetX",
+     "name": "Mouth Offset X",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 986,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mouthOffsetY",
+     "name": "Mouth Offset Y",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100000.0,
+      "min": -100000.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 987,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.utility.facemeasurements",
+    "kind": "Effect"
+   },
+   "match": "ec.utility.facemeasurements",
+   "name": "Face Measurements",
+   "uid": 973
+  }
+ ],
+ "name": "Face_Measurements",
+ "properties": [],
+ "textAnimators": []
+}

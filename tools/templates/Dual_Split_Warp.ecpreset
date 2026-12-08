@@ -1,0 +1,112 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "pointA",
+     "name": "Point A",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 986,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       100.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "pointB",
+     "name": "Point B",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 987,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       300.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "split1",
+     "name": "Split 1",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 988,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "split2",
+     "name": "Split 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 989,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.distort.ccsplit2",
+    "kind": "Effect"
+   },
+   "match": "ec.distort.ccsplit2",
+   "name": "Dual Split Warp",
+   "uid": 985
+  }
+ ],
+ "name": "Dual_Split_Warp",
+ "properties": [],
+ "textAnimators": []
+}

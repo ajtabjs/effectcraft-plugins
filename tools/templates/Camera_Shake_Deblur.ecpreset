@@ -1,0 +1,206 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "blurDuration",
+     "name": "Blur Duration",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 1.0,
+      "slider_max": 10.0,
+      "slider_min": 1.0
+     },
+     "uid": 1039,
+     "value": {
+      "t": "Scalar",
+      "v": 2.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "deblurMethod",
+     "name": "Deblur Method",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "High Quality (slower)",
+       "Standard"
+      ]
+     },
+     "uid": 1040,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "strength",
+     "name": "Strength",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 200.0,
+      "min": 100.0,
+      "slider_max": 200.0,
+      "slider_min": 100.0
+     },
+     "uid": 1041,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shakeSensitivity",
+     "name": "Shake Sensitivity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1042,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "searchRange",
+     "name": "Search Range",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 64.0,
+      "min": 0.0,
+      "slider_max": 32.0,
+      "slider_min": 0.0
+     },
+     "uid": 1043,
+     "value": {
+      "t": "Scalar",
+      "v": 8.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "patchSize",
+     "name": "Patch Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 256.0,
+      "min": 8.0,
+      "slider_max": 128.0,
+      "slider_min": 8.0
+     },
+     "uid": 1044,
+     "value": {
+      "t": "Scalar",
+      "v": 32.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "threshold",
+     "name": "Threshold",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 500.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1045,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "showBlurryFrames",
+     "name": "Show Blurry Frames",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1046,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.blur.camerashakedeblur",
+    "kind": "Effect"
+   },
+   "match": "ec.blur.camerashakedeblur",
+   "name": "Camera-Shake Deblur",
+   "uid": 1038
+  }
+ ],
+ "name": "Camera_Shake_Deblur",
+ "properties": [],
+ "textAnimators": []
+}

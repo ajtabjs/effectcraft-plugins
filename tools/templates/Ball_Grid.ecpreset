@@ -1,0 +1,304 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "gridSpacing",
+     "name": "Grid Spacing",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 200.0,
+      "min": 1.0,
+      "slider_max": 50.0,
+      "slider_min": 1.0
+     },
+     "uid": 958,
+     "value": {
+      "t": "Scalar",
+      "v": 5.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "ballSize",
+     "name": "Ball Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 400.0,
+      "min": 0.0,
+      "slider_max": 200.0,
+      "slider_min": 0.0
+     },
+     "uid": 959,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "coloring",
+     "name": "Coloring",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Crisp",
+       "Medium",
+       "Smooth"
+      ]
+     },
+     "uid": 960,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "shading",
+     "name": "Shading",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": -100.0,
+      "slider_max": 100.0,
+      "slider_min": -100.0
+     },
+     "uid": 961,
+     "value": {
+      "t": "Scalar",
+      "v": -75.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "scatter",
+     "name": "Scatter",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 2000.0,
+      "min": 0.0,
+      "slider_max": 300.0,
+      "slider_min": 0.0
+     },
+     "uid": 962,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "scatterMotion",
+     "name": "Scatter Motion",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 963,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "displace",
+     "name": "Displace",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": -1000.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 964,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "displaceProperty",
+     "name": "Displace Property",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Red",
+       "Green",
+       "Blue",
+       "Brightness",
+       "Saturation",
+       "RGB",
+       "Radius",
+       "Diamond",
+       "Spherize"
+      ]
+     },
+     "uid": 965,
+     "value": {
+      "t": "Enum",
+      "v": 3
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "twistAngle",
+     "name": "Twist Angle",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 966,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "twistProperty",
+     "name": "Twist Property",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "X Axis",
+       "Y Axis",
+       "Radius",
+       "Brightness"
+      ]
+     },
+     "uid": 967,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "rotationAxis",
+     "name": "Rotation Axis",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "X Axis",
+       "Y Axis",
+       "Z Axis",
+       "XY Axis",
+       "XZ Axis",
+       "YZ Axis",
+       "XYZ Axis"
+      ]
+     },
+     "uid": 968,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "rotation",
+     "name": "Rotation",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 969,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.sim.ccballaction",
+    "kind": "Effect"
+   },
+   "match": "ec.sim.ccballaction",
+   "name": "Ball Grid",
+   "uid": 957
+  }
+ ],
+ "name": "Ball_Grid",
+ "properties": [],
+ "textAnimators": []
+}

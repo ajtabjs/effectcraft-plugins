@@ -1,0 +1,111 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "rows",
+     "name": "Rows",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 31.0,
+      "min": 1.0,
+      "slider_max": 31.0,
+      "slider_min": 1.0
+     },
+     "uid": 1037,
+     "value": {
+      "t": "Scalar",
+      "v": 7.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "columns",
+     "name": "Columns",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 31.0,
+      "min": 1.0,
+      "slider_max": 31.0,
+      "slider_min": 1.0
+     },
+     "uid": 1038,
+     "value": {
+      "t": "Scalar",
+      "v": 7.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "quality",
+     "name": "Quality",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 1.0,
+      "slider_max": 10.0,
+      "slider_min": 1.0
+     },
+     "uid": 1039,
+     "value": {
+      "t": "Scalar",
+      "v": 8.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "mesh",
+     "name": "Distortion Mesh",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 1040,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.distort.meshwarp",
+    "kind": "Effect"
+   },
+   "match": "ec.distort.meshwarp",
+   "name": "Mesh Warp",
+   "uid": 1036
+  }
+ ],
+ "name": "Mesh_Warp",
+ "properties": [],
+ "textAnimators": []
+}

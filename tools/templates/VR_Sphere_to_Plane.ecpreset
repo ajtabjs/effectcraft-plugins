@@ -1,0 +1,125 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "frameLayout",
+     "name": "Frame Layout",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Monoscopic",
+       "Stereo - Over/Under",
+       "Stereo - Side by Side"
+      ]
+     },
+     "uid": 924,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "horizontalFov",
+     "name": "Horizontal FOV",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 179.0,
+      "min": 1.0,
+      "slider_max": 170.0,
+      "slider_min": 10.0
+     },
+     "uid": 925,
+     "value": {
+      "t": "Scalar",
+      "v": 90.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "tilt",
+     "name": "Tilt (X Axis)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 926,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "pan",
+     "name": "Pan (Y Axis)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 927,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "roll",
+     "name": "Roll (Z Axis)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 928,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.vr.spheretoplane",
+    "kind": "Effect"
+   },
+   "match": "ec.vr.spheretoplane",
+   "name": "VR Sphere to Plane",
+   "uid": 923
+  }
+ ],
+ "name": "VR_Sphere_to_Plane",
+ "properties": [],
+ "textAnimators": []
+}

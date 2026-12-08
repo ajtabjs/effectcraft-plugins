@@ -1,0 +1,44 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "refinement",
+     "name": "Mesh Rotation Refinement",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1051,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.distort.puppet",
+    "kind": "Effect"
+   },
+   "match": "ec.distort.puppet",
+   "name": "Puppet",
+   "uid": 1050
+  }
+ ],
+ "name": "Puppet",
+ "properties": [],
+ "textAnimators": []
+}

@@ -1,0 +1,790 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "bottom",
+       "name": "Bottom",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Layer"
+       },
+       "uid": 921,
+       "value": {
+        "t": "Layer",
+        "v": null
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "bottomSource",
+       "name": "Bottom Source",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Hidden"
+       },
+       "uid": 923,
+       "value": {
+        "t": "Enum",
+        "v": 2
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "scaling",
+       "name": "Scaling",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.01,
+        "slider_max": 3.0,
+        "slider_min": 0.1
+       },
+       "uid": 924,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "repeatMode",
+       "name": "Repeat Mode",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Once",
+         "Tiled",
+         "Reflected"
+        ]
+       },
+       "uid": 925,
+       "value": {
+        "t": "Enum",
+        "v": 2
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "bottomSizeDiffers",
+       "name": "If Layer Size Differs",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Center",
+         "Stretch to Fit"
+        ]
+       },
+       "uid": 926,
+       "value": {
+        "t": "Enum",
+        "v": 1
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "blur",
+       "name": "Blur",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 20.0,
+        "slider_min": 0.0
+       },
+       "uid": 927,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "bottom",
+     "name": "Bottom",
+     "node": "Group",
+     "uid": 922
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "waterSurface",
+       "name": "Water Surface",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Layer"
+       },
+       "uid": 928,
+       "value": {
+        "t": "Layer",
+        "v": null
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "waterSurfaceSource",
+       "name": "Water Surface Source",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Hidden"
+       },
+       "uid": 930,
+       "value": {
+        "t": "Enum",
+        "v": 2
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "waveHeight",
+       "name": "Wave Height",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": -1.0,
+        "slider_max": 1.0,
+        "slider_min": -1.0
+       },
+       "uid": 931,
+       "value": {
+        "t": "Scalar",
+        "v": 0.2
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "smoothing",
+       "name": "Smoothing",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 50.0,
+        "slider_min": 0.0
+       },
+       "uid": 932,
+       "value": {
+        "t": "Scalar",
+        "v": 5.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "waterDepth",
+       "name": "Water Depth",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 933,
+       "value": {
+        "t": "Scalar",
+        "v": 0.1
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "refractiveIndex",
+       "name": "Refractive Index",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 3.0,
+        "min": 1.0,
+        "slider_max": 2.0,
+        "slider_min": 1.0
+       },
+       "uid": 934,
+       "value": {
+        "t": "Scalar",
+        "v": 1.2
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "surfaceColor",
+       "name": "Surface Color",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Color"
+       },
+       "uid": 935,
+       "value": {
+        "t": "Color",
+        "v": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "surfaceOpacity",
+       "name": "Surface Opacity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 936,
+       "value": {
+        "t": "Scalar",
+        "v": 0.3
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "causticsStrength",
+       "name": "Caustics Strength",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 937,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "water",
+     "name": "Water",
+     "node": "Group",
+     "uid": 929
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "sky",
+       "name": "Sky",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Layer"
+       },
+       "uid": 938,
+       "value": {
+        "t": "Layer",
+        "v": null
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "skySource",
+       "name": "Sky Source",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Hidden"
+       },
+       "uid": 940,
+       "value": {
+        "t": "Enum",
+        "v": 2
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "scaling",
+       "name": "Scaling",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.01,
+        "slider_max": 3.0,
+        "slider_min": 0.1
+       },
+       "uid": 941,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "repeatMode",
+       "name": "Repeat Mode",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Once",
+         "Tiled",
+         "Reflected"
+        ]
+       },
+       "uid": 942,
+       "value": {
+        "t": "Enum",
+        "v": 2
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "skySizeDiffers",
+       "name": "If Layer Size Differs",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Center",
+         "Stretch to Fit"
+        ]
+       },
+       "uid": 943,
+       "value": {
+        "t": "Enum",
+        "v": 1
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "intensity",
+       "name": "Intensity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 944,
+       "value": {
+        "t": "Scalar",
+        "v": 0.3
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "convergence",
+       "name": "Convergence",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 945,
+       "value": {
+        "t": "Scalar",
+        "v": 0.5
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "sky",
+     "name": "Sky",
+     "node": "Group",
+     "uid": 939
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "lightType",
+       "name": "Light Type",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Distant Source",
+         "Point Source",
+         "First Comp Light"
+        ]
+       },
+       "uid": 946,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "lightIntensity",
+       "name": "Light Intensity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 4.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 948,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "lightColor",
+       "name": "Light Color",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Color"
+       },
+       "uid": 949,
+       "value": {
+        "t": "Color",
+        "v": [
+         1.0,
+         1.0,
+         1.0,
+         1.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "lightPosition",
+       "name": "Light Position",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": true,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Point"
+       },
+       "uid": 950,
+       "value": {
+        "t": "Vec2",
+        "v": [
+         0.0,
+         0.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "lightHeight",
+       "name": "Light Height",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 4.0,
+        "slider_min": 0.0
+       },
+       "uid": 951,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "ambientLight",
+       "name": "Ambient Light",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 952,
+       "value": {
+        "t": "Scalar",
+        "v": 0.35
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "lighting",
+     "name": "Lighting",
+     "node": "Group",
+     "uid": 947
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "diffuse",
+       "name": "Diffuse Reflection",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 953,
+       "value": {
+        "t": "Scalar",
+        "v": 0.75
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "specular",
+       "name": "Specular Reflection",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 955,
+       "value": {
+        "t": "Scalar",
+        "v": 0.2
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "highlightSharpness",
+       "name": "Highlight Sharpness",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 1.0,
+        "slider_max": 100.0,
+        "slider_min": 1.0
+       },
+       "uid": 956,
+       "value": {
+        "t": "Scalar",
+        "v": 15.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "material",
+     "name": "Material",
+     "node": "Group",
+     "uid": 954
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.sim.caustics",
+    "kind": "Effect"
+   },
+   "match": "ec.sim.caustics",
+   "name": "Caustics",
+   "uid": 920
+  }
+ ],
+ "name": "Caustics",
+ "properties": [],
+ "textAnimators": []
+}

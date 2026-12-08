@@ -1,0 +1,58 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "layer",
+     "name": "Layer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Layer"
+     },
+     "uid": 973,
+     "value": {
+      "t": "Layer",
+      "v": null
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "layerSource",
+     "name": "Layer Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 974,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.3d.instance3d",
+    "kind": "Effect"
+   },
+   "match": "ec.3d.instance3d",
+   "name": "3D Layer Instance",
+   "uid": 972
+  }
+ ],
+ "name": "3D_Layer_Instance",
+ "properties": [],
+ "textAnimators": []
+}

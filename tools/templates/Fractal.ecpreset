@@ -1,0 +1,562 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "setChoice",
+     "name": "Set Choice",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Mandelbrot",
+       "Mandelbrot Inverse",
+       "Mandelbrot Over Julia",
+       "Mandelbrot Inverse Over Julia",
+       "Julia",
+       "Julia Inverse"
+      ]
+     },
+     "uid": 1095,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "equation",
+     "name": "Equation",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "z = z^2 + c",
+       "z = z^3 + c",
+       "z = z^4 + c"
+      ]
+     },
+     "uid": 1096,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "mandelbrotX",
+       "name": "X (Real)",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 4,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": -2.0,
+        "slider_max": 2.0,
+        "slider_min": -2.0
+       },
+       "uid": 1097,
+       "value": {
+        "t": "Scalar",
+        "v": -0.74
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "mandelbrotY",
+       "name": "Y (Imaginary)",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 4,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": -2.0,
+        "slider_max": 2.0,
+        "slider_min": -2.0
+       },
+       "uid": 1099,
+       "value": {
+        "t": "Scalar",
+        "v": 0.15
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "mandelbrotMagnification",
+       "name": "Magnification",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 30.0,
+        "min": -5.0,
+        "slider_max": 30.0,
+        "slider_min": -5.0
+       },
+       "uid": 1100,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "mandelbrotEscapeLimit",
+       "name": "Escape Limit",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 1000.0,
+        "min": 1.0,
+        "slider_max": 100.0,
+        "slider_min": 1.0
+       },
+       "uid": 1101,
+       "value": {
+        "t": "Scalar",
+        "v": 4.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "mandelbrot",
+     "name": "Mandelbrot",
+     "node": "Group",
+     "uid": 1098
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "juliaX",
+       "name": "X (Real)",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 4,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": -2.0,
+        "slider_max": 2.0,
+        "slider_min": -2.0
+       },
+       "uid": 1102,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "juliaY",
+       "name": "Y (Imaginary)",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 4,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": -2.0,
+        "slider_max": 2.0,
+        "slider_min": -2.0
+       },
+       "uid": 1104,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "juliaMagnification",
+       "name": "Magnification",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 30.0,
+        "min": -5.0,
+        "slider_max": 30.0,
+        "slider_min": -5.0
+       },
+       "uid": 1105,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "juliaEscapeLimit",
+       "name": "Escape Limit",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 1000.0,
+        "min": 1.0,
+        "slider_max": 100.0,
+        "slider_min": 1.0
+       },
+       "uid": 1106,
+       "value": {
+        "t": "Scalar",
+        "v": 4.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "julia",
+     "name": "Julia",
+     "node": "Group",
+     "uid": 1103
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "postInversionX",
+       "name": "X Offset",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 4,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": -2.0,
+        "slider_max": 2.0,
+        "slider_min": -2.0
+       },
+       "uid": 1107,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "postInversionY",
+       "name": "Y Offset",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 4,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": -2.0,
+        "slider_max": 2.0,
+        "slider_min": -2.0
+       },
+       "uid": 1109,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "postInversionOffset",
+     "name": "Post-Inversion Offset",
+     "node": "Group",
+     "uid": 1108
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "overlay",
+       "name": "Overlay",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Checkbox"
+       },
+       "uid": 1110,
+       "value": {
+        "t": "Bool",
+        "v": false
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "transparency",
+       "name": "Transparency",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Checkbox"
+       },
+       "uid": 1112,
+       "value": {
+        "t": "Bool",
+        "v": false
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "palette",
+       "name": "Palette",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Lightness Gradient",
+         "Hue Wheel",
+         "Black And White",
+         "Solid Color"
+        ]
+       },
+       "uid": 1113,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "hue",
+       "name": "Hue",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Angle"
+       },
+       "uid": 1114,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "cycleSteps",
+       "name": "Cycle Steps",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 0,
+        "kind": "Slider",
+        "max": 1000.0,
+        "min": 1.0,
+        "slider_max": 256.0,
+        "slider_min": 1.0
+       },
+       "uid": 1115,
+       "value": {
+        "t": "Scalar",
+        "v": 32.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "cycleOffset",
+       "name": "Cycle Offset",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Angle"
+       },
+       "uid": 1116,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "edgeHighlight",
+       "name": "Edge Highlight",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Checkbox"
+       },
+       "uid": 1117,
+       "value": {
+        "t": "Bool",
+        "v": false
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "fractalColor",
+     "name": "Color",
+     "node": "Group",
+     "uid": 1111
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "samplingMethod",
+       "name": "Oversample Method",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Edge Detect-Fast-May Miss Pixels",
+         "Brute Force-Slow-Every Pixel"
+        ]
+       },
+       "uid": 1118,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "samplingFactor",
+       "name": "Oversample Factor",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 0,
+        "kind": "Slider",
+        "max": 9.0,
+        "min": 1.0,
+        "slider_max": 9.0,
+        "slider_min": 1.0
+       },
+       "uid": 1120,
+       "value": {
+        "t": "Scalar",
+        "v": 2.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "highQualitySettings",
+     "name": "High Quality Settings",
+     "node": "Group",
+     "uid": 1119
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.generate.fractal",
+    "kind": "Effect"
+   },
+   "match": "ec.generate.fractal",
+   "name": "Fractal",
+   "uid": 1094
+  }
+ ],
+ "name": "Fractal",
+ "properties": [],
+ "textAnimators": []
+}

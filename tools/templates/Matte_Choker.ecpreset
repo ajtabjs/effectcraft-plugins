@@ -1,0 +1,188 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "geometricSoftness1",
+     "name": "Geometric Softness 1",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1179,
+     "value": {
+      "t": "Scalar",
+      "v": 4.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "choke1",
+     "name": "Choke 1",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 127.0,
+      "min": -127.0,
+      "slider_max": 127.0,
+      "slider_min": -127.0
+     },
+     "uid": 1180,
+     "value": {
+      "t": "Scalar",
+      "v": 75.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "grayLevelSoftness1",
+     "name": "Gray Level Softness 1",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1181,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "geometricSoftness2",
+     "name": "Geometric Softness 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1182,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "choke2",
+     "name": "Choke 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 127.0,
+      "min": -127.0,
+      "slider_max": 127.0,
+      "slider_min": -127.0
+     },
+     "uid": 1183,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "grayLevelSoftness2",
+     "name": "Gray Level Softness 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1184,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "iterations",
+     "name": "Iterations",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 1.0,
+      "slider_max": 10.0,
+      "slider_min": 1.0
+     },
+     "uid": 1185,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.matte.mattechoker",
+    "kind": "Effect"
+   },
+   "match": "ec.matte.mattechoker",
+   "name": "Matte Choker",
+   "uid": 1178
+  }
+ ],
+ "name": "Matte_Choker",
+ "properties": [],
+ "textAnimators": []
+}

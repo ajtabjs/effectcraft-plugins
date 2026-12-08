@@ -1,0 +1,207 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "reds",
+     "name": "Reds",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 300.0,
+      "min": -200.0,
+      "slider_max": 300.0,
+      "slider_min": -200.0
+     },
+     "uid": 987,
+     "value": {
+      "t": "Scalar",
+      "v": 40.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "yellows",
+     "name": "Yellows",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 300.0,
+      "min": -200.0,
+      "slider_max": 300.0,
+      "slider_min": -200.0
+     },
+     "uid": 988,
+     "value": {
+      "t": "Scalar",
+      "v": 60.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "greens",
+     "name": "Greens",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 300.0,
+      "min": -200.0,
+      "slider_max": 300.0,
+      "slider_min": -200.0
+     },
+     "uid": 989,
+     "value": {
+      "t": "Scalar",
+      "v": 40.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "cyans",
+     "name": "Cyans",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 300.0,
+      "min": -200.0,
+      "slider_max": 300.0,
+      "slider_min": -200.0
+     },
+     "uid": 990,
+     "value": {
+      "t": "Scalar",
+      "v": 60.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blues",
+     "name": "Blues",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 300.0,
+      "min": -200.0,
+      "slider_max": 300.0,
+      "slider_min": -200.0
+     },
+     "uid": 991,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "magentas",
+     "name": "Magentas",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 300.0,
+      "min": -200.0,
+      "slider_max": 300.0,
+      "slider_min": -200.0
+     },
+     "uid": 992,
+     "value": {
+      "t": "Scalar",
+      "v": 80.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "tint",
+     "name": "Tint",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 993,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "tintColor",
+     "name": "Tint Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 994,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.88,
+       0.76,
+       0.6,
+       1.0
+      ]
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.color.blackwhite",
+    "kind": "Effect"
+   },
+   "match": "ec.color.blackwhite",
+   "name": "Black & White",
+   "uid": 986
+  }
+ ],
+ "name": "Black_White",
+ "properties": [],
+ "textAnimators": []
+}

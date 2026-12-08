@@ -1,0 +1,966 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "view",
+     "name": "View",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Draft",
+       "Draft + Flow Map",
+       "Rendered"
+      ]
+     },
+     "uid": 1180,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "producerPoint",
+       "name": "Producer Point",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": true,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Point"
+       },
+       "uid": 1181,
+       "value": {
+        "t": "Vec2",
+        "v": [
+         200.0,
+         150.0
+        ]
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "producerXSize",
+       "name": "Producer X Size",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1183,
+       "value": {
+        "t": "Scalar",
+        "v": 0.05
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "producerYSize",
+       "name": "Producer Y Size",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 2.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1184,
+       "value": {
+        "t": "Scalar",
+        "v": 0.05
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "producerOrientation",
+       "name": "Producer Orientation",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Angle"
+       },
+       "uid": 1185,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "zoomProducerPoint",
+       "name": "Zoom Producer Point",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Checkbox"
+       },
+       "uid": 1186,
+       "value": {
+        "t": "Bool",
+        "v": false
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "productionRate",
+       "name": "Production Rate",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 50.0,
+        "min": 0.0,
+        "slider_max": 10.0,
+        "slider_min": 0.0
+       },
+       "uid": 1187,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "producer",
+     "name": "Producer",
+     "node": "Group",
+     "uid": 1182
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "size",
+       "name": "Size",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1188,
+       "value": {
+        "t": "Scalar",
+        "v": 0.5
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "sizeVariance",
+       "name": "Size Variance",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1190,
+       "value": {
+        "t": "Scalar",
+        "v": 0.5
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "lifespan",
+       "name": "Lifespan",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 30000.0,
+        "min": 1.0,
+        "slider_max": 1000.0,
+        "slider_min": 1.0
+       },
+       "uid": 1191,
+       "value": {
+        "t": "Scalar",
+        "v": 300.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "growthSpeed",
+       "name": "Bubble Growth Speed",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0001,
+        "slider_max": 1.0,
+        "slider_min": 0.0001
+       },
+       "uid": 1192,
+       "value": {
+        "t": "Scalar",
+        "v": 0.1
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "strength",
+       "name": "Strength",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 20.0,
+        "slider_min": 0.0
+       },
+       "uid": 1193,
+       "value": {
+        "t": "Scalar",
+        "v": 10.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "bubbles",
+     "name": "Bubbles",
+     "node": "Group",
+     "uid": 1189
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "initialSpeed",
+       "name": "Initial Speed",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": -100.0,
+        "slider_max": 10.0,
+        "slider_min": -10.0
+       },
+       "uid": 1194,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "initialDirection",
+       "name": "Initial Direction",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Angle"
+       },
+       "uid": 1196,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "windSpeed",
+       "name": "Wind Speed",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": -100.0,
+        "slider_max": 10.0,
+        "slider_min": -10.0
+       },
+       "uid": 1197,
+       "value": {
+        "t": "Scalar",
+        "v": 0.5
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "windDirection",
+       "name": "Wind Direction",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Angle"
+       },
+       "uid": 1198,
+       "value": {
+        "t": "Scalar",
+        "v": 90.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "turbulence",
+       "name": "Turbulence",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1199,
+       "value": {
+        "t": "Scalar",
+        "v": 0.5
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "wobbleAmount",
+       "name": "Wobble Amount",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1200,
+       "value": {
+        "t": "Scalar",
+        "v": 0.05
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "repulsion",
+       "name": "Repulsion",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 2.0,
+        "slider_min": 0.0
+       },
+       "uid": 1201,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "popVelocity",
+       "name": "Pop Velocity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": -100.0,
+        "slider_max": 10.0,
+        "slider_min": -10.0
+       },
+       "uid": 1202,
+       "value": {
+        "t": "Scalar",
+        "v": 1.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "viscosity",
+       "name": "Viscosity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1203,
+       "value": {
+        "t": "Scalar",
+        "v": 0.1
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "stickiness",
+       "name": "Stickiness",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1204,
+       "value": {
+        "t": "Scalar",
+        "v": 0.75
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "physics",
+     "name": "Physics",
+     "node": "Group",
+     "uid": 1195
+    },
+    {
+     "hold_only": false,
+     "match": "zoom",
+     "name": "Zoom",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 3,
+      "kind": "Slider",
+      "max": 50.0,
+      "min": 0.01,
+      "slider_max": 5.0,
+      "slider_min": 0.1
+     },
+     "uid": 1205,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "universeSize",
+     "name": "Universe Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 3,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 0.01,
+      "slider_max": 3.0,
+      "slider_min": 0.5
+     },
+     "uid": 1206,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "blendMode",
+       "name": "Blend Mode",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Transparent",
+         "Solid Old on Top",
+         "Solid New on Top"
+        ]
+       },
+       "uid": 1207,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "bubbleTexture",
+       "name": "Bubble Texture",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Default Bubble",
+         "Spit",
+         "Bubblegum",
+         "Dishwater",
+         "Milky",
+         "User Defined"
+        ]
+       },
+       "uid": 1209,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "bubbleTextureLayer",
+       "name": "Bubble Texture Layer",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Layer"
+       },
+       "uid": 1210,
+       "value": {
+        "t": "Layer",
+        "v": null
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "bubbleTextureLayerSource",
+       "name": "Bubble Texture Layer Source",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Hidden"
+       },
+       "uid": 1211,
+       "value": {
+        "t": "Enum",
+        "v": 2
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "bubbleOrientation",
+       "name": "Bubble Orientation",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Fixed",
+         "Physical Orientation",
+         "Bubble Velocity"
+        ]
+       },
+       "uid": 1212,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "environmentMap",
+       "name": "Environment Map",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Layer"
+       },
+       "uid": 1213,
+       "value": {
+        "t": "Layer",
+        "v": null
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "environmentMapSource",
+       "name": "Environment Map Source",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Hidden"
+       },
+       "uid": 1214,
+       "value": {
+        "t": "Enum",
+        "v": 2
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "reflectionStrength",
+       "name": "Reflection Strength",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1215,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "reflectionConvergence",
+       "name": "Reflection Convergence",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1216,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "rendering",
+     "name": "Rendering",
+     "node": "Group",
+     "uid": 1208
+    },
+    {
+     "children": [
+      {
+       "hold_only": true,
+       "match": "flowMap",
+       "name": "Flow Map",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Layer"
+       },
+       "uid": 1217,
+       "value": {
+        "t": "Layer",
+        "v": null
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "flowMapSource",
+       "name": "Flow Map Source",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Hidden"
+       },
+       "uid": 1219,
+       "value": {
+        "t": "Enum",
+        "v": 2
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "flowMapSteepness",
+       "name": "Flow Map Steepness",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 3,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": -100.0,
+        "slider_max": 1.0,
+        "slider_min": -1.0
+       },
+       "uid": 1220,
+       "value": {
+        "t": "Scalar",
+        "v": 0.05
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "flowMapFits",
+       "name": "Flow Map Fits",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Background",
+         "Universe"
+        ]
+       },
+       "uid": 1221,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      },
+      {
+       "hold_only": true,
+       "match": "simulationQuality",
+       "name": "Simulation Quality",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "kind": "Popup",
+        "options": [
+         "Normal",
+         "High",
+         "Intense"
+        ]
+       },
+       "uid": 1222,
+       "value": {
+        "t": "Enum",
+        "v": 0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "flowMap",
+     "name": "Flow Map",
+     "node": "Group",
+     "uid": 1218
+    },
+    {
+     "hold_only": false,
+     "match": "randomSeed",
+     "name": "Random Seed",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 10000.0,
+      "min": 0.0,
+      "slider_max": 1000.0,
+      "slider_min": 0.0
+     },
+     "uid": 1223,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.sim.foam",
+    "kind": "Effect"
+   },
+   "match": "ec.sim.foam",
+   "name": "Foam",
+   "uid": 1179
+  }
+ ],
+ "name": "Foam",
+ "properties": [],
+ "textAnimators": []
+}

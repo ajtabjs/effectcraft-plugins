@@ -1,0 +1,259 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "brushPosition",
+     "name": "Brush Position",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1139,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color",
+     "name": "Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1140,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "brushSize",
+     "name": "Brush Size",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 200.0,
+      "min": 0.0,
+      "slider_max": 50.0,
+      "slider_min": 0.0
+     },
+     "uid": 1141,
+     "value": {
+      "t": "Scalar",
+      "v": 6.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "brushHardness",
+     "name": "Brush Hardness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1142,
+     "value": {
+      "t": "Scalar",
+      "v": 75.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "brushOpacity",
+     "name": "Brush Opacity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1143,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "strokeLength",
+     "name": "Stroke Length (secs)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 30.0,
+      "min": 0.0,
+      "slider_max": 30.0,
+      "slider_min": 0.0
+     },
+     "uid": 1144,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "brushSpacing",
+     "name": "Brush Spacing (secs)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 3,
+      "kind": "Slider",
+      "max": 5.0,
+      "min": 0.001,
+      "slider_max": 5.0,
+      "slider_min": 0.001
+     },
+     "uid": 1145,
+     "value": {
+      "t": "Scalar",
+      "v": 0.001
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "paintTimeProperties",
+     "name": "Paint Time Properties",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "Opacity",
+       "Color"
+      ]
+     },
+     "uid": 1146,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "brushTimeProperties",
+     "name": "Brush Time Properties",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "Size",
+       "Hardness",
+       "Size & Hardness"
+      ]
+     },
+     "uid": 1147,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "paintStyle",
+     "name": "Paint Style",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "On Original Image",
+       "On Transparent",
+       "Reveal Original Image"
+      ]
+     },
+     "uid": 1148,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.generate.writeon",
+    "kind": "Effect"
+   },
+   "match": "ec.generate.writeon",
+   "name": "Write-on",
+   "uid": 1138
+  }
+ ],
+ "name": "Write_on",
+ "properties": [],
+ "textAnimators": []
+}

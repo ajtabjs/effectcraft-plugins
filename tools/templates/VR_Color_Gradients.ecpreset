@@ -1,0 +1,444 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "frameLayout",
+     "name": "Frame Layout",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Monoscopic",
+       "Stereo - Over/Under",
+       "Stereo - Side by Side"
+      ]
+     },
+     "uid": 1028,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "enablePoint1",
+     "name": "Enable Point 1",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1029,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "point1",
+     "name": "Point 1",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1030,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       100.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color1",
+     "name": "Color 1",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1031,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "enablePoint2",
+     "name": "Enable Point 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1032,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "point2",
+     "name": "Point 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1033,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       75.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color2",
+     "name": "Color 2",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1034,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "enablePoint3",
+     "name": "Enable Point 3",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1035,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "point3",
+     "name": "Point 3",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1036,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       300.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color3",
+     "name": "Color 3",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1037,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "enablePoint4",
+     "name": "Enable Point 4",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1038,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "point4",
+     "name": "Point 4",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1039,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       225.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color4",
+     "name": "Color 4",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1040,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "enablePoint5",
+     "name": "Enable Point 5",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1041,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "point5",
+     "name": "Point 5",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1042,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       0.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "color5",
+     "name": "Color 5",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1043,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blend",
+     "name": "Gradient Power",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 0.1,
+      "slider_max": 6.0,
+      "slider_min": 0.5
+     },
+     "uid": 1044,
+     "value": {
+      "t": "Scalar",
+      "v": 2.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "opacity",
+     "name": "Opacity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1045,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "blendingMode",
+     "name": "Blending Mode",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "Normal",
+       "Add",
+       "Multiply",
+       "Screen",
+       "Overlay"
+      ]
+     },
+     "uid": 1046,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.vr.colorgradients",
+    "kind": "Effect"
+   },
+   "match": "ec.vr.colorgradients",
+   "name": "VR Color Gradients",
+   "uid": 1027
+  }
+ ],
+ "name": "VR_Color_Gradients",
+ "properties": [],
+ "textAnimators": []
+}

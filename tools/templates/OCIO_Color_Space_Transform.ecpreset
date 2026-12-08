@@ -1,0 +1,192 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "config",
+     "name": "Configuration",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Built-in (EffectCraft minimal)",
+       "Custom (.ocio file)"
+      ]
+     },
+     "uid": 1053,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "configFile",
+     "name": "Config File (.ocio)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "filters": [
+       "ocio"
+      ],
+      "kind": "File"
+     },
+     "uid": 1054,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "source",
+     "name": "Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "ACES2065-1",
+       "ACEScg",
+       "ACEScct",
+       "Linear Rec.709 (sRGB)",
+       "sRGB",
+       "Gamma 2.4 Rec.709",
+       "Linear Rec.2020",
+       "Gamma 2.4 Rec.2020",
+       "Linear P3-D65",
+       "Display P3",
+       "CIE-XYZ-D65",
+       "Raw"
+      ]
+     },
+     "uid": 1055,
+     "value": {
+      "t": "Enum",
+      "v": 3
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "sourceName",
+     "name": "Source (config name)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 1056,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "destination",
+     "name": "Destination",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "ACES2065-1",
+       "ACEScg",
+       "ACEScct",
+       "Linear Rec.709 (sRGB)",
+       "sRGB",
+       "Gamma 2.4 Rec.709",
+       "Linear Rec.2020",
+       "Gamma 2.4 Rec.2020",
+       "Linear P3-D65",
+       "Display P3",
+       "CIE-XYZ-D65",
+       "Raw"
+      ]
+     },
+     "uid": 1057,
+     "value": {
+      "t": "Enum",
+      "v": 4
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "destinationName",
+     "name": "Destination (config name)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 1058,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "direction",
+     "name": "Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Forward",
+       "Inverse"
+      ]
+     },
+     "uid": 1059,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.color.ociocolorspace",
+    "kind": "Effect"
+   },
+   "match": "ec.color.ociocolorspace",
+   "name": "OCIO Color Space Transform",
+   "uid": 1052
+  }
+ ],
+ "name": "OCIO_Color_Space_Transform",
+ "properties": [],
+ "textAnimators": []
+}

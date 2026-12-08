@@ -1,0 +1,154 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "channel",
+     "name": "3D Channel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": true,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Z-Depth",
+       "Object ID",
+       "Texture UV",
+       "Surface Normals",
+       "Coverage",
+       "Background RGB",
+       "Unclamped RGB",
+       "Material ID"
+      ]
+     },
+     "uid": 921,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blackPoint",
+     "name": "Black Point",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 1000000.0,
+      "min": -1000000.0,
+      "slider_max": 10000.0,
+      "slider_min": -10000.0
+     },
+     "uid": 922,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "whitePoint",
+     "name": "White Point",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 1000000.0,
+      "min": -1000000.0,
+      "slider_max": 10000.0,
+      "slider_min": -10000.0
+     },
+     "uid": 923,
+     "value": {
+      "t": "Scalar",
+      "v": 10000.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "clampOutput",
+     "name": "Clamp Output",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 924,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "invertDepthMap",
+     "name": "Invert Depth Map",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 925,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "antialias",
+     "name": "Anti-alias",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 926,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.3d.channelextract",
+    "kind": "Effect"
+   },
+   "match": "ec.3d.channelextract",
+   "name": "3D Channel Extract",
+   "uid": 920
+  }
+ ],
+ "name": "3D_Channel_Extract",
+ "properties": [],
+ "textAnimators": []
+}

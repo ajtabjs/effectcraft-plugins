@@ -1,0 +1,106 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "bend",
+     "name": "Bend",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1150,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "start",
+     "name": "Start",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1151,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       60.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "end",
+     "name": "End",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 1152,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       200.0,
+       240.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "renderPrestart",
+     "name": "Render Prestart",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "None",
+       "Static"
+      ]
+     },
+     "uid": 1153,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.distort.ccbendit",
+    "kind": "Effect"
+   },
+   "match": "ec.distort.ccbendit",
+   "name": "Two-Point Bend",
+   "uid": 1149
+  }
+ ],
+ "name": "Two_Point_Bend",
+ "properties": [],
+ "textAnimators": []
+}

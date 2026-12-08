@@ -1,0 +1,68 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "blurriness",
+     "name": "Blurriness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 50.0,
+      "slider_min": 0.0
+     },
+     "uid": 1004,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "blurDimensions",
+     "name": "Blur Dimensions",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Horizontal and Vertical",
+       "Horizontal",
+       "Vertical"
+      ]
+     },
+     "uid": 1005,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.obsolete.gaussianlegacy",
+    "kind": "Effect"
+   },
+   "match": "ec.obsolete.gaussianlegacy",
+   "name": "Gaussian Blur (Legacy)",
+   "uid": 1003
+  }
+ ],
+ "name": "Gaussian_Blur_Legacy",
+ "properties": [],
+ "textAnimators": []
+}

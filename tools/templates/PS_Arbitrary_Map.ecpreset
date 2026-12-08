@@ -1,0 +1,82 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "phase",
+     "name": "Phase",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": -1000.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 1088,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "applyPhaseMapToAlpha",
+     "name": "Apply Phase Map To Alpha",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 1089,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "map",
+     "name": "Map",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 1090,
+     "value": {
+      "t": "Str",
+      "v": ""
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.color.psarbitrarymap",
+    "kind": "Effect"
+   },
+   "match": "ec.color.psarbitrarymap",
+   "name": "PS Arbitrary Map",
+   "uid": 1087
+  }
+ ],
+ "name": "PS_Arbitrary_Map",
+ "properties": [],
+ "textAnimators": []
+}

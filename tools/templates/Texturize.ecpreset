@@ -1,0 +1,125 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "textureLayer",
+     "name": "Texture Layer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Layer"
+     },
+     "uid": 997,
+     "value": {
+      "t": "Layer",
+      "v": null
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "textureLayerSource",
+     "name": "Texture Layer Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 998,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "lightDirection",
+     "name": "Light Direction",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 999,
+     "value": {
+      "t": "Scalar",
+      "v": 135.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "textureContrast",
+     "name": "Texture Contrast",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 2.0,
+      "min": 0.0,
+      "slider_max": 2.0,
+      "slider_min": 0.0
+     },
+     "uid": 1000,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "texturePlacement",
+     "name": "Texture Placement",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Tile Texture",
+       "Center Texture",
+       "Stretch Texture to Fit"
+      ]
+     },
+     "uid": 1001,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.stylize.texturize",
+    "kind": "Effect"
+   },
+   "match": "ec.stylize.texturize",
+   "name": "Texturize",
+   "uid": 996
+  }
+ ],
+ "name": "Texturize",
+ "properties": [],
+ "textAnimators": []
+}

@@ -1,0 +1,44 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "softness",
+     "name": "Softness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 10.0,
+      "slider_min": 0.0
+     },
+     "uid": 941,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.blur.reduceflicker",
+    "kind": "Effect"
+   },
+   "match": "ec.blur.reduceflicker",
+   "name": "Reduce Interlace Flicker",
+   "uid": 940
+  }
+ ],
+ "name": "Reduce_Interlace_Flicker",
+ "properties": [],
+ "textAnimators": []
+}

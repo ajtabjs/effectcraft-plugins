@@ -1,0 +1,161 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "channel",
+     "name": "Channel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Luminance",
+       "Red",
+       "Green",
+       "Blue",
+       "Alpha"
+      ]
+     },
+     "uid": 960,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blackPoint",
+     "name": "Black Point",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 961,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "whitePoint",
+     "name": "White Point",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 962,
+     "value": {
+      "t": "Scalar",
+      "v": 255.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blackSoftness",
+     "name": "Black Softness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 963,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "whiteSoftness",
+     "name": "White Softness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 964,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "invert",
+     "name": "Invert",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 965,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.key.extract",
+    "kind": "Effect"
+   },
+   "match": "ec.key.extract",
+   "name": "Extract",
+   "uid": 959
+  }
+ ],
+ "name": "Extract",
+ "properties": [],
+ "textAnimators": []
+}

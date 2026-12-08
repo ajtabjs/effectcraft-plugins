@@ -1,0 +1,140 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "delayTime",
+     "name": "Delay Time (milliseconds)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10000.0,
+      "min": 1.0,
+      "slider_max": 2000.0,
+      "slider_min": 1.0
+     },
+     "uid": 987,
+     "value": {
+      "t": "Scalar",
+      "v": 500.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "delayAmount",
+     "name": "Delay Amount",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 988,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "feedback",
+     "name": "Feedback",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 989,
+     "value": {
+      "t": "Scalar",
+      "v": 50.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "dryOut",
+     "name": "Dry Out",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 990,
+     "value": {
+      "t": "Scalar",
+      "v": 75.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "wetOut",
+     "name": "Wet Out",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 991,
+     "value": {
+      "t": "Scalar",
+      "v": 75.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.audio.delay",
+    "kind": "Effect"
+   },
+   "match": "ec.audio.delay",
+   "name": "Delay",
+   "uid": 986
+  }
+ ],
+ "name": "Delay",
+ "properties": [],
+ "textAnimators": []
+}

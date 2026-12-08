@@ -1,0 +1,209 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "frameLayout",
+     "name": "Frame Layout",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Monoscopic",
+       "Stereo - Over/Under",
+       "Stereo - Side by Side"
+      ]
+     },
+     "uid": 1048,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "sourceProjection",
+     "name": "Source Projection",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Equirectangular 2:1",
+       "Cube-map 4:3",
+       "Cube-map Pano2VR 3:2",
+       "Cube-map GearVR 6:1",
+       "Sphere-map",
+       "2D Source",
+       "Cube-map Facebook 3:2",
+       "Cube-map EAC 3:2",
+       "Fisheye (FullDome)"
+      ]
+     },
+     "uid": 1049,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sourceHorizontalFov",
+     "name": "Source Horizontal FOV",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 360.0,
+      "min": 1.0,
+      "slider_max": 360.0,
+      "slider_min": 1.0
+     },
+     "uid": 1050,
+     "value": {
+      "t": "Scalar",
+      "v": 90.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "targetProjection",
+     "name": "Target Projection",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Equirectangular 2:1",
+       "Cube-map 4:3",
+       "Cube-map Pano2VR 3:2",
+       "Cube-map GearVR 6:1",
+       "Sphere-map",
+       "2D Source",
+       "Cube-map Facebook 3:2",
+       "Cube-map EAC 3:2",
+       "Fisheye (FullDome)"
+      ]
+     },
+     "uid": 1051,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "targetHorizontalFov",
+     "name": "Target Horizontal FOV",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 360.0,
+      "min": 1.0,
+      "slider_max": 360.0,
+      "slider_min": 1.0
+     },
+     "uid": 1052,
+     "value": {
+      "t": "Scalar",
+      "v": 90.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "tilt",
+     "name": "Tilt (X Axis)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1053,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "pan",
+     "name": "Pan (Y Axis)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1054,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "roll",
+     "name": "Roll (Z Axis)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1055,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.vr.converter",
+    "kind": "Effect"
+   },
+   "match": "ec.vr.converter",
+   "name": "VR Converter",
+   "uid": 1047
+  }
+ ],
+ "name": "VR_Converter",
+ "properties": [],
+ "textAnimators": []
+}

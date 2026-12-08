@@ -1,0 +1,100 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "opacity",
+     "name": "Opacity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 959,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "compositeOriginal",
+     "name": "Composite Original",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "In Front",
+       "In Back",
+       "Add",
+       "Multiply",
+       "Screen",
+       "Overlay",
+       "Soft Light",
+       "Hard Light",
+       "Darken",
+       "Lighten",
+       "Difference",
+       "Hue",
+       "Saturation",
+       "Color",
+       "Luminosity",
+       "Stencil Alpha"
+      ]
+     },
+     "uid": 960,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "rgbOnly",
+     "name": "RGB Only",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 961,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.channel.cccomposite",
+    "kind": "Effect"
+   },
+   "match": "ec.channel.cccomposite",
+   "name": "Source Composite",
+   "uid": 958
+  }
+ ],
+ "name": "Source_Composite",
+ "properties": [],
+ "textAnimators": []
+}

@@ -1,0 +1,182 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "inputProfile",
+     "name": "Input Profile",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Project Working Space",
+       "sRGB IEC61966-2.1",
+       "HDTV (Rec. 709)",
+       "Rec. 2020",
+       "Display P3",
+       "ACEScg",
+       "ACES2065-1"
+      ]
+     },
+     "uid": 966,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "linearizeInputProfile",
+     "name": "Linearize Input Profile",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 967,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "outputProfile",
+     "name": "Output Profile",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Project Working Space",
+       "sRGB IEC61966-2.1",
+       "HDTV (Rec. 709)",
+       "Rec. 2020",
+       "Display P3",
+       "ACEScg",
+       "ACES2065-1"
+      ]
+     },
+     "uid": 968,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "linearizeOutputProfile",
+     "name": "Linearize Output Profile",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 969,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "intent",
+     "name": "Intent",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Perceptual",
+       "Relative Colorimetric",
+       "Saturation",
+       "Absolute Colorimetric"
+      ]
+     },
+     "uid": 970,
+     "value": {
+      "t": "Enum",
+      "v": 1
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "useBlackPointCompensation",
+     "name": "Use Black Point Compensation",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 971,
+     "value": {
+      "t": "Bool",
+      "v": true
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "sceneRefCompensation",
+     "name": "Scene-ref. Profile Compensation",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "On",
+       "Off",
+       "Use Project Setting"
+      ]
+     },
+     "uid": 972,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.utility.colorprofileconverter",
+    "kind": "Effect"
+   },
+   "match": "ec.utility.colorprofileconverter",
+   "name": "Color Profile Converter",
+   "uid": 965
+  }
+ ],
+ "name": "Color_Profile_Converter",
+ "properties": [],
+ "textAnimators": []
+}

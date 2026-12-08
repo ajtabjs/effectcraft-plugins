@@ -1,0 +1,260 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "blackStretch",
+     "name": "Black Stretch",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 4.0,
+      "min": 0.0,
+      "slider_max": 4.0,
+      "slider_min": 0.0
+     },
+     "uid": 939,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "redGamma",
+     "name": "Red Gamma",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 0.1,
+      "slider_max": 4.0,
+      "slider_min": 0.1
+     },
+     "uid": 940,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "redPedestal",
+     "name": "Red Pedestal",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 2.0,
+      "min": -2.0,
+      "slider_max": 1.0,
+      "slider_min": -1.0
+     },
+     "uid": 941,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "redGain",
+     "name": "Red Gain",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 4.0,
+      "min": 0.0,
+      "slider_max": 2.0,
+      "slider_min": 0.0
+     },
+     "uid": 942,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "greenGamma",
+     "name": "Green Gamma",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 0.1,
+      "slider_max": 4.0,
+      "slider_min": 0.1
+     },
+     "uid": 943,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "greenPedestal",
+     "name": "Green Pedestal",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 2.0,
+      "min": -2.0,
+      "slider_max": 1.0,
+      "slider_min": -1.0
+     },
+     "uid": 944,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "greenGain",
+     "name": "Green Gain",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 4.0,
+      "min": 0.0,
+      "slider_max": 2.0,
+      "slider_min": 0.0
+     },
+     "uid": 945,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blueGamma",
+     "name": "Blue Gamma",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 0.1,
+      "slider_max": 4.0,
+      "slider_min": 0.1
+     },
+     "uid": 946,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "bluePedestal",
+     "name": "Blue Pedestal",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 2.0,
+      "min": -2.0,
+      "slider_max": 1.0,
+      "slider_min": -1.0
+     },
+     "uid": 947,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blueGain",
+     "name": "Blue Gain",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 4.0,
+      "min": 0.0,
+      "slider_max": 2.0,
+      "slider_min": 0.0
+     },
+     "uid": 948,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.color.gammapedestalgain",
+    "kind": "Effect"
+   },
+   "match": "ec.color.gammapedestalgain",
+   "name": "Gamma/Pedestal/Gain",
+   "uid": 938
+  }
+ ],
+ "name": "Gamma_Pedestal_Gain",
+ "properties": [],
+ "textAnimators": []
+}

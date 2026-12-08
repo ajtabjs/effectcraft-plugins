@@ -1,0 +1,409 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "view",
+     "name": "View",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Source",
+       "Uncorrected Matte Partial A",
+       "Corrected Matte Partial A",
+       "Uncorrected Matte Partial B",
+       "Corrected Matte Partial B",
+       "Uncorrected Matte",
+       "Corrected Matte",
+       "Final Output",
+       "[A, B, Matte] Corrected, Final"
+      ]
+     },
+     "uid": 921,
+     "value": {
+      "t": "Enum",
+      "v": 7
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "keyColor",
+     "name": "Key Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 922,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "colorMatchingAccuracy",
+     "name": "Color Matching Accuracy",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Faster",
+       "More Accurate"
+      ]
+     },
+     "uid": 923,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialAInBlack",
+     "name": "Partial A In Black",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 924,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialAInWhite",
+     "name": "Partial A In White",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 925,
+     "value": {
+      "t": "Scalar",
+      "v": 255.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialAGamma",
+     "name": "Partial A Gamma",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 0.01,
+      "slider_max": 3.0,
+      "slider_min": 0.1
+     },
+     "uid": 926,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialAOutBlack",
+     "name": "Partial A Out Black",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 927,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialAOutWhite",
+     "name": "Partial A Out White",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 928,
+     "value": {
+      "t": "Scalar",
+      "v": 255.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialBInBlack",
+     "name": "Partial B In Black",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 929,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialBInWhite",
+     "name": "Partial B In White",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 930,
+     "value": {
+      "t": "Scalar",
+      "v": 255.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialBGamma",
+     "name": "Partial B Gamma",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 0.01,
+      "slider_max": 3.0,
+      "slider_min": 0.1
+     },
+     "uid": 931,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialBOutBlack",
+     "name": "Partial B Out Black",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 932,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "partialBOutWhite",
+     "name": "Partial B Out White",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 933,
+     "value": {
+      "t": "Scalar",
+      "v": 255.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blackLevel",
+     "name": "Matte In Black",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 934,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "whiteLevel",
+     "name": "Matte In White",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 255.0,
+      "min": 0.0,
+      "slider_max": 255.0,
+      "slider_min": 0.0
+     },
+     "uid": 935,
+     "value": {
+      "t": "Scalar",
+      "v": 255.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "gamma",
+     "name": "Matte Gamma",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 10.0,
+      "min": 0.01,
+      "slider_max": 3.0,
+      "slider_min": 0.1
+     },
+     "uid": 936,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.key.colordifference",
+    "kind": "Effect"
+   },
+   "match": "ec.key.colordifference",
+   "name": "Color Difference Key",
+   "uid": 920
+  }
+ ],
+ "name": "Color_Difference_Key",
+ "properties": [],
+ "textAnimators": []
+}

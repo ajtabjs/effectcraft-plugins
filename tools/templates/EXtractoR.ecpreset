@@ -1,0 +1,182 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "red",
+     "name": "Red",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": true,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 944,
+     "value": {
+      "t": "Str",
+      "v": "R"
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "green",
+     "name": "Green",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": true,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 945,
+     "value": {
+      "t": "Str",
+      "v": "G"
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "blue",
+     "name": "Blue",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": true,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 946,
+     "value": {
+      "t": "Str",
+      "v": "B"
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "alpha",
+     "name": "Alpha",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": true,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Text"
+     },
+     "uid": 947,
+     "value": {
+      "t": "Str",
+      "v": "A"
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "blackPoint",
+     "name": "Black Point",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 3,
+      "kind": "Slider",
+      "max": 1000000.0,
+      "min": -1000000.0,
+      "slider_max": 2.0,
+      "slider_min": -1.0
+     },
+     "uid": 948,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "whitePoint",
+     "name": "White Point",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 3,
+      "kind": "Slider",
+      "max": 1000000.0,
+      "min": -1000000.0,
+      "slider_max": 2.0,
+      "slider_min": -1.0
+     },
+     "uid": 949,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "unMult",
+     "name": "UnMult",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 950,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "clip",
+     "name": "Clip",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Checkbox"
+     },
+     "uid": 951,
+     "value": {
+      "t": "Bool",
+      "v": false
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.3d.extractor",
+    "kind": "Effect"
+   },
+   "match": "ec.3d.extractor",
+   "name": "EXtractoR",
+   "uid": 943
+  }
+ ],
+ "name": "EXtractoR",
+ "properties": [],
+ "textAnimators": []
+}

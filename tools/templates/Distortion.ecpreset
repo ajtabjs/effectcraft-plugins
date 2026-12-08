@@ -1,0 +1,191 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "distortionType",
+     "name": "Type",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Soft Clip",
+       "Hard Clip",
+       "Saturation 1",
+       "Saturation 2",
+       "Tube",
+       "Fuzz"
+      ]
+     },
+     "uid": 993,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "drive",
+     "name": "Drive",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 994,
+     "value": {
+      "t": "Scalar",
+      "v": 25.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "gain",
+     "name": "Gain",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 300.0,
+      "min": 0.0,
+      "slider_max": 300.0,
+      "slider_min": 0.0
+     },
+     "uid": 995,
+     "value": {
+      "t": "Scalar",
+      "v": 25.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "mix",
+     "name": "Mix",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 996,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "volume",
+     "name": "Volume",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 997,
+     "value": {
+      "t": "Scalar",
+      "v": 11.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "bitDepth",
+     "name": "Resolution (bit)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 24.0,
+      "min": 1.0,
+      "slider_max": 24.0,
+      "slider_min": 1.0
+     },
+     "uid": 998,
+     "value": {
+      "t": "Scalar",
+      "v": 24.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "downsample",
+     "name": "Downsample (x)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 64.0,
+      "min": 1.0,
+      "slider_max": 32.0,
+      "slider_min": 1.0
+     },
+     "uid": 999,
+     "value": {
+      "t": "Scalar",
+      "v": 1.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.audio.distortion",
+    "kind": "Effect"
+   },
+   "match": "ec.audio.distortion",
+   "name": "Distortion",
+   "uid": 992
+  }
+ ],
+ "name": "Distortion",
+ "properties": [],
+ "textAnimators": []
+}

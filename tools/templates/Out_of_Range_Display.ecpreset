@@ -1,0 +1,71 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "channel",
+     "name": "Channel",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Max RGB",
+       "Red",
+       "Green",
+       "Blue",
+       "Alpha",
+       "Luminance"
+      ]
+     },
+     "uid": 954,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "highlightColor",
+     "name": "Highlight Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 955,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.utility.ccoverbrights",
+    "kind": "Effect"
+   },
+   "match": "ec.utility.ccoverbrights",
+   "name": "Out-of-Range Display",
+   "uid": 953
+  }
+ ],
+ "name": "Out_of_Range_Display",
+ "properties": [],
+ "textAnimators": []
+}

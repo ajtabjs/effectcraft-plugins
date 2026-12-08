@@ -1,0 +1,199 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "flowLayer",
+     "name": "Flow Layer",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Layer"
+     },
+     "uid": 932,
+     "value": {
+      "t": "Layer",
+      "v": null
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "flowLayerSource",
+     "name": "Flow Layer Source",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Hidden"
+     },
+     "uid": 933,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "property",
+     "name": "Property",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Red",
+       "Green",
+       "Blue",
+       "Alpha",
+       "Luminance",
+       "Lightness",
+       "Hue",
+       "Saturation"
+      ]
+     },
+     "uid": 934,
+     "value": {
+      "t": "Enum",
+      "v": 4
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "smoothness",
+     "name": "Smoothness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 200.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 935,
+     "value": {
+      "t": "Scalar",
+      "v": 20.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sampleA",
+     "name": "Sample A",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 936,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       100.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "sampleB",
+     "name": "Sample B",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": true,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Point"
+     },
+     "uid": 937,
+     "value": {
+      "t": "Vec2",
+      "v": [
+       300.0,
+       150.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "phase",
+     "name": "Phase",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 938,
+     "value": {
+      "t": "Scalar",
+      "v": 0.0
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "colorLoop",
+     "name": "Color Loop",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "1x",
+       "2x",
+       "3x",
+       "4x"
+      ]
+     },
+     "uid": 939,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.stylize.ccmrsmoothie",
+    "kind": "Effect"
+   },
+   "match": "ec.stylize.ccmrsmoothie",
+   "name": "Palette Map",
+   "uid": 931
+  }
+ ],
+ "name": "Palette_Map",
+ "properties": [],
+ "textAnimators": []
+}

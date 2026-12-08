@@ -1,0 +1,111 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "edgeThickness",
+     "name": "Edge Thickness",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 0.5,
+      "min": 0.0,
+      "slider_max": 0.5,
+      "slider_min": 0.0
+     },
+     "uid": 1095,
+     "value": {
+      "t": "Scalar",
+      "v": 0.1
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "lightAngle",
+     "name": "Light Angle",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Angle"
+     },
+     "uid": 1096,
+     "value": {
+      "t": "Scalar",
+      "v": -60.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "lightColor",
+     "name": "Light Color",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1097,
+     "value": {
+      "t": "Color",
+      "v": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "lightIntensity",
+     "name": "Light Intensity",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 1.0,
+      "min": 0.0,
+      "slider_max": 1.0,
+      "slider_min": 0.0
+     },
+     "uid": 1098,
+     "value": {
+      "t": "Scalar",
+      "v": 0.25
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.perspective.beveledges",
+    "kind": "Effect"
+   },
+   "match": "ec.perspective.beveledges",
+   "name": "Bevel Edges",
+   "uid": 1094
+  }
+ ],
+ "name": "Bevel_Edges",
+ "properties": [],
+ "textAnimators": []
+}

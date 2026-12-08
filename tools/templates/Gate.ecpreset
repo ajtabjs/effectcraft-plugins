@@ -1,0 +1,116 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "threshold",
+     "name": "Threshold (dB)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 0.0,
+      "min": -60.0,
+      "slider_max": 0.0,
+      "slider_min": -60.0
+     },
+     "uid": 1011,
+     "value": {
+      "t": "Scalar",
+      "v": -60.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "attack",
+     "name": "Attack (ms)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 1000.0,
+      "min": 0.0,
+      "slider_max": 1000.0,
+      "slider_min": 0.0
+     },
+     "uid": 1012,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "hold",
+     "name": "Hold (ms)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 2500.0,
+      "min": 0.0,
+      "slider_max": 2500.0,
+      "slider_min": 0.0
+     },
+     "uid": 1013,
+     "value": {
+      "t": "Scalar",
+      "v": 40.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "release",
+     "name": "Release (ms)",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 2,
+      "kind": "Slider",
+      "max": 4000.0,
+      "min": 5.0,
+      "slider_max": 4000.0,
+      "slider_min": 5.0
+     },
+     "uid": 1014,
+     "value": {
+      "t": "Scalar",
+      "v": 220.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.audio.gate",
+    "kind": "Effect"
+   },
+   "match": "ec.audio.gate",
+   "name": "Gate",
+   "uid": 1010
+  }
+ ],
+ "name": "Gate",
+ "properties": [],
+ "textAnimators": []
+}

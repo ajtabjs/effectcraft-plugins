@@ -1,0 +1,344 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": true,
+     "match": "render",
+     "name": "Render",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Fill",
+       "Edges",
+       "Fill & Edges"
+      ]
+     },
+     "uid": 1360,
+     "value": {
+      "t": "Enum",
+      "v": 2
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "detailRadius",
+     "name": "Detail Radius",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 50.0,
+      "min": 0.0,
+      "slider_max": 50.0,
+      "slider_min": 0.0
+     },
+     "uid": 1361,
+     "value": {
+      "t": "Scalar",
+      "v": 8.0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "detailThreshold",
+     "name": "Detail Threshold",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 1,
+      "kind": "Slider",
+      "max": 100.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1362,
+     "value": {
+      "t": "Scalar",
+      "v": 10.0
+     }
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "shadingSteps",
+       "name": "Shading Steps",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 64.0,
+        "min": 1.0,
+        "slider_max": 64.0,
+        "slider_min": 1.0
+       },
+       "uid": 1363,
+       "value": {
+        "t": "Scalar",
+        "v": 8.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "shadingSmoothness",
+       "name": "Shading Smoothness",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 100.0,
+        "slider_min": 0.0
+       },
+       "uid": 1365,
+       "value": {
+        "t": "Scalar",
+        "v": 70.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "fill",
+     "name": "Fill",
+     "node": "Group",
+     "uid": 1364
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "edgeThreshold",
+       "name": "Threshold",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 5.0,
+        "min": 0.0,
+        "slider_max": 5.0,
+        "slider_min": 0.0
+       },
+       "uid": 1366,
+       "value": {
+        "t": "Scalar",
+        "v": 1.5
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "edgeWidth",
+       "name": "Width",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 10.0,
+        "min": 0.0,
+        "slider_max": 5.0,
+        "slider_min": 0.0
+       },
+       "uid": 1368,
+       "value": {
+        "t": "Scalar",
+        "v": 1.5
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "edgeSoftness",
+       "name": "Softness",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 100.0,
+        "slider_min": 0.0
+       },
+       "uid": 1369,
+       "value": {
+        "t": "Scalar",
+        "v": 60.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "edgeOpacity",
+       "name": "Opacity",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 100.0,
+        "slider_min": 0.0
+       },
+       "uid": 1370,
+       "value": {
+        "t": "Scalar",
+        "v": 100.0
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "edge",
+     "name": "Edge",
+     "node": "Group",
+     "uid": 1367
+    },
+    {
+     "children": [
+      {
+       "hold_only": false,
+       "match": "edgeEnhancement",
+       "name": "Edge Enhancement",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": -100.0,
+        "slider_max": 100.0,
+        "slider_min": -100.0
+       },
+       "uid": 1371,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "edgeBlackLevel",
+       "name": "Edge Black Level",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 1,
+        "kind": "Slider",
+        "max": 100.0,
+        "min": 0.0,
+        "slider_max": 100.0,
+        "slider_min": 0.0
+       },
+       "uid": 1373,
+       "value": {
+        "t": "Scalar",
+        "v": 0.0
+       }
+      },
+      {
+       "hold_only": false,
+       "match": "edgeContrast",
+       "name": "Edge Contrast",
+       "node": "Prop",
+       "shown_dims": 0,
+       "spatial": false,
+       "static_only": false,
+       "three_d_only": false,
+       "two_d_only": false,
+       "ui": {
+        "decimals": 2,
+        "kind": "Slider",
+        "max": 1.0,
+        "min": 0.0,
+        "slider_max": 1.0,
+        "slider_min": 0.0
+       },
+       "uid": 1374,
+       "value": {
+        "t": "Scalar",
+        "v": 0.5
+       }
+      }
+     ],
+     "enabled": true,
+     "kind": {
+      "kind": "Plain"
+     },
+     "match": "advanced",
+     "name": "Advanced",
+     "node": "Group",
+     "uid": 1372
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.stylize.cartoon",
+    "kind": "Effect"
+   },
+   "match": "ec.stylize.cartoon",
+   "name": "Cartoon",
+   "uid": 1359
+  }
+ ],
+ "name": "Cartoon",
+ "properties": [],
+ "textAnimators": []
+}

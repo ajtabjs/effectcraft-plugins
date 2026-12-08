@@ -1,0 +1,91 @@
+{
+ "effectcraftAnimationPreset": 4,
+ "effects": [
+  {
+   "children": [
+    {
+     "hold_only": false,
+     "match": "colorToSuppress",
+     "name": "Color To Suppress",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Color"
+     },
+     "uid": 1105,
+     "value": {
+      "t": "Color",
+      "v": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "hold_only": true,
+     "match": "colorAccuracy",
+     "name": "Color Accuracy",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "kind": "Popup",
+      "options": [
+       "Faster",
+       "Better"
+      ]
+     },
+     "uid": 1106,
+     "value": {
+      "t": "Enum",
+      "v": 0
+     }
+    },
+    {
+     "hold_only": false,
+     "match": "suppression",
+     "name": "Suppression",
+     "node": "Prop",
+     "shown_dims": 0,
+     "spatial": false,
+     "static_only": false,
+     "three_d_only": false,
+     "two_d_only": false,
+     "ui": {
+      "decimals": 0,
+      "kind": "Slider",
+      "max": 200.0,
+      "min": 0.0,
+      "slider_max": 100.0,
+      "slider_min": 0.0
+     },
+     "uid": 1107,
+     "value": {
+      "t": "Scalar",
+      "v": 100.0
+     }
+    }
+   ],
+   "enabled": true,
+   "kind": {
+    "effect": "ec.key.spill",
+    "kind": "Effect"
+   },
+   "match": "ec.key.spill",
+   "name": "Spill Suppressor",
+   "uid": 1104
+  }
+ ],
+ "name": "Spill_Suppressor",
+ "properties": [],
+ "textAnimators": []
+}
