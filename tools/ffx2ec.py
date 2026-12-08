@@ -77,6 +77,24 @@ EFFECT_ALIASES = {
     # Looks carries the whole tool chain inside its own payload, so the only
     # parameter that crosses is Strength. The Look popup is picked by name from
     # the preset's filename during conversion (see `pick_look`).
+    # Twixtor is registered with its version number in the preset library
+    # ("Twixtor 45" is the 4.x/5.x entry), and the effect name inside the
+    # property tree keeps it. Same controls either way.
+    'Twixtor 45': ('Twixtor', {}),
+    'Videocopilot Twitch': ('Twitch', {}),
+    # AE appends a counter to the stock effects it ships twice; "ADBE
+    # Exposure2" is plain Exposure, exposure in stops, -3.5..25 in both.
+    'ADBE Exposure2': ('Exposure', {}),
+    # BCC names it with the version prefix inside the property tree.
+    'BCC3Directional Blur': ('BCC Directional Blur', {}),
+    # The Ramp in the tree is the stock one; only `End Color` is stored.
+    'ADBE Ramp': ('Gradient Ramp', {}),
+    # Keylight's own preset entry; EffectCraft keeps it as Screen Color Key.
+    'Keylight 906': ('Screen Color Key', {}),
+    # Third-party packs prefix their own vendor tag to the effect name.
+    'CSpice Glitchify': ('Glitchify', {}),
+    'omino_diffusion': ('omino diffusion', {}),
+    'MB LookSuite3': ('Looks', {}),
     'Magic Bullet Looks': ('Looks', {}),
     'MB Looks': ('Looks', {}),
 }
@@ -84,7 +102,10 @@ EFFECT_ALIASES = {
 # Parameter names that mean the same thing under different spellings. A name is
 # only rewritten when the literal form is not in the template, because
 # `position` is a real control on Transform and must not become `center`.
-ALIASES = {'colour': 'color', 'centerxy': 'center', 'position': 'center'}
+ALIASES = {'colour': 'color', 'centerxy': 'center', 'position': 'center',
+           # AE's Exposure effect has one "Exposure" knob; EffectCraft's
+           # per-channel exposure effect calls that knob "Master".
+           'exposure': 'master'}
 
 
 # AE's Behaviors, transitions with "master controls" and the rest of the
@@ -658,6 +679,36 @@ def convert(path, root, name_map, templates, outdir, anim_donor=None):
             eff, h, m = build_transform(tmpl['effects'][0], params, size)
         else:
             eff, h, m = build_effect(tmpl['effects'][0], params, size)
+        hits += h
+        misses += m
+        effects.append(eff)
+
+    # Effects saved without an `sspc` block: the property tree still holds
+    # all their parameter values, keyed by effect and parameter name, so the
+    # effect is rebuilt from its template and those rows instead of skipped.
+    seen = set()
+    for fname, _ in insts:
+        nm = pseudo_name(fname)
+        if nm:
+            seen.add(nm)
+    besc_effects = ffxprops.effect_rows(docroot, fps)
+    for ae_name, rows in besc_effects.items():
+        if ae_name in seen or ae_name.startswith(PSEUDO_PREFIX):
+            continue
+        eid = name_map.get(ae_name) or name_map.get(ae_name.strip('()'))
+        if not eid:
+            alias = EFFECT_ALIASES.get(ae_name)
+            if alias:
+                target, scale = alias
+                eid = name_map.get(target) or name_map.get(target.strip('()'))
+                if eid:
+                    rows = scale_params(rows, scale, size)
+        tmpl = templates.get(eid) if eid else None
+        if not tmpl:
+            skipped.append(ae_name if not eid else '#template ' + ae_name)
+            continue
+        eff, h, m = build_effect(tmpl['effects'][0], rows, size)
+        eff['name'] = ae_name
         hits += h
         misses += m
         effects.append(eff)

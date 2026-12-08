@@ -52,6 +52,28 @@ LAYER = {
     'ADBE Opacity': ('transform/opacity', 'pct', 1),
 }
 
+# `ADBE Text Document` is the layer's Source Text, not a text option group. Its
+# value is a whole text-document structure and the .ffx stores only a handle
+# plus, sometimes, an expression; the document itself comes from this default,
+# which is what EffectCraft itself writes for a fresh text layer.
+SOURCE_TEXT = ('text/sourceText', 'source', 1)
+
+TEXT_DOCUMENT = {
+    'all_caps': False, 'apply_fill': True, 'apply_stroke': False,
+    'baseline': 'Normal', 'baseline_shift': 0.0, 'box_pos': [0.0, 0.0],
+    'box_size': None, 'composer': 'EveryLine', 'direction': 'Ltr',
+    'faux_bold': False, 'faux_italic': False, 'fill': [1.0, 1.0, 1.0, 1.0],
+    'font': 'Inter', 'h_scale': 100.0, 'hanging_punctuation': False,
+    'indent_first': 0.0, 'indent_left': 0.0, 'indent_right': 0.0,
+    'justify': 'Center', 'kerning': 'Metrics', 'leading': None,
+    'ligatures': True, 'line_join': 'Miter', 'size': 72.0,
+    'small_caps': False, 'space_after': 0.0, 'space_before': 0.0,
+    'stroke': [0.0, 0.0, 0.0, 1.0], 'stroke_over_fill': True,
+    'stroke_width': 0.0, 'style': 'Regular', 'tate_chu_yoko': False,
+    'text': 'Text', 'tracking': 0.0, 'tsume': 0.0, 'v_scale': 100.0,
+    'vertical': False, 'vertical_roman_upright': False,
+}
+
 TEXT_OPTS = {
     'ADBE Text Anchor Point Align': ('text/moreOptions/groupingAlignment', 'vec2', 2),
     'ADBE Text Anchor Point Option': ('text/moreOptions/anchorGrouping', 'enum', 1),
@@ -284,10 +306,18 @@ def besc_rows(besc):
             if segs and segs[-1] != 'ADBE End of path sentinel':
                 queue.append((tuple(segs), tuple(v for _, v in tds_slots(c))))
             continue
-        if not queue or not (is_list(c, b'tdbs') or is_list(c, b'tdgp')):
+        if not queue or not (is_list(c, b'tdbs') or is_list(c, b'tdgp')
+                             or is_list(c, b'btds')):
             continue
         base, slots = queue.pop(0)
         block += 1
+        if is_list(c, b'btds'):
+            # Layer-property wrapper: the real value record sits inside it.
+            inner = next((x for x in kids(c) if is_list(x, b'tdbs')), None)
+            if inner is not None:
+                rows.append({'path': base, 'slots': slots, 'block': block,
+                             'grouped': False, 'node': inner})
+            continue
         if is_list(c, b'tdbs'):
             rows.append({'path': base, 'slots': slots, 'block': block,
                          'grouped': False, 'node': c})
@@ -370,6 +400,33 @@ def property_entry(path, mode, width, vals, keys, expr, size):
         out['value']['v'] = bool(out['value']['v'])
         for k in out['keys']:
             k['value']['v'] = bool(k['value']['v'])
+    return out
+
+
+def effect_rows(root, fps=30.0):
+    """{AE effect name: [pseudo param record]} from the `besc` effect parade.
+
+    A preset whose effects were never saved as `sspc` still records every
+    parameter value in the property tree, keyed by effect and parameter name.
+    Those rows are the whole effect definition — the `sspc` copy only adds the
+    parameter *declarations*, which the EffectCraft template already carries.
+    Only depth-3 paths are parameters: anything deeper is vector or mask data
+    hanging off a control, not the control itself.
+    """
+    besc = besc_block(root)
+    if besc is None:
+        return {}
+    out = {}
+    for row in besc_rows(besc):
+        path = row['path']
+        if len(path) != 3 or path[0] != 'ADBE Effect Parade':
+            continue
+        vals, keys, expr = read_leaf(row['node'], fps, 3)
+        name = tdsn_text(row['node'])
+        out.setdefault(path[1], []).append({
+            'group': path[1], 'name': name, 'key': path[2], 'kind': None,
+            'value': vals, 'keys': keys, 'expr': expr, 'options': None,
+        })
     return out
 
 
@@ -484,6 +541,18 @@ def _is_animator_row(path):
     return any(seg in ANIM_NODES for seg in path)
 
 
+def source_text_entry(expr):
+    """A Source Text property carrying an expression.
+
+    EffectCraft stores Source Text as a whole text-document value, and its
+    expression as an `{enabled, text}` pair rather than a bare string.
+    """
+    doc = json.loads(json.dumps(TEXT_DOCUMENT))
+    return {'path': SOURCE_TEXT[0],
+            'expression': {'enabled': True, 'text': expr},
+            'keys': [], 'value': {'t': 'Text', 'v': doc}}
+
+
 def convert_besc(root, size, donor, fps):
     """(properties, text_animators) from the `besc` property tree.
 
@@ -532,6 +601,16 @@ def convert_besc(root, size, donor, fps):
             rel, mode, width = spec
             vals, keys, expr = read_leaf(row['node'], fps, width)
             properties.append(property_entry(rel, mode, width, vals, keys, expr, size))
+            continue
+
+        if top == 'ADBE Text Properties' and path[-1] == 'ADBE Text Document':
+            # The stored handle is a placeholder; what matters is whether the
+            # layer carries a Source Text expression, which the .ffx keeps
+            # verbatim. Without one this is a default document and changes
+            # nothing, so it is only emitted when there is something to say.
+            vals, keys, expr = read_leaf(row['node'], fps, 1)
+            if expr:
+                properties.append(source_text_entry(expr))
             continue
 
         if top == 'ADBE Text Properties' and 'ADBE Text Animators' not in path:
