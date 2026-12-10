@@ -1,11 +1,11 @@
 # effectcraft-reimpl-plugins
 
-Glow, blur, colour and texture effects for
-[EffectCraft](https://storyteller.ai), implemented as AssemblyScript WebAssembly
-plug-ins, plus a converter that turns After Effects `.ffx` animation presets
-into EffectCraft `.ecpreset` files.
+Ports of Boris FX Sapphire, Boris Continuum Complete and Deep Glow, plus the
+other plug-ins listed below, rebuilt as AssemblyScript WebAssembly effect
+plug-ins for [EffectCraft](https://storyteller.ai), and a converter that turns
+After Effects `.ffx` animation presets into EffectCraft `.ecpreset` files.
 
-Each effect is a self-contained `.wasm` — no C++ SDK, no shared libraries — that
+Every effect is a self-contained `.wasm` — no C++ SDK, no shared libraries — that
 drops into EffectCraft's `Plug-ins` folder and appears in the Effects panel.
 
 ```
@@ -17,32 +17,88 @@ test/      a Node host that runs a plug-in outside EffectCraft
 
 ## Effects
 
+Seventy-four effects. Ids are shown without the `org.effectcraft.reimpl.`
+prefix that every plug-in carries.
+
 | Effect | id | Category | Params |
 | --- | --- | --- | --- |
+| `BCC Colorize Glow` | `bcc-colorize-glow` | Stylize | 36 |
+| `BCC DeNoise OBS` | `bcc-denoise-obs` | Noise | 26 |
+| `BCC Directional Blur` | `bcc-directional-blur` | Blur & Sharpen | 12 |
+| `BCC Drop Shadow` | `bcc-drop-shadow` | Stylize | 9 |
+| `BCC Fast Film Glow` | `bcc-fast-film-glow` | Stylize | 26 |
+| `BCC Film Glow` | `bcc-film-glow` | Stylize | 26 |
+| `BCC Gaussian Blur` | `bcc-gaussian-blur` | Blur & Sharpen | 14 |
+| `BCC Glow` | `bcc-glow` | Stylize | 14 |
+| `BCC Magic Sharp` | `bcc-magic-sharp` | Blur & Sharpen | 25 |
+| `BCC Noise Reduction` | `bcc-noise-reduction` | Blur & Sharpen | 18 |
+| `BCC Rays Textured` | `bcc-rays-textured` | Stylize | 24 |
+| `BCC Ripple Dissolve` | `bcc-ripple-dissolve` | Transition | 23 |
+| `BCC Scanline` | `bcc-scanline` | Stylize | 13 |
+| `BCC Spiral Blur` | `bcc-spiral-blur` | Blur & Sharpen | 10 |
+| `BCC Vignette` | `bcc-vignette` | Stylize | 16 |
+| `BCC VR Sharpen` | `bcc-vr-sharpen` | Blur & Sharpen | 12 |
+| `BCC+Directional Blur` | `bcc-plus-directional-blur` | Blur & Sharpen | 12 |
+| `BCC+Selective Saturation` | `bcc-selective-saturation` | Color Correction | 30 |
+| `Bokeh` | `bokeh` | Blur & Sharpen | 15 |
+| `Chromatic Aberration` | `uni-chromatic-aberration` | Distort | 16 |
+| `Chromatic Glow` | `uni-chromatic-glow` | Color Correction | 30 |
+| `Colorista V` | `colorista-v` | Color Correction | 22 |
+| `Cracked Tiles` | `cracked-tiles` | Stylize | 5 |
+| `Crate's Godrays` | `crates-godrays` | Stylize | 21 |
+| `Crop Edges` | `crop-edges` | Utility | 3 |
 | `Deep Glow` | `deep-glow` | Stylize | 30 |
-| `Sapphire Glow` | `sapphire-glow` | Lighting | 25 |
-| `Sapphire UltraGlow` | `sapphire-ultra-glow` | Lighting | 35 |
-| `Sapphire Glow Darks` | `sapphire-glow-darks` | Lighting | 12 |
+| `Glitchify` | `glitchify` | Stylize | 35 |
+| `Heatwave` | `uni-heatwave` | Distort | 16 |
+| `Instant 4K` | `instant-4k` | Distort | 10 |
+| `Looks` | `looks` | Color | 2 |
+| `Lumetri Color` | `lumetri-color` | Color Correction | 43 |
+| `omino diffusion` | `omino-diffusion` | Stylize | 18 |
+| `RSMB` | `rsmb` | Blur & Sharpen | 5 |
+| `S_BlurMoCurves` | `sapphire-blur-mo-curves` | Blur & Sharpen | 19 |
+| `S_BlurMotion` | `sapphire-blur-motion` | Blur & Sharpen | 16 |
+| `S_DistortChroma` | `sapphire-distortchroma` | Distort | 13 |
+| `S_EdgeRays` | `sapphire-edgerays` | Stylize | 25 |
+| `S_EmbossShiny` | `sapphire-embossshiny` | Stylize | 13 |
+| `S_FilmDamage` | `sapphire-filmdamage` | Stylize | 102 |
+| `S_Flicker` | `sapphire-flicker` | Stylize | 15 |
+| `S_Glint` | `sapphire-glint` | Stylize | 27 |
 | `S_GlowEdges` | `sapphire-glow-edges` | Lighting | 20 |
+| `S_Gradient` | `sapphire-gradient` | Color Correction | 16 |
+| `S_Hotspots` | `sapphire-hotspots` | Stylize | 6 |
+| `S_HueSatBright` | `sapphire-hue-sat-bright` | Color Correction | 6 |
+| `S_JpegDamage` | `sapphire-jpegdamage` | Stylize | 20 |
+| `S_MathOps` | `sapphire-mathops` | Color Correction | 14 |
+| `S_PsykoStripes` | `sapphire-psykostripes` | Stylize | 21 |
+| `S_Rays` | `sapphire-rays` | Stylize | 38 |
+| `S_Shake` | `sapphire-shake` | Distort | 47 |
+| `S_Sharpen` | `sapphire-sharpen` | Blur & Sharpen | 14 |
+| `S_SoftFocus` | `sapphire-soft-focus` | Blur & Sharpen | 9 |
+| `S_TextureCells` | `sapphire-texture-cells` | Generate | 16 |
+| `S_TextureFlux` | `sapphire-texture-flux` | Generate | 4 |
+| `S_TextureFolded` | `sapphire-texture-folded` | Generate | 21 |
+| `S_TextureLoops` | `sapphire-texture-loops` | Generate | 34 |
+| `S_TextureMicro` | `sapphire-texture-micro` | Generate | 21 |
+| `S_TextureMoire` | `sapphire-texture-moire` | Generate | 36 |
+| `S_TexturePlasma` | `sapphire-texture-plasma` | Generate | 24 |
+| `S_TextureWeave` | `sapphire-texture-weave` | Generate | 23 |
+| `S_Vignette` | `sapphire-vignette` | Stylize | 14 |
+| `S_WarpChroma` | `sapphire-warpchroma` | Distort | 19 |
+| `S_WarpPuddle` | `sapphire-warppuddle` | Distort | 18 |
+| `Sample Image` | `sample-image` | Utility | 5 |
 | `Sapphire Blur` | `sapphire-blur` | Blur & Sharpen | 16 |
 | `Sapphire BlurChannels` | `sapphire-blur-channels` | Blur & Sharpen | 20 |
 | `Sapphire BlurDirectional` | `sapphire-blur-directional` | Blur & Sharpen | 16 |
-| `S_BlurMotion` | `sapphire-blur-motion` | Blur & Sharpen | 16 |
-| `S_BlurMoCurves` | `sapphire-blur-mo-curves` | Blur & Sharpen | 19 |
-| `S_Sharpen` | `sapphire-sharpen` | Blur & Sharpen | 14 |
-| `S_SoftFocus` | `sapphire-soft-focus` | Blur & Sharpen | 9 |
-| `S_HueSatBright` | `sapphire-hue-sat-bright` | Color Correction | 6 |
-| `S_Vignette` | `sapphire-vignette` | Stylize | 14 |
-| `BCC Glow` | `bcc-glow` | Stylize | 14 |
-| `BCC Film Glow` | `bcc-film-glow` | Stylize | 26 |
-| `BCC Fast Film Glow` | `bcc-fast-film-glow` | Stylize | 26 |
-| `BCC Colorize Glow` | `bcc-colorize-glow` | Stylize | 36 |
-| `BCC Drop Shadow` | `bcc-drop-shadow` | Stylize | 9 |
-| `BCC Directional Blur` | `bcc-directional-blur` | Blur & Sharpen | 12 |
-| `BCC Gaussian Blur` | `bcc-gaussian-blur` | Blur & Sharpen | 14 |
+| `Sapphire Glow Darks` | `sapphire-glow-darks` | Lighting | 12 |
+| `Sapphire Glow` | `sapphire-glow` | Lighting | 25 |
+| `Sapphire UltraGlow` | `sapphire-ultra-glow` | Lighting | 35 |
+| `Separate XYZ Position` | `separate-xyz-position` | Utility | 3 |
+| `Tracery` | `tracery` | Utility | 35 |
+| `Twitch` | `twitch` | Stylize | 44 |
+| `Twixtor` | `twixtor` | Time | 6 |
 
-Parameter ids and ranges are stable across releases, so presets and muscle
-memory carry over. Enum values, distances and angles are in EffectCraft's units.
+Parameter ids and ranges follow the originals, so presets and muscle memory
+carry over. Enum values, distances and angles are in EffectCraft's units.
 
 ## Build
 
