@@ -7,7 +7,7 @@ import {
 } from "./core";
 import * as core from "./core";
 
-const MANIFEST = `{"api":1,"id":"org.effectcraft.reimpl.deep-glow","name":"Deep Glow","category":"Stylize","version":"1.0.0","author":"EffectCraft reimplementation","description":"Inverse-square glow: smooth threshold, gamma-correct multi-scale blur, screen/add blend, tint and dither.","params":[
+const MANIFEST = `{"api":1,"id":"org.effectcraft.reimpl.deep-glow","name":"Deep Glow","category":"Stylize","version":"1.0.0","author":"EffectCraft reimplementation","description":"Inverse-square glow reconstructed from Deep Glow v1's GPU shaders: smooth threshold, gamma-correct multi-scale blur, screen/add blend, tint and dither.","params":[
 {"id":"radius","name":"Radius","type":"slider","default":100,"min":0,"max":2000,"sliderMax":600},
 {"id":"exposure","name":"Exposure","type":"slider","default":1,"min":0,"max":10,"sliderMax":5},
 {"id":"threshold","name":"Threshold","type":"slider","default":0,"min":0,"max":4,"sliderMax":2},
@@ -140,7 +140,7 @@ export function ec_render(pixels: i32, width: i32, height: i32,
   const sx: f32 = ax * aspectX;
   const sy: f32 = ay * aspectY;
 
-  // ---- pre-process: threshold, gamma and exposure
+  // ---- pre-process: threshold, gamma and exposure, per Deep Glow's preProcess shader
   // Built at working resolution: box-average the frame down, then threshold.
   core.downsampleK(p, glowSrc, w, h, k);
   for (let y = 0; y < gh; y++) {

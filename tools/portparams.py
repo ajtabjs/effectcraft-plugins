@@ -1,9 +1,9 @@
 """Show the parameters of an effect that actually need implementing.
 
-The source effects carry mocha hooks, preset buttons and other chrome that maps
-to nothing in EffectCraft. Every port so far skipped them and they are listed in
-`IGNORED` in ffx2ec.py, so the same filter is applied here: what is left is the
-render-relevant surface.
+AE's Sapphire/BCC plug-ins carry mocha hooks, preset buttons and other chrome
+that maps to nothing in EffectCraft. Every port so far skipped them and they are
+listed in `IGNORED` in ffx2ec.py, so the same filter is applied here: what is
+left is the render-relevant surface.
 
     python3 tools/portparams.py S_MathOps S_Rays
     python3 tools/portparams.py --all > /tmp/portparams.txt

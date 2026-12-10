@@ -74,7 +74,7 @@ EFFECT_ALIASES = {
     'CC Force Motion Blur': ('Temporal Motion Blur', {}),
     # CC vignette's amount runs to +-500 where EffectCraft's stops at +-100.
     'CC Vignette': ('Vignette', {'amount': 0.2}),
-    # Looks carries the whole tool chain inside its own preset data, so the only
+    # Looks carries the whole tool chain inside its own payload, so the only
     # parameter that crosses is Strength. The Look popup is picked by name from
     # the preset's filename during conversion (see `pick_look`).
     # Twixtor is registered with its version number in the preset library
@@ -91,7 +91,7 @@ EFFECT_ALIASES = {
     'ADBE Ramp': ('Gradient Ramp', {}),
     # Keylight's own preset entry; EffectCraft keeps it as Screen Color Key.
     'Keylight 906': ('Screen Color Key', {}),
-    # Third-party packs prefix their own tag to the effect name.
+    # Third-party packs prefix their own vendor tag to the effect name.
     'CSpice Glitchify': ('Glitchify', {}),
     'omino_diffusion': ('omino diffusion', {}),
     'MB LookSuite3': ('Looks', {}),

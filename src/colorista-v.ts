@@ -3,9 +3,10 @@ import { bufp, copyN, clamp01, clampf, luma709, blurChannels } from "./core";
 
 // Colorista V. A three-way grade: white balance, exposure, contrast, highlight
 // rolloff, hue and saturation, clarity and a vignette, with the log-to-video LUT
-// slots. The log conversions are exact (their transfer functions are published);
-// the creative entries have no published curve, so they fall through as a neutral
-// pass while still occupying their popup indices.
+// slots of the original. The creative LUTs in Colorista's own list are Red Giant
+// proprietary looks baked into a 3D table; only the log conversions have a known
+// transfer function, so those are exact and the creative entries fall through as
+// a neutral pass while still occupying their popup indices.
 @inline function FP(id: string): i32 { return 0; }
 
 const MANIFEST = `{"api":1,"id":"org.effectcraft.reimpl.colorista-v","name":"Colorista V","category":"Color Correction","version":"1.0.0","author":"EffectCraft reimplementation","description":"Three-way grade with white balance, exposure, contrast, highlight rolloff, hue/saturation, clarity, vignette and log-to-video LUT handling.","params":[
