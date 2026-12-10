@@ -2,7 +2,7 @@
   "name": "effectcraft-reimpl-plugins",
   "version": "1.0.0",
   "private": true,
-  "description": "AssemblyScript reimplementations of Boris FX / Deep Glow effects for EffectCraft",
+  "description": "AssemblyScript effect plug-ins for EffectCraft",
   "scripts": {
     "build": "node build.js",
     "install": "node install.js",

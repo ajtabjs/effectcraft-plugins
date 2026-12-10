@@ -1,4 +1,4 @@
-// Magic Bullet Looks: the per-pixel half of the tool set.
+// Looks: the per-pixel half of the tool set.
 //
 // Every tool here reads the frame and paints its result back over the same
 // buffer, one pixel at a time, so a chain of them costs one pass each and no
@@ -6,9 +6,9 @@
 // `looks-spatial.ts` and are dispatched from there when this module says it is
 // not its own.
 //
-// Parameters arrive as a raw f32 block whose layout is the vendor's own, which
-// is why the indices look arbitrary: each one was read off the payload and
-// checked against the range the presets actually use.
+// Parameters arrive as a raw f32 block in the chain's own order, which is why
+// the indices look arbitrary: each one is fixed by the preset format and checked
+// against the range the presets actually use.
 
 import {
   T_expo, T_cont, T_logc, T_shad, T_shol, T_ashl, T_lift, T_blby, T_nbby,
@@ -25,7 +25,7 @@ const PI: f32 = 3.141592653589793;
 
 // The parameter block handed to a tool is a fixed 256-slot window refilled for
 // every tool in the chain. `argN` is how many slots the current tool actually
-// wrote: past that the vendor's own default is used, which is what keeps a tool
+// wrote: past that the chain's own default is used, which is what keeps a tool
 // that stores eleven of its 228 parameters from reading its neighbour's.
 export let argN: i32 = 0;
 export function setArgN(k: i32): void { argN = k; }
@@ -34,7 +34,7 @@ export function setArgN(k: i32): void { argN = k; }
   return i < argN ? load<f32>(a + <usize>i * 4) : 0.0;
 }
 
-// A parameter the vendor leaves at zero means "no change"; these three read a
+// A parameter the chain leaves at zero means "no change"; these three read a
 // slot that some versions of the tool do not write.
 @inline function gd(a: usize, i: i32, d: f32): f32 {
   return i >= 0 && i < argN ? load<f32>(a + <usize>i * 4) : d;
@@ -135,7 +135,7 @@ function tCont(cur: usize, n: i32, a: usize): void {
   }
 }
 
-// S Curve. The vendor stores black/white points to compress the input into and
+// S Curve. The chain stores black/white points to compress the input into and
 // a gamma-ish brightness that sits near 0.55 at unity.
 function tLogc(cur: usize, n: i32, a: usize): void {
   const c: f32 = clampf(g(a, 0) * 0.5, -0.9, 1.1);
@@ -361,7 +361,7 @@ function tSatu(cur: usize, n: i32, a: usize): void {
 
 // Hue band centres on a 0..1 wheel: red, orange, yellow, green, cyan, blue,
 // purple, magenta. Each band is one eighth of the wheel; the gaps are where
-// the vendor also has its own handles.
+// the chain also has its own handles.
 const BAND_C = new StaticArray<f32>(8);
 BAND_C[0] = 0.0; BAND_C[1] = 1.0 / 12.0; BAND_C[2] = 2.0 / 12.0;
 BAND_C[3] = 4.0 / 12.0; BAND_C[4] = 0.5; BAND_C[5] = 8.0 / 12.0;
@@ -439,7 +439,7 @@ function tHuey(cur: usize, n: i32, a: usize): void {
 // three-way colour correctors
 //
 // All of them share the same shape: gains per zone per channel, because that is
-// what the vendor stores. Gamma space factors that are exactly 1.0 mean "print",
+// what the chain stores. Gamma space factors that are exactly 1.0 mean "print",
 // anything else means the wheel was touched in a different response curve, so
 // the gain is applied as a power.
 
@@ -772,7 +772,7 @@ function tFlex(cur: usize, n: i32, a: usize): void {
 // ---------------------------------------------------------------------------
 // curves
 
-// The vendor's curve groups are (contrast, shadows, midtones, highlights) with
+// The curve groups are (contrast, shadows, midtones, highlights) with
 // four groups. Group 1 is the master, groups 2..4 are the red, green and blue
 // trims; the five control points that follow each group are almost always zero
 // and are skipped.
@@ -805,7 +805,7 @@ function tCurves(cur: usize, n: i32, a: usize, groups: i32): void {
 // ---------------------------------------------------------------------------
 // spot and vignette shapes
 //
-// The centre parameters of the vendor's shape tools are offsets in percent of
+// The centre parameters of the shape tools are offsets in percent of
 // the frame, so they are normalised here and every shape below takes a
 // centre in 0..1 plus a radius that runs past 1 at the corners.
 

@@ -1,11 +1,11 @@
 # effectcraft-reimpl-plugins
 
-Boris FX Sapphire, Boris Continuum Complete and Deep Glow, reimplemented as
-AssemblyScript WebAssembly effect plug-ins for [EffectCraft](https://storyteller.ai),
-plus a converter that turns After Effects `.ffx` animation presets into
-EffectCraft `.ecpreset` files.
+Glow, blur, colour and texture effects for
+[EffectCraft](https://storyteller.ai), implemented as AssemblyScript WebAssembly
+plug-ins, plus a converter that turns After Effects `.ffx` animation presets
+into EffectCraft `.ecpreset` files.
 
-Twenty-one effects, no C++ SDK, no shared libraries, one `.wasm` per effect that
+Each effect is a self-contained `.wasm` — no C++ SDK, no shared libraries — that
 drops into EffectCraft's `Plug-ins` folder and appears in the Effects panel.
 
 ```
@@ -41,8 +41,8 @@ test/      a Node host that runs a plug-in outside EffectCraft
 | `BCC Directional Blur` | `bcc-directional-blur` | Blur & Sharpen | 12 |
 | `BCC Gaussian Blur` | `bcc-gaussian-blur` | Blur & Sharpen | 14 |
 
-Parameter ids and ranges follow the originals, so presets and muscle memory
-carry over. Enum values, distances and angles are in EffectCraft's units.
+Parameter ids and ranges are stable across releases, so presets and muscle
+memory carry over. Enum values, distances and angles are in EffectCraft's units.
 
 ## Build
 

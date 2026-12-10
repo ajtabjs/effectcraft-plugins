@@ -1,7 +1,7 @@
-// Magic Bullet Looks: a chain interpreter over the looks the presets carry.
+// Looks: a chain interpreter over the looks the presets carry.
 //
 // A look is a list of tools applied in order, each with a bag of numbers the
-// vendor stored by index. `src/looks-data.ts` holds the chains and the labels;
+// preset stores by index. `src/looks-data.ts` holds the chains and the labels;
 // this module holds the two halves of the tool set (`looks-grade.ts` for the
 // per-pixel colour tools, `looks-spatial.ts` for the ones that need a blur or a
 // resample) and walks the chain.
@@ -32,7 +32,7 @@ const LOOK_LIST: string = lookOptions();
 // one option per look and the table is the only source for those names. The
 // template generator cannot read a computed manifest, so `tools/mklooks.py`
 // writes `tools/engine-extra.json` with the same content for it.
-const MANIFEST_HEAD = `{"api":1,"id":"org.effectcraft.reimpl.looks","name":"Looks","category":"Color","version":"1.0.0","author":"EffectCraft reimplementation","description":"Magic Bullet Looks: the look chains the After Effects preset collection carries, rebuilt as a tool chain over the frame.","params":[
+const MANIFEST_HEAD = `{"api":1,"id":"org.effectcraft.reimpl.looks","name":"Looks","category":"Color","version":"1.0.0","author":"EffectCraft reimplementation","description":"Looks: the look chains the preset collection carries, evaluated as a tool chain over the frame.","params":[
 {"id":"look","name":"Look","type":"popup","default":0,"options":[`;
 const MANIFEST_TAIL = `]},
 {"id":"strength","name":"Strength","type":"slider","default":100,"min":0,"max":100,"decimals":1}

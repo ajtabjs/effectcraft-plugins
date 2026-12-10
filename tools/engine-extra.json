@@ -6,7 +6,7 @@
   "category": "Color",
   "version": "1.0.0",
   "author": "EffectCraft reimplementation",
-  "description": "Magic Bullet Looks: the look chains the After Effects preset collection carries, rebuilt as a tool chain.",
+  "description": "Looks: the look chains the preset collection carries, evaluated as a tool chain.",
   "params": [
    {
     "id": "look",

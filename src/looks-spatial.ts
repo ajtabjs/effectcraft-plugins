@@ -1,11 +1,11 @@
-// Magic Bullet Looks: the spatial half of the tool set.
+// Looks: the spatial half of the tool set.
 //
 // These tools need a blurred copy of the frame, a second sample of it at a
 // different scale, or both. Each one grabs its scratch from the shared pool, so
 // no more than two frame-sized buffers exist at any point in a chain.
 //
 // The math is deliberately written as "compute the layer this tool adds, then
-// blend it by the tool's strength": that is how the vendor's controls are laid
+// blend it by the tool's strength": that is how the chain's controls are laid
 // out (size, amount, strength) and it keeps every tool a two-step operation
 // regardless of how many parameters it carries.
 
@@ -20,7 +20,7 @@ import {
 
 // The parameter block handed to a tool is a fixed 256-slot window refilled for
 // every tool in the chain. `argN` is how many slots the current tool actually
-// wrote: past that the vendor's own default is used, which is what keeps a tool
+// wrote: past that the chain's own default is used, which is what keeps a tool
 // that stores eleven of its 228 parameters from reading its neighbour's.
 export let argN: i32 = 0;
 export function setArgN(k: i32): void { argN = k; }
@@ -56,7 +56,7 @@ function diffusion(cur: usize, n: i32, w: i32, h: i32, a: usize,
   const tmp = bufp(1, n);
   copyN(blur, cur, n);
   const r: f32 = radiusPx(sizePct * radiusMul, w, h, 100.0);
-  // Two box passes per axis approximate the vendor's disc closely enough at
+  // Two box passes per axis approximate a disc closely enough at
   // these radii and cost a fraction of a real convolution.
   blur4(blur, tmp, w, h, r, r, 2);
 
@@ -154,10 +154,10 @@ function diffusionExpo(cur: usize, n: i32, k: f32): void {
   }
 }
 
-// Haze / Flare. The vendor builds a soft bloom from the highlights, tints it,
-// adds a reflection of the bright core and can shade the frame with a matte
-// box. Only the bloom and the tint are reproduced: the matte box is a framing
-// device whose coordinates are in the vendor's own screen space.
+// Haze / Flare. A soft bloom is built from the highlights, tinted, given a
+// reflection of the bright core and optionally shaded with a matte box. Only
+// the bloom and the tint are implemented here: the matte box is a framing
+// device whose coordinates are in the chain's own screen space.
 function tHaze(cur: usize, n: i32, w: i32, h: i32, a: usize): void {
   const spill: f32 = clamp01(g(a, 0) / 100.0);
   const soft: f32 = clampf(g(a, 1) / 100.0, 0.0, 1.0);
@@ -307,7 +307,7 @@ function tClar(cur: usize, n: i32, w: i32, h: i32, a: usize): void {
 // lens moves: chromatic aberration and distortion, both resampled
 
 // Chromatic Aberration: the three channels are scaled about the frame centre by
-// different amounts. The vendor's units are roughly percent of a half width.
+// different amounts. The units are roughly percent of a half width.
 function tChab(cur: usize, n: i32, w: i32, h: i32, a: usize): void {
   const kr: f32 = g(a, 0), kg2: f32 = gd(a, 1, 0.0), kb: f32 = g(a, 2);
   if (kr == 0.0 && kg2 == 0.0 && kb == 0.0) return;
@@ -397,7 +397,7 @@ function tFilmSwing(cur: usize, n: i32, w: i32, h: i32, a: usize): void {
 // graduated ramps
 
 // Gradient and Grad Exposure: a linear ramp between two points tints or stops
-// the frame. The vendor stores the points as percent offsets from the centre,
+// the frame. The points are stored as percent offsets from the centre,
 // the same convention as the shape tools.
 function gradRamp(cur: usize, n: i32, w: i32, h: i32, a: usize,
                  shape: i32, wBase: i32): void {

@@ -1,17 +1,16 @@
 import { ec_set_manifest, ec_alloc, ec_manifest_ptr, ec_manifest_len, fp } from "./abi";
 import { bufp, copyN, clamp01, clampf, luma709, blurChannels } from "./core";
 
-// Lumetri Color. Premiere's grade, in AE. The panel is a stack of tabs and this
-// port keeps the same tab order and the same control names, because a preset
-// stores the tab index inside the effect rather than a semantic section. The
-// maths for each tab is independent: Basic Correction is a lift/gamma/gain in
-// luma, Creative is a look pass plus vibrance and faded film, HSL Secondary is
-// a keyed correction, and the Vignette is a radial exposure.
+// Lumetri Color. A tabbed grade. The panel is a stack of tabs and this port
+// keeps the same tab order and the same control names, because a preset stores
+// the tab index inside the effect rather than a semantic section. The maths for
+// each tab is independent: Basic Correction is a lift/gamma/gain in luma,
+// Creative is a look pass plus vibrance and faded film, HSL Secondary is a keyed
+// correction, and the Vignette is a radial exposure.
 //
-// The Input LUT list holds Premiere's bundled camera transforms. The log
-// decodes are exact (they are published transfer functions); the two
-// Looks-directory LUTs are baked tables with no published curve, so those
-// entries occupy their popup index and pass through.
+// The Input LUT list holds the bundled camera transforms. The log decodes are
+// exact (they are published transfer functions); two of the creative LUTs have
+// no published curve, so those entries occupy their popup index and pass through.
 @inline function FP(id: string): i32 { return 0; }
 
 const MANIFEST = `{"api":1,"id":"org.effectcraft.reimpl.lumetri-color","name":"Lumetri Color","category":"Color Correction","version":"1.0.0","author":"EffectCraft reimplementation","description":"Premiere's Lumetri Color grade: input LUT decodes, white balance, exposure, contrast, highlight/shadow recovery, whites/blacks, saturation, creative look with faded film, sharpen, vibrance, split toning, HSL secondary and vignette.","params":[

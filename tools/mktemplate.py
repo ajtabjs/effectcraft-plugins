@@ -168,7 +168,7 @@ def template_for(man, name=None):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('files', nargs='*',
-                    help='plug-in sources, or a JSON engine dump ({name, params})')
+                    help='plug-in sources, or a JSON engine manifest ({name, params})')
     ap.add_argument('--out', required=True, help='folder to write .ecpreset files into')
     ap.add_argument('--all', action='store_true',
                     help='every src/*.ts, plus tools/engine-extra.json if present')
